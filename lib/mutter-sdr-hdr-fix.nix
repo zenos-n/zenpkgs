@@ -5,6 +5,6 @@ if mutter.version != "50.4" || (mutter.zenosSdrHdrCorrection or false) then mutt
 import (fetchFromGitHub {
   owner = "doromiert";
   repo = "zenos-mutter";
-  rev = "e73570c5881a6baa5362a2b447cd3914023de5f3";
-  hash = "sha256-DHEAlzerHLWPIy17u7TTq+pI78DZJfHuh1wzClcd5TE=";
+  rev = "1e695e4610a93996baa2c4c546a616e5de7057ff";
+  hash = "sha256-uEflqPztRpUL+FO3MNIEur8c+gO+xl/rFGr19PV0u1Y=";
 }) { inherit mutter; }
