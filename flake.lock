@@ -845,17 +845,17 @@
     "source-monogram": {
       "flake": false,
       "locked": {
-        "lastModified": 1795946469,
-        "narHash": "sha256-frwd+LqL+MexXUqiKuoy2EMtXpwkLs0TbTg0CYxa0YM=",
+        "lastModified": 1795952917,
+        "narHash": "sha256-2uxKCHNPj3eXyps7iqA7fLAu8oDziPWl/M5FC6yZ6DU=",
         "owner": "doromiert",
         "repo": "monogram-desktop",
-        "rev": "4aef5251100ec3414f582133147e3f714334ee4f",
+        "rev": "fe2007c5c2a894d6244c2a75ad6b01d47d1fafff",
         "type": "github"
       },
       "original": {
         "owner": "doromiert",
         "repo": "monogram-desktop",
-        "rev": "4aef5251100ec3414f582133147e3f714334ee4f",
+        "rev": "fe2007c5c2a894d6244c2a75ad6b01d47d1fafff",
         "type": "github"
       }
     },
