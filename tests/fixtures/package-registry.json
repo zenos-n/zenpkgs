@@ -219139,7 +219139,7 @@
           "doromiert"
         ],
         "name": "TubeFin",
-        "packageVersion": "1.7.4",
+        "packageVersion": "1.7.5",
         "summary": "Native YouTube and Jellyfin client with video-only HDR",
         "tags": [
           "video",
@@ -219299,7 +219299,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "c2c6745447aebac56966a032d0b3d1cbf1a3e6b6"
+                                "value": "b3ee8567b79e056862847076f20f709770df8773"
                               }
                             ],
                             "type": "string"
@@ -219319,7 +219319,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "sha256-rJcQHyoIBFutgFd6+FqwozWcekcmZXoqsaIKlb0ILlQ="
+                                "value": "sha256-29PgUDIoAoaDgSjt/JzMdNKxUQjXQWE7eZolyCpfTjM="
                               }
                             ],
                             "type": "string"

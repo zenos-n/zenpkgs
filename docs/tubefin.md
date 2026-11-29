@@ -12,7 +12,7 @@ users. `package` can select another compatible derivation. Direct package
 selection also works through `packages.com.neg-zero.Tubefin` or the existing
 `packages.byCategories.apps.video.tubefin` compatibility view.
 
-The package pins TubeFin 1.7.4 and yt-dlp 2026.11.23. It uses the upstream
+The package pins TubeFin 1.7.5 and yt-dlp 2026.11.23. It uses the upstream
 `default.nix`, including the app-local GTK HDR backport and WebKitGTK login.
 HDR applies to explicitly HDR video; windows, controls and menus remain SDR.
 Automatic quality uses the current monitor's physical height; higher resolutions
@@ -25,3 +25,9 @@ The module writes no credentials or application configuration, changes no MIME
 associations, opens no firewall ports, and does not start a background service.
 KeePassXC autofill uses the installed `keepassxc-proxy` with Browser Integration
 enabled. Sessions and cookies stay under the user's XDG configuration directory.
+
+Home recommendations follow a continuous YouTube continuation chain, keeping
+live cards for the current viewport and one above and below. Ctrl+R reloads Home
+with a Cancel toast, preserving the existing feed until replacement data arrives.
+Upward scrolling must stop at the top before a new gesture can refresh. Playback
+settings offer persisted Default and Nearest Neighbor video scaling.
