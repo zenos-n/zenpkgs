@@ -12,7 +12,7 @@ users. `package` can select another compatible derivation. Direct package
 selection also works through `packages.com.neg-zero.Tubefin` or the existing
 `packages.byCategories.apps.video.tubefin` compatibility view.
 
-The package pins TubeFin 1.7.7 and yt-dlp 2026.11.23. It uses the upstream
+The package pins TubeFin 1.7.8 and yt-dlp 2026.11.23. It uses the upstream
 `default.nix`, including the app-local GTK HDR backport and WebKitGTK login.
 HDR applies to explicitly HDR video; windows, controls and menus remain SDR.
 Automatic quality uses the current monitor's physical height; higher resolutions
@@ -35,5 +35,7 @@ settings offer persisted Default and Nearest Neighbor video scaling.
 Nested playback pickers preserve the settings panel and restore its native input
 grab, so outside clicks and the settings button work after a quality change.
 
-Playback controls hide immediately when the pointer leaves the player; the
-fullscreen idle timer applies while hovered. Buttons and open menus remain usable.
+Windowed controls stay visible over the video, or float above the page after
+scrolling past it, without reserving layout space. Fullscreen controls hide on
+pointer leave and use the idle timer while hovered. Buttons and menus stay usable.
+Sidebar resizing measures pointer movement in stable page coordinates.
