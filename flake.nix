@@ -41,7 +41,7 @@
       url = "github:zenos-n/plymouth-theme/b7040721520bc2c7bb3e9aba6de21cbe2bb5636f";
       flake = false;
     };
-    source-monogram = { url = "github:doromiert/monogram-desktop/ad0211a762563d97a81c7a8008027767054e66ea"; flake = false; };
+    source-monogram = { url = "github:doromiert/monogram-desktop/443aef8f5be57028dbdf9b4b553b1d41589b18e2"; flake = false; };
     source-keyslot = { url = "github:zenos-n/keyslot/ef688b064a429c0190b99b2359745857355207b6"; flake = false; };
     source-keyslot-extension = { url = "github:doromiert/keyslot-gnome-extension/79ab807e64a0f8b3d9748a78df300439b5a8e4f7"; flake = false; };
     source-galeria = { url = "github:zenos-n/galeria/24244d9627fdfb5374f8f447e31e2de0cbd5355d"; flake = false; };
