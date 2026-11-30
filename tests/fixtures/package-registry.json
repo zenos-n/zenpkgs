@@ -229983,7 +229983,7 @@
           "doromiert"
         ],
         "name": "ZenOS Always On Display",
-        "packageVersion": "0.1.7",
+        "packageVersion": "0.1.8",
         "summary": "Live windows or the native GNOME lockscreen on a dim black display",
         "tags": [
           "gnome",
@@ -230119,7 +230119,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "b78fed225eba33b726825cfdefcceb5ec75dd2c8"
+                              "value": "900a969beec5fb260272d3821d22ea8aae60d501"
                             }
                           ],
                           "type": "string"
@@ -230139,7 +230139,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "sha256-E0HgoW0RlMGLb/49hzvJaOw808dOU/zNNlQrVWJigTs="
+                              "value": "sha256-0k05ECrucnnJglebvurEJPOCaLnKCvHJ1dDQ/7zucQU="
                             }
                           ],
                           "type": "string"
