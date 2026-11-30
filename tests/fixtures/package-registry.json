@@ -219139,7 +219139,7 @@
           "doromiert"
         ],
         "name": "TubeFin",
-        "packageVersion": "1.7.9",
+        "packageVersion": "1.7.10",
         "summary": "Native YouTube and Jellyfin client with video-only HDR",
         "tags": [
           "video",

@@ -4,7 +4,7 @@ _meta = {
   summary = "Native YouTube and Jellyfin client with video-only HDR";
   description = ''Native GNOME video client with adaptive 4K/HDR playback, dedicated YouTube sign-in, KeePassXC autofill and opt-in resume from local or account history. Application chrome stays SDR. Accounts and preferences remain managed by TubeFin.'';
   zenosVersion = "1.0.0";
-  packageVersion = "1.7.9";
+  packageVersion = "1.7.10";
   tags = [ "video" "youtube" "jellyfin" "hdr" "gnome" ];
   maintainers = [ $m.doromiert ];
   license = $l.gpl3Plus;
@@ -14,8 +14,8 @@ build = let
   sourceTubeFin = ($pkgs.legacy.fetchFromGitHub {
     owner = "doromiert";
     repo = "tubefin";
-    rev = "0da45c269b23b50c8293b71ae5dc07b270075109";
-    hash = "sha256-VVsRGnhmWWwVoOifL/F+sLCNzvomvu2hVh7ecSO/Hx0=";
+    rev = "af4d92c925b55fa502a748e26910ea151e12eed2";
+    hash = "sha256-Ogssy7WmJIRAZBPuwEA2nGHr5wGoZRyCW6n9NSDd1lU=";
   });
 in $pkgs.legacy.callPackage (sourceTubeFin + "/default.nix") {
   pkgs = $pkgs.legacy;

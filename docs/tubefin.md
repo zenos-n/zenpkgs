@@ -12,7 +12,7 @@ users. `package` can select another compatible derivation. Direct package
 selection also works through `packages.com.neg-zero.Tubefin` or the existing
 `packages.byCategories.apps.video.tubefin` compatibility view.
 
-The package pins TubeFin 1.7.9 and yt-dlp 2026.11.23. It uses the upstream
+The package pins TubeFin 1.7.10 and yt-dlp 2026.11.23. It uses the upstream
 `default.nix`, including the app-local GTK HDR backport and WebKitGTK login.
 HDR applies to explicitly HDR video; windows, controls and menus remain SDR.
 Automatic quality uses the current monitor's physical height; higher resolutions
@@ -34,6 +34,8 @@ settings offer persisted Default and Nearest Neighbor video scaling.
 
 Nested playback pickers preserve the settings panel and restore its native input
 grab, so outside clicks and the settings button work after a quality change.
+Parent popup teardown and recreation use separate event-loop dispatches to avoid
+recreating a native popup during dismissal.
 
 Windowed controls span the full playback content width, including black margins
 around the video, or float above the page after
