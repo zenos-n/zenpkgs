@@ -155,3 +155,7 @@ and dark/narrow/HiDPI views. The packaged launcher presented and connected in
 134 ms; sampled UI gaps stayed below 175 ms. All 27 existing SMS/notification
 checks passed. Validation sent no real messages. Attribution/license is in the
 frontend's `src/messaging/NOTICE.md`.
+
+The frontend bundles its introspection runtime and compiled draft/window settings.
+The launcher check clears inherited typelib and schema paths so the development
+environment cannot mask missing package dependencies.
