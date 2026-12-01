@@ -159,3 +159,8 @@ frontend's `src/messaging/NOTICE.md`.
 The frontend bundles its introspection runtime and compiled draft/window settings.
 The launcher check clears inherited typelib and schema paths so the development
 environment cannot mask missing package dependencies.
+
+The composer now directly ports Monogram’s compact widget structure, 32–108px
+height handling, control placement and original paper-plane SVG. Trailing blank
+lines are trimmed for display, sidebar previews stay on one line, and idle
+transport notes no longer add a permanent footer. Raw messages are preserved.
