@@ -114,7 +114,7 @@
       flake = false;
     };
     source-zenlink = {
-      url = "github:zenos-n/zenlink-gnome/a487666c3f68a453ca362d1ef7695d9659f96696";
+      url = "github:zenos-n/zenlink-gnome/a9efe3ab9c03edb7270eb75e65f8ee500fca9c0e";
       flake = false;
     };
   };

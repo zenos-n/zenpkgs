@@ -134,3 +134,24 @@ Validated with 142 Android unit tests, 27 native desktop messaging/notification
 checks, a synthetic attachment transfer and a 3 MiB file with a slow dependency.
 Native feedback measured 65.7 ms and the UI loop's maximum sampled gap 20.8 ms.
 No actual SMS/MMS/RCS was sent during automated validation.
+
+
+## Compact GTK4 messaging
+
+Messages and notification replies now use a separate GTK4/libadwaita frontend
+inspired by Monogram Desktop: a searchable conversation sidebar, unread filter,
+group SMS/MMS, bounded attachments, drafts and a multiline composer. Narrow
+windows collapse to one pane. Stories, stickers and Monero are omitted.
+
+The package supplies `zenlink-messages` and its GTK4 runtime; the existing
+paired-device service launches it without mixing GTK3 and GTK4 in one process.
+Existing phone permissions, MMS validation, SIM choice and original phone-app
+notification reply actions are retained. The RCS and delivery-status limits
+described above still apply. No Android update is required for this UI change.
+
+Native isolated checks cover 5,000 threads, slow 3-MiB attachment preparation,
+group/SIM requests, expired RCS actions, drafts, URI prefill, disconnect/unpair,
+and dark/narrow/HiDPI views. The packaged launcher presented and connected in
+134 ms; sampled UI gaps stayed below 175 ms. All 27 existing SMS/notification
+checks passed. Validation sent no real messages. Attribution/license is in the
+frontend's `src/messaging/NOTICE.md`.
