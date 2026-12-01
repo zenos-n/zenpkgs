@@ -106,3 +106,12 @@ AT-SPI bus address that refuses connections. Developer builds and explicit
 reproduces the old abort and verifies first paint under 400 ms and a responsive
 main loop with the accessibility failure still present. Accessibility itself
 remains enabled; a failed desktop accessibility bus must still be repaired.
+
+Leave/reload confirmation now follows Chromium's real website beforeunload
+handlers. Gnosis no longer guesses unsaved work by comparing fields with HTML
+defaults: autofill, script-populated fields and autosaved editors can differ
+without having unsaved data. Native Keep Open/Leave decisions and transactional
+multi-tab/window quit protection remain enabled. A site without a beforeunload
+handler follows ordinary Chromium behavior and does not receive an extra warning.
+The old `warn-on-close-unsubmitted-data` setting is retained for profile
+compatibility and no longer enables a separate form heuristic.
