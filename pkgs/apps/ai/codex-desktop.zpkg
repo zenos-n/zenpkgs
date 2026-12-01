@@ -54,7 +54,7 @@ build = let
     packageSet.vulkan-loader
   ];
 in
-packageSet.stdenvNoCC.mkDerivation {
+$lib.zenPrivateHomePackage (packageSet.stdenvNoCC.mkDerivation {
   pname = "codex-desktop";
   version = "26.1016.61520";
 
@@ -122,4 +122,4 @@ packageSet.stdenvNoCC.mkDerivation {
     platforms = [ "x86_64-linux" ];
     sourceProvenance = [ packageSet.lib.sourceTypes.binaryNativeCode ];
   };
-};
+}) "codex-desktop" "598bad210dd0a91396eeef100ae8dc3c85406bb67003a285b691562004dcb4f2";

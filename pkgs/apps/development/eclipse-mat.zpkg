@@ -17,4 +17,4 @@ _meta = {
   license = $l.epl20;
 };
 
-import $pkgs.legacy.eclipse-mat;
+build = $lib.zenPrivateHomePackage $pkgs.legacy.eclipse-mat "eclipse-mat" "e185e5652b575980be354ead937df380b8877bf77739a91240095b830fa741f6";

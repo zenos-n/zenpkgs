@@ -4,7 +4,7 @@ _meta = {
   summary = "Provides the ZenOS filesystem and application integration runtime";
   description = ''Packages ZenFS hierarchy initialization, application views, launchers, compatibility helpers, and roaming-drive support.'';
   zenosVersion = 1.0.0Nb;
-  packageVersion = "2.1.0";
+  packageVersion = "2.1.1";
   tags = [ "filesystem" "applications" ];
   maintainers = [ $m.doromiert ];
 };

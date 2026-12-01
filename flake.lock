@@ -1066,17 +1066,17 @@
     "source-zenfs": {
       "flake": false,
       "locked": {
-        "lastModified": 1794872568,
-        "narHash": "sha256-w+5+acBFeIRaNs8c0kovZ/aZ+l5Hu8SAp5SW4bjp1FA=",
+        "lastModified": 1796131200,
+        "narHash": "sha256-TYpW7w/MtU0O8farPnMHzZj5EyoUXLwa8NOqO9Fpw/I=",
         "owner": "zenos-n",
         "repo": "zenfs",
-        "rev": "74628e28bd0c46d1367071557fb9f50d483d32df",
+        "rev": "2a3660326e104242c13d09a5f18dbf3bca40dff6",
         "type": "github"
       },
       "original": {
         "owner": "zenos-n",
         "repo": "zenfs",
-        "rev": "74628e28bd0c46d1367071557fb9f50d483d32df",
+        "rev": "2a3660326e104242c13d09a5f18dbf3bca40dff6",
         "type": "github"
       }
     },

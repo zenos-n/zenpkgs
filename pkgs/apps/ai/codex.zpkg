@@ -14,4 +14,4 @@ _meta = {
 
 # Use the source-built upstream package, including its complete daemon package
 # and manifest handling. Never replace bundled executables after checksumming.
-build = $lib.zenPackageSources.codexPackages.codex;
+build = $lib.zenPrivateHomePackage $lib.zenPackageSources.codexPackages.codex "codex" "598bad210dd0a91396eeef100ae8dc3c85406bb67003a285b691562004dcb4f2";

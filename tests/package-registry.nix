@@ -292,8 +292,8 @@ in
     assert builtins.length expectedActiveEntries == 4172;
     assert builtins.length registry.packages == 4172;
     assert builtins.length activeEntries == 4172;
-    assert builtins.length importEntries == 4095;
-    assert builtins.length buildEntries == 77;
+    assert builtins.length importEntries == 4094;
+    assert builtins.length buildEntries == 78;
     assert lib.all (entry: !entry.dependenciesDeclared) importEntries;
     pass "zenpkgs-package-registry-counts";
 

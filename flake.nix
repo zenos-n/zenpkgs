@@ -80,7 +80,7 @@
       flake = false;
     };
     source-zenfs = {
-      url = "github:zenos-n/zenfs/74628e28bd0c46d1367071557fb9f50d483d32df";
+      url = "github:zenos-n/zenfs/2a3660326e104242c13d09a5f18dbf3bca40dff6";
       flake = false;
     };
     # Extracted package sources are published separately from the package catalog.
@@ -872,6 +872,7 @@
             sourceRoot = self;
             homeManager = inputs.home-manager.outPath;
           };
+          private-home-package = import ./tests/private-home-package.nix { inherit pkgs; };
           home-leak-wrappers = pkgs.runCommand "zenpkgs-home-leak-wrappers" {
             nativeBuildInputs = [ pkgs.python3 ];
           } ''
