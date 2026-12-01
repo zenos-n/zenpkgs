@@ -1083,17 +1083,17 @@
     "source-zenlink": {
       "flake": false,
       "locked": {
-        "lastModified": 1794178287,
-        "narHash": "sha256-pFLuradv4oWIN49rhoJ2GoZB3bndbw+PvI7Weu/tPrc=",
+        "lastModified": 1796114479,
+        "narHash": "sha256-DQ7ztJrwbqXvYExXCk71dp3d6bcHx3lJZsjv97D5/v8=",
         "owner": "zenos-n",
         "repo": "zenlink-gnome",
-        "rev": "9ab214a281b69d9d636034bb47c60dc6d21d7ce2",
+        "rev": "a487666c3f68a453ca362d1ef7695d9659f96696",
         "type": "github"
       },
       "original": {
         "owner": "zenos-n",
         "repo": "zenlink-gnome",
-        "rev": "9ab214a281b69d9d636034bb47c60dc6d21d7ce2",
+        "rev": "a487666c3f68a453ca362d1ef7695d9659f96696",
         "type": "github"
       }
     },

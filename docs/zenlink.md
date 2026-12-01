@@ -112,3 +112,25 @@ offscreen settings and a Quest synthetic marker/known-distance pose fixture.
 Physical USB and on-head alignment accuracy remain unverified. Receiver camera
 permission is currently ungranted; calibration metadata remains unknown until it
 is granted. PCVR hardware acceptance is still pending.
+
+
+## MMS and RCS notification replies
+
+The desktop messaging window supports attachments, attachment-only MMS, group
+replies and the conversation's SIM. Attach up to 10 files / 3 MiB total; carrier
+limits and charges still apply. File preparation and downloads are asynchronous,
+with visible progress and errors. The Android app validates the complete request
+before sending and reports phone acceptance/errors; this is not a carrier
+delivery receipt. Both desktop and Android updates are needed.
+
+For OnePlus Messages and Google Messages, RCS text replies use the phone app's
+existing notification reply action, preserving its own transport/fallback
+settings. Enable notification access and messaging-app notification sharing.
+There is no full RCS history, new RCS chat, RCS file send, typing or read receipts:
+stock Android restricts the single-registration APIs to privileged apps.
+See https://source.android.com/docs/core/connect/ims-single-registration.
+
+Validated with 142 Android unit tests, 27 native desktop messaging/notification
+checks, a synthetic attachment transfer and a 3 MiB file with a slow dependency.
+Native feedback measured 65.7 ms and the UI loop's maximum sampled gap 20.8 ms.
+No actual SMS/MMS/RCS was sent during automated validation.
