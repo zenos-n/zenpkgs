@@ -11,4 +11,4 @@ _meta = {
 };
 
 # Use Gnosis's own locked package set: its Brave binary adapter checks the exact version.
-build = $lib.zenPrivateHomePackage ($lib.getFlake "github:zenos-n/gnosis/eaa2f0aa0ce1f03e52c26215d3669a41f2c9906f").packages.x86_64-linux.default "gnosis" "8eff4256f06a2296f7c6f362cdf5b33dd61d795f3d65faa2902fef9ba0fef45a";
+build = $lib.zenPrivateHomePackage ($lib.getFlake "github:zenos-n/gnosis/a818d76848ec39ce5cadae4d4fb3f373f5fee89e").packages.x86_64-linux.default "gnosis" "8eff4256f06a2296f7c6f362cdf5b33dd61d795f3d65faa2902fef9ba0fef45a";

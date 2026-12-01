@@ -98,3 +98,11 @@ at rounded window edges. Closed tabs destroy their browser documents rather
 than parking a hidden page; the managed browser can remain alive with zero tabs.
 Web-app launchers follow the installed Gnosis launcher across upgrades, while
 existing running windows retain their original executable until closed.
+
+
+Production startup tolerates recoverable desktop-service criticals, including an
+AT-SPI bus address that refuses connections. Developer builds and explicit
+`G_DEBUG=fatal-criticals` retain fatal diagnostics. The isolated native regression
+reproduces the old abort and verifies first paint under 400 ms and a responsive
+main loop with the accessibility failure still present. Accessibility itself
+remains enabled; a failed desktop accessibility bus must still be repaired.
