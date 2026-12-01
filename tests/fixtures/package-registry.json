@@ -226413,7 +226413,7 @@
         "license": "$l.napalm",
         "maintainers": [],
         "name": "dash-stacks",
-        "packageVersion": "0-unstable-2026-11-24.1",
+        "packageVersion": "0-unstable-2026-12-01",
         "summary": "macOS-style folder stacks for the GNOME dash",
         "tags": [
           "desktops",
@@ -226548,7 +226548,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "50514a082c09985536fc20e326b25baf878da488"
+                              "value": "55ec0e7fd50941a8b46b41b0a26fe99d9c6de275"
                             }
                           ],
                           "type": "string"
@@ -226568,7 +226568,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "sha256-oSem1ZJdsjyi+aAKsIgMAaBGvoUmJHVl86ejIAhLb4Y="
+                              "value": "sha256-RSmcwKfcpb1xyDPF6PB71gGv9MKgZUaizX5MWZNKAy0="
                             }
                           ],
                           "type": "string"

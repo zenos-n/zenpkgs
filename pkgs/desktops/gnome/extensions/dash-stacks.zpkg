@@ -6,7 +6,7 @@ _meta = {
     macOS-style folder stacks for the GNOME dash
   '';
   zenosVersion = "1.0.0";
-  packageVersion = "0-unstable-2026-11-24.1";
+  packageVersion = "0-unstable-2026-12-01";
   tags = [ "desktops" "gnome" "extensions" ];
   license = $l.napalm;
 };
@@ -15,7 +15,7 @@ build = let
   source = $pkgs.legacy.fetchFromGitHub {
     owner = "doromiert";
     repo = "dash-stacks";
-    rev = "50514a082c09985536fc20e326b25baf878da488";
-    hash = "sha256-oSem1ZJdsjyi+aAKsIgMAaBGvoUmJHVl86ejIAhLb4Y=";
+    rev = "55ec0e7fd50941a8b46b41b0a26fe99d9c6de275";
+    hash = "sha256-RSmcwKfcpb1xyDPF6PB71gGv9MKgZUaizX5MWZNKAy0=";
   };
 in $pkgs.legacy.callPackage (source + "/package.nix") { };
