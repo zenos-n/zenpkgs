@@ -164,3 +164,9 @@ The composer now directly ports Monogram’s compact widget structure, 32–108p
 height handling, control placement and original paper-plane SVG. Trailing blank
 lines are trimmed for display, sidebar previews stay on one line, and idle
 transport notes no longer add a permanent footer. Raw messages are preserved.
+
+Conversations are anchored above the composer. Long histories open at the
+newest message, and incoming messages follow the bottom only when the reader
+is already there; scrolling up preserves the reading position. Native fixtures
+cover short and long histories, chronological order, and both incoming-message
+scroll states.
