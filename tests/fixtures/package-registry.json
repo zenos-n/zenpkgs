@@ -230541,7 +230541,7 @@
           "doromiert"
         ],
         "name": "Rounded Window Corners Native",
-        "packageVersion": "51.1-gnome50.4",
+        "packageVersion": "51.1-gnome50.5",
         "summary": "Sharp fractional-scale rounded corners for GNOME50",
         "tags": [
           "gnome",
@@ -230677,7 +230677,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "505969ced546076907f24df8e4e9a86b61e243be"
+                              "value": "947eafa5822ec65c748a9648aabe209e72cabf75"
                             }
                           ],
                           "type": "string"
@@ -230697,7 +230697,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "sha256-0Rt8DcMVivn6Kj3V19YoGUspEWkb0BQuIUfkHTab2bQ="
+                              "value": "sha256-ohvGN6omJF+9zQ2lsSExnLERo+4noG9nuOaG1Nx+SjY="
                             }
                           ],
                           "type": "string"
