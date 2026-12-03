@@ -26,7 +26,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     masterful-gestures = {
-      url = "github:doromiert/masterful-gestures/7bc5670a750ba84f205aa2e82eaaf6c9fa45212f";
+      url = "github:doromiert/masterful-gestures/2ef33bc6784923e22faae2b4b5476eb6b5bbf93a";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nixpkgs-emulators.url = "github:NixOS/nixpkgs/205fd4226592cc83fd4c0885a3e4c9c400efabb5";
