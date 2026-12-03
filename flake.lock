@@ -187,17 +187,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1796330837,
-        "narHash": "sha256-rrujx2cUoh2YSDWAYNTamkv3rDqDTw4zBLv+I06h7bg=",
+        "lastModified": 1796331355,
+        "narHash": "sha256-b4FaodwaJSghlj7/P85jd1HPbDFsIVngziYcXIRPjaw=",
         "owner": "doromiert",
         "repo": "masterful-gestures",
-        "rev": "2ef33bc6784923e22faae2b4b5476eb6b5bbf93a",
+        "rev": "d455822a6e4320f099ced9018e74a9e393f6ad62",
         "type": "github"
       },
       "original": {
         "owner": "doromiert",
         "repo": "masterful-gestures",
-        "rev": "2ef33bc6784923e22faae2b4b5476eb6b5bbf93a",
+        "rev": "d455822a6e4320f099ced9018e74a9e393f6ad62",
         "type": "github"
       }
     },
