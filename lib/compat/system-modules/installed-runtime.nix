@@ -72,6 +72,7 @@ in
             };
           };
           users.users.root.hashedPassword = lib.mkDefault "!";
+          system.image.version = lib.mkDefault config.system.nixos.label;
           system.nixos = {
             distroId = lib.mkDefault "zenos";
             distroName = lib.mkDefault "ZenOS";
