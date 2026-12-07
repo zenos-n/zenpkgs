@@ -37,6 +37,7 @@ assert builtins.all (entry: entry.assertion) installed.assertions;
 assert installed.boot.plymouth.enable && installed.boot.plymouth.theme == "zenos";
 assert installed.boot.loader.timeout == 0;
 assert !installed.boot.loader.efi.canTouchEfiVariables;
+assert installed.boot.loader.systemd-boot.graceful;
 assert !installed.boot.loader.grub.enable;
 assert installed.boot.loader.systemd-boot.enable;
 assert lib.hasInfix "refind-install --yes" installed.boot.loader.systemd-boot.extraInstallCommands;

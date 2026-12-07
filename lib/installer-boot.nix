@@ -63,6 +63,8 @@ in
       grub.enable = lib.mkForce false;
       systemd-boot = {
         enable = true;
+        # bootctl must preserve the rEFInd-owned firmware fallback during updates.
+        graceful = true;
         configurationLimit = 10;
         extraInstallCommands = ''
           export PATH="${lib.makeBinPath [ pkgs.coreutils pkgs.gptfdisk pkgs.gnused pkgs.gnugrep ]}:$PATH"
