@@ -1,0 +1,13 @@
+_meta = {
+  id = "org.zenos.kernel.latest";
+  name = "Linux latest";
+  summary = "Upstream Linux 7.3.7 kernel";
+  description = ''The binary-cache-backed latest kernel from the pinned NixOS 26.11 package set. Select explicitly with system.kernel.package to update the kernel independently of the desktop.'';
+  zenosVersion = "1.0.0";
+  packageVersion = "7.3.7";
+  tags = [ "kernel" "desktop" ];
+  maintainers = [ $m.doromiert ];
+  license = $l.gpl2Only;
+};
+
+build = ($lib.getFlake "github:NixOS/nixpkgs/dd3cfcafd3168dacca0c76edcb40f60247041ade").legacyPackages.x86_64-linux.linuxPackages_latest.kernel;
