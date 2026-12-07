@@ -11,4 +11,12 @@ _meta = {
   maintainers = [ $m.doromiert ];
 };
 
-import $pkgs.legacy.gnomeExtensions.date-menu-formatter;
+build = $pkgs.legacy.gnomeExtensions.date-menu-formatter.overrideAttrs (old: {
+  version = "19-unstable-2026-12-07";
+  src = $pkgs.legacy.fetchFromGitHub {
+    owner = "marcinjakubowski";
+    repo = "date-menu-formatter";
+    rev = "b3a9e54e825ab52742f4e6a4d30a35107fe9ed20";
+    hash = "sha256-188+PqCq3cjUZughzcZRAxiuYXu2TQ1eRtmYeMFNLfg=";
+  };
+});

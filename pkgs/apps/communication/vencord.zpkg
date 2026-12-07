@@ -7,14 +7,14 @@ _meta = {
     and module lookup. Use this package for Nixcord's discord.vencord.package.
   '';
   zenosVersion = "1.0.0";
-  packageVersion = "1.15.3";
+  packageVersion = "1.15.17";
   tags = [ "communication" "discord" "vencord" ];
   maintainers = [ $m.doromiert ];
   license = $l.gpl3Only;
 };
 
 build = $pkgs.legacy.vencord.overrideAttrs (previous: {
-  patches = (previous.patches or []) ++ [
+  patches = (previous.patches or []) ++ ($lib.optionals ($lib.versionOlder previous.version "1.15.17") [
     # Discord now supplies plain exports in a third argument to wreq.d.
     ($pkgs.legacy.fetchurl {
       url = "https://github.com/Vendicated/Vencord/commit/ba8453ebac146b241b18409640b0548f37b9064e.patch";
@@ -25,5 +25,5 @@ build = $pkgs.legacy.vencord.overrideAttrs (previous: {
       url = "https://github.com/Vendicated/Vencord/commit/a764679e9f988903560f408d6615c709d71281ce.patch";
       hash = "sha256-WH/7b1tYvX4xcUsrXtQD7Hkae80DcF+KP+SZoMO8kUQ=";
     })
-  ];
+  ]);
 });

@@ -1,0 +1,20 @@
+_meta = {
+  id = "com.neg-zero.gnome-lockscreen-clock";
+  name = "Customize Clock on Lock Screen";
+  summary = "Custom lockscreen clock with GNOME51 lifecycle fixes";
+  description = ''Custom lockscreen clock preserving the native clock when disabled.'';
+  zenosVersion = "1.0.0";
+  packageVersion = "51.1";
+  tags = [ "gnome" "extensions" ];
+  maintainers = [ $m.doromiert ];
+  license = $l.gpl3Only;
+};
+
+build = let
+  source = $pkgs.legacy.fetchFromGitHub {
+    owner = "doromiert";
+    repo = "gnome-lockscreen-clock";
+    rev = "5243642913beb0b93bea5491ba5cda888bf0192c";
+    hash = "sha256-UBe5rRCdUQ0sdiLZwpWITAiQkayKmSoeOxmmOtbwgLo=";
+  };
+in $pkgs.legacy.callPackage (source + "/package.nix") { };

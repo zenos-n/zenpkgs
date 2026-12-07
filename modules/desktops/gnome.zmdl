@@ -124,7 +124,6 @@ enable = enableOption {
           legacy.gst_all_1.gst-plugins-bad
           legacy.gst_all_1.gst-plugins-ugly
           legacy.gst_all_1.gst-libav
-          legacy.gst_all_1.gst-vaapi
         ]))
       ++ $path.extensionPackages
       ++ ($lib.optional $path.aod.enable $pkgs.byCategories.desktops.gnome.extensions.aod)

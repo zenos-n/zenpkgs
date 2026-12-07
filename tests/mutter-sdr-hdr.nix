@@ -6,7 +6,7 @@ let
 in
 assert apply future == future;
 assert apply mutter == mutter;
-assert mutter.version != "50.4" || mutter.zenosSdrHdrCorrection;
+assert !(builtins.elem mutter.version [ "50.4" "51.1" ]) || mutter.zenosSdrHdrCorrection;
 assert mutter.version != "50.4" || mutter.zenosHdrChromaticityFix;
 assert mutter.version != "50.4" || mutter.zenosTouchFocusGuard;
 pkgs.runCommand "mutter-sdr-hdr-package-check" { nativeBuildInputs = [ pkgs.glib pkgs.gjs pkgs.gobject-introspection ];
@@ -15,7 +15,7 @@ pkgs.runCommand "mutter-sdr-hdr-package-check" { nativeBuildInputs = [ pkgs.glib
   schemas=${mutter}/share/gsettings-schemas/${mutter.name}/glib-2.0/schemas
   gsettings --schemadir "$schemas" range org.gnome.mutter sdr-hdr-corrections > "$out"
   grep -Fx 'type a(ssssdd)' "$out"
-  if [ "${mutter.version}" = "50.4" ]; then
+  if [ "${mutter.version}" = "50.4" ] || [ "${mutter.version}" = "51.1" ]; then
     gsettings --schemadir "$schemas" range org.gnome.mutter sdr-hdr-grading > grading-range.txt
     grep -Fx 'type a(ssssad)' grading-range.txt
     gsettings --schemadir "$schemas" get org.gnome.mutter sdr-hdr-grading > grading-default.txt
@@ -28,8 +28,8 @@ pkgs.runCommand "mutter-sdr-hdr-package-check" { nativeBuildInputs = [ pkgs.glib
     grep -Fx 'type a(ssssad)' curve-range.txt
     gsettings --schemadir "$schemas" get org.gnome.mutter sdr-hdr-brightness-curves > curve-default.txt
     grep -Fx '@a(ssssad) []' curve-default.txt
-    GI_TYPELIB_PATH=${mutter}/lib/mutter-18:$GI_TYPELIB_PATH gjs -c '
-      imports.gi.versions.Clutter = "18";
+    GI_TYPELIB_PATH=${mutter}/lib/mutter-${mutter.libmutter_api_version}:$GI_TYPELIB_PATH gjs -c '
+      imports.gi.versions.Clutter = "${mutter.libmutter_api_version}";
       const Clutter = imports.gi.Clutter;
       if (typeof Clutter.ColorState.prototype.params_set_sdr_mixer !== "function")
         throw Error("SDR color mixer API is missing");

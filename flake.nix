@@ -41,10 +41,10 @@
       url = "github:zenos-n/plymouth-theme/b7040721520bc2c7bb3e9aba6de21cbe2bb5636f";
       flake = false;
     };
-    source-monogram = { url = "github:doromiert/monogram-desktop/f4c8b3ca7ff1a9dbb8c0a3d6e808f7b1c4db69d8"; flake = false; };
+    source-monogram = { url = "github:doromiert/monogram-desktop/4830a138cd4e059383dea95039b294a27991a650"; flake = false; };
     source-keyslot = { url = "github:zenos-n/keyslot/ef688b064a429c0190b99b2359745857355207b6"; flake = false; };
-    source-keyslot-extension = { url = "github:doromiert/keyslot-gnome-extension/79ab807e64a0f8b3d9748a78df300439b5a8e4f7"; flake = false; };
-    source-galeria = { url = "github:zenos-n/galeria/24244d9627fdfb5374f8f447e31e2de0cbd5355d"; flake = false; };
+    source-keyslot-extension = { url = "github:doromiert/keyslot-gnome-extension/bf9e1091915885342f9ba65811ec233fa1cb5a63"; flake = false; };
+    source-galeria = { url = "github:zenos-n/galeria/43c7352225f0a3a8c4cca3dd7a32e18962c62497"; flake = false; };
     source-galeria-extension = { url = "github:zenos-n/galeria-gnome-extension/2c7112823e7074fcbc2fc22dff6b89ad6553a754"; flake = false; };
     source-nzportable = { url = "github:zenos-n/nzportable/1102b7067b62883faa94a35b53fd5199943fec38"; flake = false; };
     source-rebuild = {
@@ -97,7 +97,7 @@
     source-zane-indicator = { url = "github:zenos-n/zenos-zane-indicator/1846242f7e6940119d2b19e57daf501274b020ad"; flake = false; };
     source-vision-indicator = { url = "github:zenos-n/zenos-vision-indicator/1421f18f791cc249d2bbe70d7e52fb2adc2c0947"; flake = false; };
     source-blankbox = {
-      url = "github:zenos-n/blankbox/de00b7a086f9cf9db7b23fcc65fb0b93057868b0";
+      url = "github:zenos-n/blankbox/2334b666e760ac1d7edc7300cca678d06d93aa2c";
       flake = false;
     };
     source-blackbox.follows = "source-blankbox";
@@ -114,7 +114,7 @@
       flake = false;
     };
     source-zenlink = {
-      url = "github:zenos-n/zenlink-gnome/88fb33179f119bef48fe33d37764c59ff4d3b35f";
+      url = "github:zenos-n/zenlink-gnome/65d396d0c0ed2e2c93f0e4d3ffc8ef92b6142e9d";
       flake = false;
     };
   };

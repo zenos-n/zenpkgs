@@ -4471,10 +4471,6 @@
         "unknown",
         "date-menu-formatter"
       ],
-      "sourcePath": [
-        "gnomeExtensions",
-        "date-menu-formatter"
-      ],
       "meta": {
         "name": "date-menu-formatter",
         "summary": "Curated date-menu-formatter package for ZenOS",
@@ -4494,24 +4490,188 @@
         "id": "unknown.date-menu-formatter"
       },
       "provider": {
-        "kind": "import",
+        "kind": "build",
         "expression": {
-          "name": "pkgs",
-          "path": [
+          "type": "call",
+          "arguments": [
             {
-              "kind": "identifier",
-              "value": "legacy"
-            },
-            {
-              "kind": "identifier",
-              "value": "gnomeExtensions"
-            },
-            {
-              "kind": "identifier",
-              "value": "date-menu-formatter"
+              "type": "group",
+              "value": {
+                "body": {
+                  "recursive": false,
+                  "statements": [
+                    {
+                      "operator": "=",
+                      "target": [
+                        {
+                          "kind": "identifier",
+                          "value": "version"
+                        }
+                      ],
+                      "type": "assignment",
+                      "value": {
+                        "multiline": false,
+                        "parts": [
+                          {
+                            "type": "text",
+                            "value": "19-unstable-2026-12-07"
+                          }
+                        ],
+                        "type": "string"
+                      }
+                    },
+                    {
+                      "operator": "=",
+                      "target": [
+                        {
+                          "kind": "identifier",
+                          "value": "src"
+                        }
+                      ],
+                      "type": "assignment",
+                      "value": {
+                        "arguments": [
+                          {
+                            "recursive": false,
+                            "statements": [
+                              {
+                                "operator": "=",
+                                "target": [
+                                  {
+                                    "kind": "identifier",
+                                    "value": "owner"
+                                  }
+                                ],
+                                "type": "assignment",
+                                "value": {
+                                  "multiline": false,
+                                  "parts": [
+                                    {
+                                      "type": "text",
+                                      "value": "marcinjakubowski"
+                                    }
+                                  ],
+                                  "type": "string"
+                                }
+                              },
+                              {
+                                "operator": "=",
+                                "target": [
+                                  {
+                                    "kind": "identifier",
+                                    "value": "repo"
+                                  }
+                                ],
+                                "type": "assignment",
+                                "value": {
+                                  "multiline": false,
+                                  "parts": [
+                                    {
+                                      "type": "text",
+                                      "value": "date-menu-formatter"
+                                    }
+                                  ],
+                                  "type": "string"
+                                }
+                              },
+                              {
+                                "operator": "=",
+                                "target": [
+                                  {
+                                    "kind": "identifier",
+                                    "value": "rev"
+                                  }
+                                ],
+                                "type": "assignment",
+                                "value": {
+                                  "multiline": false,
+                                  "parts": [
+                                    {
+                                      "type": "text",
+                                      "value": "b3a9e54e825ab52742f4e6a4d30a35107fe9ed20"
+                                    }
+                                  ],
+                                  "type": "string"
+                                }
+                              },
+                              {
+                                "operator": "=",
+                                "target": [
+                                  {
+                                    "kind": "identifier",
+                                    "value": "hash"
+                                  }
+                                ],
+                                "type": "assignment",
+                                "value": {
+                                  "multiline": false,
+                                  "parts": [
+                                    {
+                                      "type": "text",
+                                      "value": "sha256-188+PqCq3cjUZughzcZRAxiuYXu2TQ1eRtmYeMFNLfg="
+                                    }
+                                  ],
+                                  "type": "string"
+                                }
+                              }
+                            ],
+                            "type": "attr-set"
+                          }
+                        ],
+                        "callee": {
+                          "name": "pkgs",
+                          "path": [
+                            {
+                              "kind": "identifier",
+                              "value": "legacy"
+                            },
+                            {
+                              "kind": "identifier",
+                              "value": "fetchFromGitHub"
+                            }
+                          ],
+                          "type": "variable"
+                        },
+                        "type": "call"
+                      }
+                    }
+                  ],
+                  "type": "attr-set"
+                },
+                "form": "identifier",
+                "parameters": [
+                  {
+                    "default": null,
+                    "name": "old",
+                    "variadic": false
+                  }
+                ],
+                "type": "lambda"
+              }
             }
           ],
-          "type": "variable"
+          "callee": {
+            "name": "pkgs",
+            "path": [
+              {
+                "kind": "identifier",
+                "value": "legacy"
+              },
+              {
+                "kind": "identifier",
+                "value": "gnomeExtensions"
+              },
+              {
+                "kind": "identifier",
+                "value": "date-menu-formatter"
+              },
+              {
+                "kind": "identifier",
+                "value": "overrideAttrs"
+              }
+            ],
+            "type": "variable"
+          }
         }
       },
       "dependenciesDeclared": false,
@@ -9252,12 +9412,12 @@
       "dependenciesDeclared": false,
       "id": "pkgs.org.gnome.DejaDup",
       "meta": {
-        "description": "\n    Déjà Dup is a simple backup tool. It hides the complexity\n    of backing up the Right Way (encrypted, off-site, and regular)\n    and uses duplicity as the backend.\n  ",
+        "description": "\n    D\u00e9j\u00e0 Dup is a simple backup tool. It hides the complexity\n    of backing up the Right Way (encrypted, off-site, and regular)\n    and uses duplicity as the backend.\n  ",
         "license": "$l.gpl3Plus",
         "maintainers": [
           "doromiert"
         ],
-        "name": "Déjà Dup",
+        "name": "D\u00e9j\u00e0 Dup",
         "packageVersion": "50.1",
         "summary": "Simple backup tool",
         "tags": [
@@ -11198,7 +11358,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.com.calibre_ebook.calibre",
       "meta": {
-        "description": "\n    calibre is a powerful and easy to use e-book manager. Users say it’s\n    outstanding and a must-have. It’ll allow you to do nearly everything and\n    it takes things a step beyond normal e-book software. It’s also completely\n    free and open source and great for both casual users and computer experts.\n  ",
+        "description": "\n    calibre is a powerful and easy to use e-book manager. Users say it\u2019s\n    outstanding and a must-have. It\u2019ll allow you to do nearly everything and\n    it takes things a step beyond normal e-book software. It\u2019s also completely\n    free and open source and great for both casual users and computer experts.\n  ",
         "license": "$l.gpl3Plus",
         "maintainers": [
           "doromiert"
@@ -12809,7 +12969,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.distrobox",
       "meta": {
-        "description": "\n    Use any linux distribution inside your terminal. Enable both backward and\n    forward compatibility with software and freedom to use whatever distribution\n    you’re more comfortable with\n  ",
+        "description": "\n    Use any linux distribution inside your terminal. Enable both backward and\n    forward compatibility with software and freedom to use whatever distribution\n    you\u2019re more comfortable with\n  ",
         "license": "$l.gpl3Only",
         "maintainers": [
           "doromiert"
@@ -15064,7 +15224,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.emacs",
       "meta": {
-        "description": "\n    GNU Emacs is an extensible, customizable text editor—and more. At its core\n    is an interpreter for Emacs Lisp, a dialect of the Lisp programming\n    language with extensions to support text editing.\n\n    The features of GNU Emacs include: content-sensitive editing modes,\n    including syntax coloring, for a wide variety of file types including\n    plain text, source code, and HTML; complete built-in documentation,\n    including a tutorial for new users; full Unicode support for nearly all\n    human languages and their scripts; highly customizable, using Emacs Lisp\n    code or a graphical interface; a large number of extensions that add other\n    functionality, including a project planner, mail and news reader, debugger\n    interface, calendar, and more. Many of these extensions are distributed\n    with GNU Emacs; others are available separately.\n  ",
+        "description": "\n    GNU Emacs is an extensible, customizable text editor\u2014and more. At its core\n    is an interpreter for Emacs Lisp, a dialect of the Lisp programming\n    language with extensions to support text editing.\n\n    The features of GNU Emacs include: content-sensitive editing modes,\n    including syntax coloring, for a wide variety of file types including\n    plain text, source code, and HTML; complete built-in documentation,\n    including a tutorial for new users; full Unicode support for nearly all\n    human languages and their scripts; highly customizable, using Emacs Lisp\n    code or a graphical interface; a large number of extensions that add other\n    functionality, including a project planner, mail and news reader, debugger\n    interface, calendar, and more. Many of these extensions are distributed\n    with GNU Emacs; others are available separately.\n  ",
         "license": "$l.gpl3Plus",
         "maintainers": [
           "doromiert"
@@ -23328,14 +23488,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.org.gnome.Contacts",
       "meta": {
-        "description": "\n    GNOME’s integrated address book.\n  ",
+        "description": "\n    GNOME\u2019s integrated address book.\n  ",
         "license": "$l.gpl2Plus",
         "maintainers": [
           "doromiert"
         ],
         "name": "GNOME Contacts",
         "packageVersion": "50.0",
-        "summary": "GNOME’s integrated address book",
+        "summary": "GNOME\u2019s integrated address book",
         "tags": [
           "communication",
           "networking"
@@ -23736,7 +23896,7 @@
           "doromiert"
         ],
         "name": "Vencord",
-        "packageVersion": "1.15.3",
+        "packageVersion": "1.15.17",
         "summary": "Discord client modification with current bundler compatibility",
         "tags": [
           "communication",
@@ -23789,145 +23949,214 @@
                         },
                         "operator": "++",
                         "right": {
-                          "items": [
-                            {
-                              "type": "group",
-                              "value": {
-                                "arguments": [
+                          "type": "group",
+                          "value": {
+                            "arguments": [
+                              {
+                                "items": [
                                   {
-                                    "recursive": false,
-                                    "statements": [
-                                      {
-                                        "operator": "=",
-                                        "target": [
-                                          {
-                                            "kind": "identifier",
-                                            "value": "url"
-                                          }
-                                        ],
-                                        "type": "assignment",
-                                        "value": {
-                                          "multiline": false,
-                                          "parts": [
+                                    "type": "group",
+                                    "value": {
+                                      "arguments": [
+                                        {
+                                          "recursive": false,
+                                          "statements": [
                                             {
-                                              "type": "text",
-                                              "value": "https://github.com/Vendicated/Vencord/commit/ba8453ebac146b241b18409640b0548f37b9064e.patch"
+                                              "operator": "=",
+                                              "target": [
+                                                {
+                                                  "kind": "identifier",
+                                                  "value": "url"
+                                                }
+                                              ],
+                                              "type": "assignment",
+                                              "value": {
+                                                "multiline": false,
+                                                "parts": [
+                                                  {
+                                                    "type": "text",
+                                                    "value": "https://github.com/Vendicated/Vencord/commit/ba8453ebac146b241b18409640b0548f37b9064e.patch"
+                                                  }
+                                                ],
+                                                "type": "string"
+                                              }
+                                            },
+                                            {
+                                              "operator": "=",
+                                              "target": [
+                                                {
+                                                  "kind": "identifier",
+                                                  "value": "hash"
+                                                }
+                                              ],
+                                              "type": "assignment",
+                                              "value": {
+                                                "multiline": false,
+                                                "parts": [
+                                                  {
+                                                    "type": "text",
+                                                    "value": "sha256-G22LQCvObBPGo2flNaOBa5bRiEn/I8CHj1NB1BF9q7o="
+                                                  }
+                                                ],
+                                                "type": "string"
+                                              }
                                             }
                                           ],
-                                          "type": "string"
+                                          "type": "attr-set"
                                         }
+                                      ],
+                                      "callee": {
+                                        "name": "pkgs",
+                                        "path": [
+                                          {
+                                            "kind": "identifier",
+                                            "value": "legacy"
+                                          },
+                                          {
+                                            "kind": "identifier",
+                                            "value": "fetchurl"
+                                          }
+                                        ],
+                                        "type": "variable"
                                       },
-                                      {
-                                        "operator": "=",
-                                        "target": [
-                                          {
-                                            "kind": "identifier",
-                                            "value": "hash"
-                                          }
-                                        ],
-                                        "type": "assignment",
-                                        "value": {
-                                          "multiline": false,
-                                          "parts": [
+                                      "type": "call"
+                                    }
+                                  },
+                                  {
+                                    "type": "group",
+                                    "value": {
+                                      "arguments": [
+                                        {
+                                          "recursive": false,
+                                          "statements": [
                                             {
-                                              "type": "text",
-                                              "value": "sha256-G22LQCvObBPGo2flNaOBa5bRiEn/I8CHj1NB1BF9q7o="
+                                              "operator": "=",
+                                              "target": [
+                                                {
+                                                  "kind": "identifier",
+                                                  "value": "url"
+                                                }
+                                              ],
+                                              "type": "assignment",
+                                              "value": {
+                                                "multiline": false,
+                                                "parts": [
+                                                  {
+                                                    "type": "text",
+                                                    "value": "https://github.com/Vendicated/Vencord/commit/a764679e9f988903560f408d6615c709d71281ce.patch"
+                                                  }
+                                                ],
+                                                "type": "string"
+                                              }
+                                            },
+                                            {
+                                              "operator": "=",
+                                              "target": [
+                                                {
+                                                  "kind": "identifier",
+                                                  "value": "hash"
+                                                }
+                                              ],
+                                              "type": "assignment",
+                                              "value": {
+                                                "multiline": false,
+                                                "parts": [
+                                                  {
+                                                    "type": "text",
+                                                    "value": "sha256-WH/7b1tYvX4xcUsrXtQD7Hkae80DcF+KP+SZoMO8kUQ="
+                                                  }
+                                                ],
+                                                "type": "string"
+                                              }
                                             }
                                           ],
-                                          "type": "string"
+                                          "type": "attr-set"
                                         }
-                                      }
-                                    ],
-                                    "type": "attr-set"
+                                      ],
+                                      "callee": {
+                                        "name": "pkgs",
+                                        "path": [
+                                          {
+                                            "kind": "identifier",
+                                            "value": "legacy"
+                                          },
+                                          {
+                                            "kind": "identifier",
+                                            "value": "fetchurl"
+                                          }
+                                        ],
+                                        "type": "variable"
+                                      },
+                                      "type": "call"
+                                    }
                                   }
                                 ],
-                                "callee": {
-                                  "name": "pkgs",
-                                  "path": [
-                                    {
-                                      "kind": "identifier",
-                                      "value": "legacy"
-                                    },
-                                    {
-                                      "kind": "identifier",
-                                      "value": "fetchurl"
-                                    }
-                                  ],
-                                  "type": "variable"
-                                },
-                                "type": "call"
+                                "type": "list"
                               }
+                            ],
+                            "callee": {
+                              "arguments": [
+                                {
+                                  "type": "group",
+                                  "value": {
+                                    "arguments": [
+                                      {
+                                        "multiline": false,
+                                        "parts": [
+                                          {
+                                            "type": "text",
+                                            "value": "1.15.17"
+                                          }
+                                        ],
+                                        "type": "string"
+                                      }
+                                    ],
+                                    "callee": {
+                                      "arguments": [
+                                        {
+                                          "path": [
+                                            {
+                                              "kind": "identifier",
+                                              "value": "previous"
+                                            },
+                                            {
+                                              "kind": "identifier",
+                                              "value": "version"
+                                            }
+                                          ],
+                                          "type": "reference"
+                                        }
+                                      ],
+                                      "callee": {
+                                        "name": "lib",
+                                        "path": [
+                                          {
+                                            "kind": "identifier",
+                                            "value": "versionOlder"
+                                          }
+                                        ],
+                                        "type": "variable"
+                                      },
+                                      "type": "call"
+                                    },
+                                    "type": "call"
+                                  }
+                                }
+                              ],
+                              "callee": {
+                                "name": "lib",
+                                "path": [
+                                  {
+                                    "kind": "identifier",
+                                    "value": "optionals"
+                                  }
+                                ],
+                                "type": "variable"
+                              },
+                              "type": "call"
                             },
-                            {
-                              "type": "group",
-                              "value": {
-                                "arguments": [
-                                  {
-                                    "recursive": false,
-                                    "statements": [
-                                      {
-                                        "operator": "=",
-                                        "target": [
-                                          {
-                                            "kind": "identifier",
-                                            "value": "url"
-                                          }
-                                        ],
-                                        "type": "assignment",
-                                        "value": {
-                                          "multiline": false,
-                                          "parts": [
-                                            {
-                                              "type": "text",
-                                              "value": "https://github.com/Vendicated/Vencord/commit/a764679e9f988903560f408d6615c709d71281ce.patch"
-                                            }
-                                          ],
-                                          "type": "string"
-                                        }
-                                      },
-                                      {
-                                        "operator": "=",
-                                        "target": [
-                                          {
-                                            "kind": "identifier",
-                                            "value": "hash"
-                                          }
-                                        ],
-                                        "type": "assignment",
-                                        "value": {
-                                          "multiline": false,
-                                          "parts": [
-                                            {
-                                              "type": "text",
-                                              "value": "sha256-WH/7b1tYvX4xcUsrXtQD7Hkae80DcF+KP+SZoMO8kUQ="
-                                            }
-                                          ],
-                                          "type": "string"
-                                        }
-                                      }
-                                    ],
-                                    "type": "attr-set"
-                                  }
-                                ],
-                                "callee": {
-                                  "name": "pkgs",
-                                  "path": [
-                                    {
-                                      "kind": "identifier",
-                                      "value": "legacy"
-                                    },
-                                    {
-                                      "kind": "identifier",
-                                      "value": "fetchurl"
-                                    }
-                                  ],
-                                  "type": "variable"
-                                },
-                                "type": "call"
-                              }
-                            }
-                          ],
-                          "type": "list"
+                            "type": "call"
+                          }
                         },
                         "type": "binary"
                       }
@@ -30017,14 +30246,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.fuzzel",
       "meta": {
-        "description": "\n    Wayland-native application launcher, similar to rofi’s drun mode.\n  ",
+        "description": "\n    Wayland-native application launcher, similar to rofi\u2019s drun mode.\n  ",
         "license": null,
         "maintainers": [
           "doromiert"
         ],
         "name": "Fuzzel",
         "packageVersion": "1.14.1",
-        "summary": "Wayland-native application launcher, similar to rofi’s drun mode",
+        "summary": "Wayland-native application launcher, similar to rofi\u2019s drun mode",
         "tags": [
           "launchers",
           "productivity",
@@ -31408,7 +31637,7 @@
         ],
         "name": "Terminal Pinentry",
         "packageVersion": "1.3.2",
-        "summary": "GnuPG’s interface to passphrase input",
+        "summary": "GnuPG\u2019s interface to passphrase input",
         "tags": [
           "security",
           "privacy"
@@ -31457,7 +31686,7 @@
         ],
         "name": "GNOME Pinentry",
         "packageVersion": "1.3.2",
-        "summary": "GnuPG’s interface to passphrase input",
+        "summary": "GnuPG\u2019s interface to passphrase input",
         "tags": [
           "security",
           "privacy"
@@ -44964,14 +45193,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.alephone",
       "meta": {
-        "description": "\n    Aleph One is the open source continuation of Bungie’s Marathon 2 game engine.\n  ",
+        "description": "\n    Aleph One is the open source continuation of Bungie\u2019s Marathon 2 game engine.\n  ",
         "license": "$l.gpl3",
         "maintainers": [
           "doromiert"
         ],
         "name": "Aleph One",
         "packageVersion": "1.11",
-        "summary": "Aleph One is the open source continuation of Bungie’s Marathon 2 game engine",
+        "summary": "Aleph One is the open source continuation of Bungie\u2019s Marathon 2 game engine",
         "tags": [
           "gaming",
           "engine",
@@ -47444,7 +47673,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.com.chez.GrafX2",
       "meta": {
-        "description": "\n    GrafX2 is a bitmap paint program inspired by the Amiga programs ​Deluxe\n    Paint and Brilliance. Specialized in 256-color drawing, it includes a very\n    large number of tools and effects that make it particularly suitable for\n    pixel art, game graphics, and generally any detailed graphics painted with\n    a mouse.\n\n    The program is mostly developed on Haiku, Linux and Windows, but is also\n    portable on many other platforms.\n  ",
+        "description": "\n    GrafX2 is a bitmap paint program inspired by the Amiga programs \u200bDeluxe\n    Paint and Brilliance. Specialized in 256-color drawing, it includes a very\n    large number of tools and effects that make it particularly suitable for\n    pixel art, game graphics, and generally any detailed graphics painted with\n    a mouse.\n\n    The program is mostly developed on Haiku, Linux and Windows, but is also\n    portable on many other platforms.\n  ",
         "license": "$l.gpl2Plus",
         "maintainers": [
           "doromiert"
@@ -50034,7 +50263,7 @@
         ],
         "name": "Bun",
         "packageVersion": "1.3.13",
-        "summary": "Incredibly fast JavaScript runtime, bundler, transpiler and package manager – all in one",
+        "summary": "Incredibly fast JavaScript runtime, bundler, transpiler and package manager \u2013 all in one",
         "tags": [
           "development",
           "javascript",
@@ -52644,7 +52873,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.io.github.sameboy.SameBoy",
       "meta": {
-        "description": "\n    SameBoy is a user friendly Game Boy, Game Boy Color and Super\n    Game Boy emulator for macOS, Windows and Unix-like platforms.\n    SameBoy is extremely accurate and includes a wide range of\n    powerful debugging features, making it ideal for both casual\n    players and developers. In addition to accuracy and developer\n    capabilities, SameBoy has all the features one would expect from\n    an emulator – from save states to scaling filters.\n  ",
+        "description": "\n    SameBoy is a user friendly Game Boy, Game Boy Color and Super\n    Game Boy emulator for macOS, Windows and Unix-like platforms.\n    SameBoy is extremely accurate and includes a wide range of\n    powerful debugging features, making it ideal for both casual\n    players and developers. In addition to accuracy and developer\n    capabilities, SameBoy has all the features one would expect from\n    an emulator \u2013 from save states to scaling filters.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
@@ -56302,7 +56531,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.com.js8call.JS8Call",
       "meta": {
-        "description": "\n    JS8Call is software using the JS8 Digital Mode providing weak signal\n    keyboard to keyboard messaging to Amateur Radio Operators.\n\n    JS8Call-Improved is a community-driven evolution of JS8Call,\n    bringing modern features, active development, and long-term\n    support to HF digital communication. It’s fully compatible with\n    existing JS8Call versions while adding new capabilities and\n    refinements.\n  ",
+        "description": "\n    JS8Call is software using the JS8 Digital Mode providing weak signal\n    keyboard to keyboard messaging to Amateur Radio Operators.\n\n    JS8Call-Improved is a community-driven evolution of JS8Call,\n    bringing modern features, active development, and long-term\n    support to HF digital communication. It\u2019s fully compatible with\n    existing JS8Call versions while adding new capabilities and\n    refinements.\n  ",
         "license": "$l.gpl3Plus",
         "maintainers": [
           "doromiert"
@@ -59252,7 +59481,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.kubescape",
       "meta": {
-        "description": "\n    Kubescape is the first open-source tool for testing if Kubernetes is\n    deployed securely according to multiple frameworks: regulatory, customized\n    company policies and DevSecOps best practices, such as the NSA-CISA and\n    the MITRE ATT&CK®.\n    Kubescape scans K8s clusters, YAML files, and HELM charts, and detect\n    misconfigurations and software vulnerabilities at early stages of the\n    CI/CD pipeline and provides a risk score instantly and risk trends over\n    time. Kubescape integrates natively with other DevOps tools, including\n    Jenkins, CircleCI and Github workflows.\n  ",
+        "description": "\n    Kubescape is the first open-source tool for testing if Kubernetes is\n    deployed securely according to multiple frameworks: regulatory, customized\n    company policies and DevSecOps best practices, such as the NSA-CISA and\n    the MITRE ATT&CK\u00ae.\n    Kubescape scans K8s clusters, YAML files, and HELM charts, and detect\n    misconfigurations and software vulnerabilities at early stages of the\n    CI/CD pipeline and provides a risk score instantly and risk trends over\n    time. Kubescape integrates natively with other DevOps tools, including\n    Jenkins, CircleCI and Github workflows.\n  ",
         "license": "$l.asl20",
         "maintainers": [
           "doromiert"
@@ -59352,7 +59581,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.kubeshark",
       "meta": {
-        "description": "\n    The API traffic viewer for Kubernetes providing real-time, protocol-aware visibility into Kubernetes’ internal network,\n    Think TCPDump and Wireshark re-invented for Kubernetes\n    capturing, dissecting and monitoring all traffic and payloads going in, out and across containers, pods, nodes and clusters.\n  ",
+        "description": "\n    The API traffic viewer for Kubernetes providing real-time, protocol-aware visibility into Kubernetes\u2019 internal network,\n    Think TCPDump and Wireshark re-invented for Kubernetes\n    capturing, dissecting and monitoring all traffic and payloads going in, out and across containers, pods, nodes and clusters.\n  ",
         "license": "$l.asl20",
         "maintainers": [
           "doromiert"
@@ -62179,14 +62408,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.netbird",
       "meta": {
-        "description": "\n    Connect your devices into a single secure private WireGuard®-based mesh network with SSO/MFA and simple access controls.\n  ",
+        "description": "\n    Connect your devices into a single secure private WireGuard\u00ae-based mesh network with SSO/MFA and simple access controls.\n  ",
         "license": "$l.bsd3",
         "maintainers": [
           "doromiert"
         ],
         "name": "NetBird",
         "packageVersion": "0.71.4",
-        "summary": "Connect your devices into a single secure private WireGuard®-based mesh network with SSO/MFA and simple access controls",
+        "summary": "Connect your devices into a single secure private WireGuard\u00ae-based mesh network with SSO/MFA and simple access controls",
         "tags": [
           "networking",
           "vpn",
@@ -64738,7 +64967,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.luakit",
       "meta": {
-        "description": "\n    Luakit is a highly configurable browser framework based on the WebKit web\n    content engine and the GTK+ toolkit. It is very fast, extensible with Lua,\n    and licensed under the GNU GPLv3 license. It is primarily targeted at\n    power users, developers and anyone who wants to have fine-grained control\n    over their web browser’s behaviour and interface.\n  ",
+        "description": "\n    Luakit is a highly configurable browser framework based on the WebKit web\n    content engine and the GTK+ toolkit. It is very fast, extensible with Lua,\n    and licensed under the GNU GPLv3 license. It is primarily targeted at\n    power users, developers and anyone who wants to have fine-grained control\n    over their web browser\u2019s behaviour and interface.\n  ",
         "license": "$l.gpl3Only",
         "maintainers": [
           "doromiert"
@@ -67897,7 +68126,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.dprint",
       "meta": {
-        "description": "\n    dprint is a pluggable and configurable code formatting platform written in Rust.\n    It offers multiple WASM plugins to support various languages. It's written in\n    Rust, so it’s small, fast, and portable.\n  ",
+        "description": "\n    dprint is a pluggable and configurable code formatting platform written in Rust.\n    It offers multiple WASM plugins to support various languages. It's written in\n    Rust, so it\u2019s small, fast, and portable.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
@@ -86558,14 +86787,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.netcat",
       "meta": {
-        "description": "\n    Utility which reads and writes data across network connections — LibreSSL implementation.\n  ",
+        "description": "\n    Utility which reads and writes data across network connections \u2014 LibreSSL implementation.\n  ",
         "license": null,
         "maintainers": [
           "doromiert"
         ],
         "name": "LibreSSL Netcat",
         "packageVersion": "4.2.1",
-        "summary": "Utility which reads and writes data across network connections — LibreSSL implementation",
+        "summary": "Utility which reads and writes data across network connections \u2014 LibreSSL implementation",
         "tags": [
           "networking",
           "diagnostics",
@@ -88725,7 +88954,7 @@
         "maintainers": [
           "doromiert"
         ],
-        "name": "LÖVE",
+        "name": "L\u00d6VE",
         "packageVersion": "11.5",
         "summary": "Lua-based 2D game engine/scripting language",
         "tags": [
@@ -101456,7 +101685,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.diamond",
       "meta": {
-        "description": "\n    DIAMOND is a sequence aligner for protein and translated DNA searches, designed for high performance analysis of big sequence data. The key features are:\n    - Pairwise alignment of proteins and translated DNA at 100x-10,000x speed of BLAST.\n    - Frameshift alignments for long read analysis.\n    - Low resource requirements and suitable for running on standard desktops or laptops.\n    - Various output formats, including BLAST pairwise, tabular and XML, as well as taxonomic classification.\n\n    When using the tool in published research, please cite:\n    - Buchfink B, Reuter K, Drost HG, \"Sensitive protein alignments at tree-of-life scale using DIAMOND\", Nature Methods 18, 366–368 (2021). doi:10.1038/s41592-021-01101-x\n  ",
+        "description": "\n    DIAMOND is a sequence aligner for protein and translated DNA searches, designed for high performance analysis of big sequence data. The key features are:\n    - Pairwise alignment of proteins and translated DNA at 100x-10,000x speed of BLAST.\n    - Frameshift alignments for long read analysis.\n    - Low resource requirements and suitable for running on standard desktops or laptops.\n    - Various output formats, including BLAST pairwise, tabular and XML, as well as taxonomic classification.\n\n    When using the tool in published research, please cite:\n    - Buchfink B, Reuter K, Drost HG, \"Sensitive protein alignments at tree-of-life scale using DIAMOND\", Nature Methods 18, 366\u2013368 (2021). doi:10.1038/s41592-021-01101-x\n  ",
         "license": "$l.gpl3Plus",
         "maintainers": [
           "doromiert"
@@ -102506,7 +102735,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.pari",
       "meta": {
-        "description": "\n    PARI/GP is a widely used computer algebra system designed for fast\n    computations in number theory (factorizations, algebraic number theory,\n    elliptic curves...), but also contains a large number of other useful\n    functions to compute with mathematical entities such as matrices,\n    polynomials, power series, algebraic numbers etc., and a lot of\n    transcendental functions. PARI is also available as a C library to allow\n    for faster computations.\n\n    Originally developed by Henri Cohen and his co-workers (Université\n    Bordeaux I, France), PARI is now under the GPL and maintained by Karim\n    Belabas with the help of many volunteer contributors.\n\n    - PARI is a C library, allowing fast computations.\n    - gp is an easy-to-use interactive shell giving access to the PARI\n      functions.\n    - GP is the name of gp's scripting language.\n    - gp2c, the GP-to-C compiler, combines the best of both worlds by\n      compiling GP scripts to the C language and transparently loading the\n      resulting functions into gp. (gp2c-compiled scripts will typically run\n      3 or 4 times faster.) gp2c currently only understands a subset of the\n      GP language.\n  ",
+        "description": "\n    PARI/GP is a widely used computer algebra system designed for fast\n    computations in number theory (factorizations, algebraic number theory,\n    elliptic curves...), but also contains a large number of other useful\n    functions to compute with mathematical entities such as matrices,\n    polynomials, power series, algebraic numbers etc., and a lot of\n    transcendental functions. PARI is also available as a C library to allow\n    for faster computations.\n\n    Originally developed by Henri Cohen and his co-workers (Universit\u00e9\n    Bordeaux I, France), PARI is now under the GPL and maintained by Karim\n    Belabas with the help of many volunteer contributors.\n\n    - PARI is a C library, allowing fast computations.\n    - gp is an easy-to-use interactive shell giving access to the PARI\n      functions.\n    - GP is the name of gp's scripting language.\n    - gp2c, the GP-to-C compiler, combines the best of both worlds by\n      compiling GP scripts to the C language and transparently loading the\n      resulting functions into gp. (gp2c-compiled scripts will typically run\n      3 or 4 times faster.) gp2c currently only understands a subset of the\n      GP language.\n  ",
         "license": "$l.gpl2Plus",
         "maintainers": [
           "doromiert"
@@ -108508,7 +108737,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.bibutils",
       "meta": {
-        "description": "\n    The bibutils program set interconverts between various bibliography formats using a common MODS-format XML intermediate. For example, one can convert RIS-format files to Bibtex by doing two transformations: RIS->MODS->Bibtex. By using a common intermediate for N formats, only 2N programs are required and not N²-N. These programs operate on the command line and are styled after standard UNIX-like filters.\n  ",
+        "description": "\n    The bibutils program set interconverts between various bibliography formats using a common MODS-format XML intermediate. For example, one can convert RIS-format files to Bibtex by doing two transformations: RIS->MODS->Bibtex. By using a common intermediate for N formats, only 2N programs are required and not N\u00b2-N. These programs operate on the command line and are styled after standard UNIX-like filters.\n  ",
         "license": "$l.gpl2Only",
         "maintainers": [
           "doromiert"
@@ -109066,14 +109295,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.boringtun",
       "meta": {
-        "description": "\n    Userspace WireGuard® implementation in Rust.\n  ",
+        "description": "\n    Userspace WireGuard\u00ae implementation in Rust.\n  ",
         "license": "$l.bsd3",
         "maintainers": [
           "doromiert"
         ],
         "name": "BoringTun",
         "packageVersion": "0.6.0",
-        "summary": "Userspace WireGuard® implementation in Rust",
+        "summary": "Userspace WireGuard\u00ae implementation in Rust",
         "tags": [
           "networking",
           "vpn",
@@ -117915,7 +118144,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.lockbook-desktop",
       "meta": {
-        "description": "\n    Write notes, sketch ideas, and store files in one secure place.\n    Share seamlessly, keep data synced, and access it on any\n    platform—even offline. Lockbook encrypts files so even we\n    can’t see them, but don’t take our word for it:\n    Lockbook is 100% open-source.\n  ",
+        "description": "\n    Write notes, sketch ideas, and store files in one secure place.\n    Share seamlessly, keep data synced, and access it on any\n    platform\u2014even offline. Lockbook encrypts files so even we\n    can\u2019t see them, but don\u2019t take our word for it:\n    Lockbook is 100% open-source.\n  ",
         "license": "$l.unlicense",
         "maintainers": [
           "doromiert"
@@ -118628,14 +118857,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.howdy",
       "meta": {
-        "description": "\n    Windows Hello™ style facial authentication for Linux.\n  ",
+        "description": "\n    Windows Hello\u2122 style facial authentication for Linux.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
         ],
         "name": "Howdy",
         "packageVersion": "3.0.0",
-        "summary": "Windows Hello™ style facial authentication for Linux",
+        "summary": "Windows Hello\u2122 style facial authentication for Linux",
         "tags": [
           "security",
           "authentication",
@@ -120264,7 +120493,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.com.st.STM32CubeMX",
       "meta": {
-        "description": "\n    A graphical tool that allows a very easy configuration of STM32\n    microcontrollers and microprocessors, as well as the generation of the\n    corresponding initialization C code for the Arm® Cortex®-M core or a\n    partial Linux® Device Tree for Arm® Cortex®-A core), through a\n    step-by-step process.\n  ",
+        "description": "\n    A graphical tool that allows a very easy configuration of STM32\n    microcontrollers and microprocessors, as well as the generation of the\n    corresponding initialization C code for the Arm\u00ae Cortex\u00ae-M core or a\n    partial Linux\u00ae Device Tree for Arm\u00ae Cortex\u00ae-A core), through a\n    step-by-step process.\n  ",
         "license": "$l.unfree",
         "maintainers": [
           "doromiert"
@@ -124064,14 +124293,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.io.gitlab.stone_kingdoms.StoneKingdoms",
       "meta": {
-        "description": "\n    Real-time strategy game made with LÖVE based on the original Stronghold by Firefly studios.\n  ",
+        "description": "\n    Real-time strategy game made with L\u00d6VE based on the original Stronghold by Firefly studios.\n  ",
         "license": null,
         "maintainers": [
           "doromiert"
         ],
         "name": "Stone Kingdoms",
         "packageVersion": "0.6.1",
-        "summary": "Real-time strategy game made with LÖVE based on the original Stronghold by Firefly studios",
+        "summary": "Real-time strategy game made with L\u00d6VE based on the original Stronghold by Firefly studios",
         "tags": [
           "gaming",
           "real-time-strategy",
@@ -128227,12 +128456,12 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.protege",
       "meta": {
-        "description": "\n    Protégé Desktop is a feature rich ontology editing environment with full\n    support for the OWL 2 Web Ontology Language, and direct in-memory\n    connections to description logic reasoners.\n  ",
+        "description": "\n    Prot\u00e9g\u00e9 Desktop is a feature rich ontology editing environment with full\n    support for the OWL 2 Web Ontology Language, and direct in-memory\n    connections to description logic reasoners.\n  ",
         "license": "$l.bsd2",
         "maintainers": [
           "doromiert"
         ],
-        "name": "Protégé",
+        "name": "Prot\u00e9g\u00e9",
         "packageVersion": "5.6.8",
         "summary": "Free and open-source OWL 2 ontology editor",
         "tags": [
@@ -129017,14 +129246,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.pixelflasher",
       "meta": {
-        "description": "\n    Pixel™ phone flashing GUI utility with features.\n  ",
+        "description": "\n    Pixel\u2122 phone flashing GUI utility with features.\n  ",
         "license": "$l.agpl3Plus",
         "maintainers": [
           "doromiert"
         ],
         "name": "PixelFlasher",
         "packageVersion": "8.14.3.1",
-        "summary": "Pixel™ phone flashing GUI utility with features",
+        "summary": "Pixel\u2122 phone flashing GUI utility with features",
         "tags": [
           "system",
           "administration",
@@ -130106,7 +130335,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.irpf",
       "meta": {
-        "description": "\n    Brazillian government application for reporting income tax.\n\n    IRFP - Imposto de Renda Pessoa Física - Receita Federal do Brasil.\n  ",
+        "description": "\n    Brazillian government application for reporting income tax.\n\n    IRFP - Imposto de Renda Pessoa F\u00edsica - Receita Federal do Brasil.\n  ",
         "license": "$l.unfree",
         "maintainers": [
           "doromiert"
@@ -130361,14 +130590,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.sideswap",
       "meta": {
-        "description": "\n    Cross‑platform, non‑custodial wallet and atomic swap marketplace for the Liquid Network.\n  ",
+        "description": "\n    Cross\u2011platform, non\u2011custodial wallet and atomic swap marketplace for the Liquid Network.\n  ",
         "license": "$l.gpl3Only",
         "maintainers": [
           "doromiert"
         ],
         "name": "SideSwap",
         "packageVersion": "1.9.0",
-        "summary": "Cross‑platform, non‑custodial wallet and atomic swap marketplace for the Liquid Network",
+        "summary": "Cross\u2011platform, non\u2011custodial wallet and atomic swap marketplace for the Liquid Network",
         "tags": [
           "finance",
           "wallet",
@@ -132010,7 +132239,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.lsd2dsl",
       "meta": {
-        "description": "\n    A decompiler for ABBYY Lingvo’s proprietary dictionaries.\n  ",
+        "description": "\n    A decompiler for ABBYY Lingvo\u2019s proprietary dictionaries.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
@@ -133356,14 +133585,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.pokefinder",
       "meta": {
-        "description": "\n    Cross platform Pokémon RNG tool.\n  ",
+        "description": "\n    Cross platform Pok\u00e9mon RNG tool.\n  ",
         "license": "$l.gpl3Only",
         "maintainers": [
           "doromiert"
         ],
-        "name": "PokéFinder",
+        "name": "Pok\u00e9Finder",
         "packageVersion": "4.3.2",
-        "summary": "Cross platform Pokémon RNG tool",
+        "summary": "Cross platform Pok\u00e9mon RNG tool",
         "tags": [
           "gaming",
           "pokemon",
@@ -135315,12 +135544,12 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.autenticacao-gov-pt-bin",
       "meta": {
-        "description": "\n    This package provides the official Portuguese Citizen Card middleware (Autenticação.gov),\n    extracted from AMA’s Flatpak release. It enables authentication and digital signing using\n    the Portuguese eID system.\n\n    On NixOS, it works with a supported card reader and Citizen Card, as long as\n    `services.pcscd.enable = true` is set in the system configuration.\n\n    Notes:\n      - Depends on xerces-c 3.2.3, which is no longer in nixpkgs. This package includes a version\n        override to restore it for compatibility.\n\n      - The application uses hardcoded paths for libraries and binaries. To accommodate this,\n        `proot` is used at runtime to simulate a traditional filesystem layout. This allows the\n        binary to run unmodified, though it may introduce minor latency.\n\n      - A desktop entry is included for integration with graphical environments.\n\n    Building from source is possible, but upstream disables signing in source builds. Using the\n    official binary avoids this limitation and provides full functionality.\n  ",
+        "description": "\n    This package provides the official Portuguese Citizen Card middleware (Autentica\u00e7\u00e3o.gov),\n    extracted from AMA\u2019s Flatpak release. It enables authentication and digital signing using\n    the Portuguese eID system.\n\n    On NixOS, it works with a supported card reader and Citizen Card, as long as\n    `services.pcscd.enable = true` is set in the system configuration.\n\n    Notes:\n      - Depends on xerces-c 3.2.3, which is no longer in nixpkgs. This package includes a version\n        override to restore it for compatibility.\n\n      - The application uses hardcoded paths for libraries and binaries. To accommodate this,\n        `proot` is used at runtime to simulate a traditional filesystem layout. This allows the\n        binary to run unmodified, though it may introduce minor latency.\n\n      - A desktop entry is included for integration with graphical environments.\n\n    Building from source is possible, but upstream disables signing in source builds. Using the\n    official binary avoids this limitation and provides full functionality.\n  ",
         "license": "$l.eupl12",
         "maintainers": [
           "doromiert"
         ],
-        "name": "Autenticação.gov",
+        "name": "Autentica\u00e7\u00e3o.gov",
         "packageVersion": "3.14.0",
         "summary": "Middleware for Electronic Identification in Portugal (with precompiled binaries by AMA)",
         "tags": [
@@ -135367,7 +135596,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.go-hass-agent",
       "meta": {
-        "description": "\n    Go Hass Agent is an application to expose sensors, controls, and events\n    from a device to Home Assistant. You can think of it as something similar\n    to the Home Assistant companion app for mobile devices, but for your\n    desktop, server, Raspberry Pi, Arduino, toaster, whatever. If it can run\n    Go and Linux, it can run Go Hass Agent!\n\n    Out of the box, Go Hass Agent will report lots of details about the system\n    it is running on. You can extend it with additional sensors and controls\n    by hooking it up to MQTT. You can extend it even further with your own\n    custom sensors and controls with scripts/programs.\n\n    You can then use these sensors, controls, or events in any automations and\n    dashboards, just like the companion app or any other “thing” you've added\n    into Home Assistant.\n  ",
+        "description": "\n    Go Hass Agent is an application to expose sensors, controls, and events\n    from a device to Home Assistant. You can think of it as something similar\n    to the Home Assistant companion app for mobile devices, but for your\n    desktop, server, Raspberry Pi, Arduino, toaster, whatever. If it can run\n    Go and Linux, it can run Go Hass Agent!\n\n    Out of the box, Go Hass Agent will report lots of details about the system\n    it is running on. You can extend it with additional sensors and controls\n    by hooking it up to MQTT. You can extend it even further with your own\n    custom sensors and controls with scripts/programs.\n\n    You can then use these sensors, controls, or events in any automations and\n    dashboards, just like the companion app or any other \u201cthing\u201d you've added\n    into Home Assistant.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
@@ -137072,14 +137301,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.algolia-cli",
       "meta": {
-        "description": "\n    Algolia’s official CLI devtool.\n  ",
+        "description": "\n    Algolia\u2019s official CLI devtool.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
         ],
         "name": "Algolia CLI",
         "packageVersion": "1.8.4",
-        "summary": "Algolia’s official CLI devtool",
+        "summary": "Algolia\u2019s official CLI devtool",
         "tags": [
           "development",
           "search",
@@ -139544,7 +139773,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.alchemy",
       "meta": {
-        "description": "\n    Alchemy is an open drawing project aimed at exploring how we can sketch,\n    draw, and create on computers in new ways. Alchemy isn’t software for\n    creating finished artwork, but rather a sketching environment that\n    focuses on the absolute initial stage of the creation process.\n    Experimental in nature, Alchemy lets you brainstorm visually to explore\n    an expanded range of ideas and possibilities in a serendipitous way.\n  ",
+        "description": "\n    Alchemy is an open drawing project aimed at exploring how we can sketch,\n    draw, and create on computers in new ways. Alchemy isn\u2019t software for\n    creating finished artwork, but rather a sketching environment that\n    focuses on the absolute initial stage of the creation process.\n    Experimental in nature, Alchemy lets you brainstorm visually to explore\n    an expanded range of ideas and possibilities in a serendipitous way.\n  ",
         "license": "$l.gpl3Plus",
         "maintainers": [
           "doromiert"
@@ -142896,7 +143125,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.auto-multiple-choice",
       "meta": {
-        "description": "\n    Create, manage and mark multiple-choice questionnaires.\n    auto-multiple-choice features automated or manual formatting with\n    LaTeX, shuffling of questions and answers and automated marking using\n    Optical Mark Recognition.\n\n    Questionnaires can be created using either a very simple text syntax,\n    AMC-TXT, or LaTeX. In the latter case, your TeXLive installation must\n    be combined with this package.  This can be done in configuration.nix\n    as follows:\n\n    <screen>\n    …\n    environment.systemPackages = with pkgs; [\n      auto-multiple-choice\n      (texliveFull.withPackages (_: [auto-multiple-choice.tex]))\n    ];\n    </screen>\n\n    For usage instructions, see documentation at the project's homepage.\n  ",
+        "description": "\n    Create, manage and mark multiple-choice questionnaires.\n    auto-multiple-choice features automated or manual formatting with\n    LaTeX, shuffling of questions and answers and automated marking using\n    Optical Mark Recognition.\n\n    Questionnaires can be created using either a very simple text syntax,\n    AMC-TXT, or LaTeX. In the latter case, your TeXLive installation must\n    be combined with this package.  This can be done in configuration.nix\n    as follows:\n\n    <screen>\n    \u2026\n    environment.systemPackages = with pkgs; [\n      auto-multiple-choice\n      (texliveFull.withPackages (_: [auto-multiple-choice.tex]))\n    ];\n    </screen>\n\n    For usage instructions, see documentation at the project's homepage.\n  ",
         "license": "$l.gpl2Plus",
         "maintainers": [
           "doromiert"
@@ -144036,14 +144265,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.asciigraph",
       "meta": {
-        "description": "\n    Lightweight ASCII line graph ╭┈╯ command line app.\n  ",
+        "description": "\n    Lightweight ASCII line graph \u256d\u2508\u256f command line app.\n  ",
         "license": "$l.bsd3",
         "maintainers": [
           "doromiert"
         ],
         "name": "asciigraph",
         "packageVersion": "0.7.3",
-        "summary": "Lightweight ASCII line graph ╭┈╯ command line app",
+        "summary": "Lightweight ASCII line graph \u256d\u2508\u256f command line app",
         "tags": [
           "graphics",
           "charts",
@@ -144557,7 +144786,7 @@
         "maintainers": [
           "doromiert"
         ],
-        "name": "ÁNYK",
+        "name": "\u00c1NYK",
         "packageVersion": "3.48.0",
         "summary": "Tool for filling forms for the Hungarian government",
         "tags": [
@@ -149283,7 +149512,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.beatprints",
       "meta": {
-        "description": "\n    Create eye-catching, Pinterest-style music posters effortlessly. BeatPrints integrates with Spotify and LRClib API to help you design custom posters for your favorite tracks or albums. 🍀\n  ",
+        "description": "\n    Create eye-catching, Pinterest-style music posters effortlessly. BeatPrints integrates with Spotify and LRClib API to help you design custom posters for your favorite tracks or albums. \ud83c\udf40\n  ",
         "license": "$l.cc-by-nc-sa-40",
         "maintainers": [
           "doromiert"
@@ -157096,14 +157325,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.carbon-now-cli",
       "meta": {
-        "description": "\n    Beautiful images of your code — from right inside your terminal.\n  ",
+        "description": "\n    Beautiful images of your code \u2014 from right inside your terminal.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
         ],
         "name": "carbon-now-cli",
         "packageVersion": "2.1.0",
-        "summary": "Beautiful images of your code — from right inside your terminal",
+        "summary": "Beautiful images of your code \u2014 from right inside your terminal",
         "tags": [
           "graphics",
           "code",
@@ -158787,14 +159016,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.caido-desktop",
       "meta": {
-        "description": "\n    Caido Desktop — lightweight web security auditing toolkit.\n  ",
+        "description": "\n    Caido Desktop \u2014 lightweight web security auditing toolkit.\n  ",
         "license": "$l.unfree",
         "maintainers": [
           "doromiert"
         ],
         "name": "Caido Desktop",
         "packageVersion": "0.56.0",
-        "summary": "Caido Desktop — lightweight web security auditing toolkit",
+        "summary": "Caido Desktop \u2014 lightweight web security auditing toolkit",
         "tags": [
           "security",
           "web",
@@ -159094,14 +159323,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.btrfs-list",
       "meta": {
-        "description": "\n    Get a nice tree-style view of your btrfs subvolumes/snapshots, including their size, à la 'zfs list'.\n  ",
+        "description": "\n    Get a nice tree-style view of your btrfs subvolumes/snapshots, including their size, \u00e0 la 'zfs list'.\n  ",
         "license": "$l.gpl2Only",
         "maintainers": [
           "doromiert"
         ],
         "name": "btrfs-list",
         "packageVersion": "2.4",
-        "summary": "Get a nice tree-style view of your btrfs subvolumes/snapshots, including their size, à la 'zfs list'",
+        "summary": "Get a nice tree-style view of your btrfs subvolumes/snapshots, including their size, \u00e0 la 'zfs list'",
         "tags": [
           "storage",
           "btrfs",
@@ -165138,14 +165367,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.cunicu",
       "meta": {
-        "description": "\n    Zeroconf peer-to-peer mesh VPN using Wireguard® and Interactive Connectivity Establishment (ICE).\n  ",
+        "description": "\n    Zeroconf peer-to-peer mesh VPN using Wireguard\u00ae and Interactive Connectivity Establishment (ICE).\n  ",
         "license": "$l.asl20",
         "maintainers": [
           "doromiert"
         ],
         "name": "cunicu",
         "packageVersion": "0.12.0",
-        "summary": "Zeroconf peer-to-peer mesh VPN using Wireguard® and Interactive Connectivity Establishment (ICE)",
+        "summary": "Zeroconf peer-to-peer mesh VPN using Wireguard\u00ae and Interactive Connectivity Establishment (ICE)",
         "tags": [
           "networking",
           "vpn",
@@ -167767,14 +167996,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.cursor-clip",
       "meta": {
-        "description": "\n    Cursor Clip - GTK4 Clipboard Manager with dynamic positioning. Features a Windows 11–style clipboard history, adapted to native GNOME design.\n  ",
+        "description": "\n    Cursor Clip - GTK4 Clipboard Manager with dynamic positioning. Features a Windows 11\u2013style clipboard history, adapted to native GNOME design.\n  ",
         "license": "$l.gpl3Only",
         "maintainers": [
           "doromiert"
         ],
         "name": "Cursor Clip",
         "packageVersion": "0-unstable-2026-02-10",
-        "summary": "Cursor Clip - GTK4 Clipboard Manager with dynamic positioning. Features a Windows 11–style clipboard history, adapted to native GNOME design",
+        "summary": "Cursor Clip - GTK4 Clipboard Manager with dynamic positioning. Features a Windows 11\u2013style clipboard history, adapted to native GNOME design",
         "tags": [
           "system",
           "administration",
@@ -168605,7 +168834,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.demucs-rs",
       "meta": {
-        "description": "\n    A native Rust implementation of HTDemucs v4 — state-of-the-art music\n    source separation. Splits any song into individual stems (drums, bass,\n    vocals, etc.) using GPU-accelerated inference via Burn.\n\n    Model weights are downloaded automatically from Hugging Face on first\n    use and cached for future runs.\n  ",
+        "description": "\n    A native Rust implementation of HTDemucs v4 \u2014 state-of-the-art music\n    source separation. Splits any song into individual stems (drums, bass,\n    vocals, etc.) using GPU-accelerated inference via Burn.\n\n    Model weights are downloaded automatically from Hugging Face on first\n    use and cached for future runs.\n  ",
         "license": "$l.asl20",
         "maintainers": [
           "doromiert"
@@ -170857,14 +171086,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.diffnav",
       "meta": {
-        "description": "\n    Git diff pager based on delta but with a file tree, à la GitHub.\n  ",
+        "description": "\n    Git diff pager based on delta but with a file tree, \u00e0 la GitHub.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
         ],
         "name": "diffnav",
         "packageVersion": "0.11.0",
-        "summary": "Git diff pager based on delta but with a file tree, à la GitHub",
+        "summary": "Git diff pager based on delta but with a file tree, \u00e0 la GitHub",
         "tags": [
           "development",
           "git",
@@ -174648,7 +174877,7 @@
         ],
         "name": "Doing",
         "packageVersion": "2.1.88",
-        "summary": "Command line tool for keeping track of what you’re doing and tracking what you’ve done",
+        "summary": "Command line tool for keeping track of what you\u2019re doing and tracking what you\u2019ve done",
         "tags": [
           "office",
           "time-tracking",
@@ -177109,7 +177338,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.ekho",
       "meta": {
-        "description": "\n    Ekho (余音) is a free, open source and multilingual text-to-speech (TTS)\n    software. It supports Cantonese (Chinese dialect spoken in Hong Kong and\n    part of Guangdong province), Mandarin (standard Chinese), Zhaoan Hakka\n    (a dialect in Taiwan), Tibetan, Ngangien (an ancient Chinese before\n    Yuan Dynasty) and Korean (in trial).\n  ",
+        "description": "\n    Ekho (\u4f59\u97f3) is a free, open source and multilingual text-to-speech (TTS)\n    software. It supports Cantonese (Chinese dialect spoken in Hong Kong and\n    part of Guangdong province), Mandarin (standard Chinese), Zhaoan Hakka\n    (a dialect in Taiwan), Tibetan, Ngangien (an ancient Chinese before\n    Yuan Dynasty) and Korean (in trial).\n  ",
         "license": "$l.gpl2Plus",
         "maintainers": [
           "doromiert"
@@ -182177,7 +182406,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.easyroam-connect-desktop",
       "meta": {
-        "description": "\n    Using this software you can easily connect your device to eduroam® by simply logging in with your DFN-AAI account.\n  ",
+        "description": "\n    Using this software you can easily connect your device to eduroam\u00ae by simply logging in with your DFN-AAI account.\n  ",
         "license": "$l.unfree",
         "maintainers": [
           "doromiert"
@@ -189531,7 +189760,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.fzf-preview",
       "meta": {
-        "description": "\n    fzf-preview is a lightweight Bash script designed to enhance the user experience\n    with fzf (fuzzy finder) by providing instant previews of files directly in the\n    fzf preview pane. It supports a wide variety of filetypes—including images and\n    text—and delivers relevant file information in the terminal. The script aims to\n    be simple, fast, and highly compatible, making it a useful tool for anyone\n    leveraging fzf for file navigation or search.\n  ",
+        "description": "\n    fzf-preview is a lightweight Bash script designed to enhance the user experience\n    with fzf (fuzzy finder) by providing instant previews of files directly in the\n    fzf preview pane. It supports a wide variety of filetypes\u2014including images and\n    text\u2014and delivers relevant file information in the terminal. The script aims to\n    be simple, fast, and highly compatible, making it a useful tool for anyone\n    leveraging fzf for file navigation or search.\n  ",
         "license": "$l.gpl3Only",
         "maintainers": [
           "doromiert"
@@ -193329,7 +193558,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.framework-tool-tui",
       "meta": {
-        "description": "\n    A snappy TUI dashboard for controlling and monitoring your Framework Laptop hardware —\n    charging, privacy, lighting, USB PD ports, and more.\n  ",
+        "description": "\n    A snappy TUI dashboard for controlling and monitoring your Framework Laptop hardware \u2014\n    charging, privacy, lighting, USB PD ports, and more.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
@@ -200654,7 +200883,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.genefer",
       "meta": {
-        "description": "\n    genefer is an OpenMP® application on CPU and an OpenCL™ application on GPU.\n    It performs a fast probable primality test for numbers of the form b^2n + 1 with the Fermat test.\n  ",
+        "description": "\n    genefer is an OpenMP\u00ae application on CPU and an OpenCL\u2122 application on GPU.\n    It performs a fast probable primality test for numbers of the form b^2n + 1 with the Fermat test.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
@@ -208478,7 +208707,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.gmap",
       "meta": {
-        "description": "\n    gmap helps you understand your Git repository at a glance — not\n    just what changed, but when, how much, and by whom. Visualize\n    commit activity over time, spot churn-heavy files, explore\n    contributor dynamics, and more — all from your terminal.\n\n    Built for developers who live in the CLI and want quick,\n    powerful insights.\n  ",
+        "description": "\n    gmap helps you understand your Git repository at a glance \u2014 not\n    just what changed, but when, how much, and by whom. Visualize\n    commit activity over time, spot churn-heavy files, explore\n    contributor dynamics, and more \u2014 all from your terminal.\n\n    Built for developers who live in the CLI and want quick,\n    powerful insights.\n  ",
         "license": "$l.mit",
         "maintainers": [
           "doromiert"
@@ -208682,7 +208911,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.unknown.gnuapl",
       "meta": {
-        "description": "\n    GNU APL is a free interpreter for the programming language APL, with an\n    (almost) complete implementation of ISO standard 13751 aka.  Programming\n    Language APL, Extended.  GNU APL was written and is being maintained by\n    Jürgen Sauermann.\n  ",
+        "description": "\n    GNU APL is a free interpreter for the programming language APL, with an\n    (almost) complete implementation of ISO standard 13751 aka.  Programming\n    Language APL, Extended.  GNU APL was written and is being maintained by\n    J\u00fcrgen Sauermann.\n  ",
         "license": "$l.gpl3Plus",
         "maintainers": [
           "doromiert"
@@ -219434,7 +219663,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "827d48282d8ce3af6c72598a2c24f171e6843361"
+                                "value": "a52f1207b9d75fc7d3eb36f2d3a45733944adc8c"
                               }
                             ],
                             "type": "string"
@@ -219454,7 +219683,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "sha256-ht4YF9q9gFroQNqJrcF3lKQ6WwtEg1sdxASjaW9swYo="
+                                "value": "sha256-3u8BfXuJPvkqKuBSUlcI0OPiPlNW2AShgUH+0oRbF5U="
                               }
                             ],
                             "type": "string"
@@ -219853,7 +220082,7 @@
           "doromiert"
         ],
         "name": "codex-usage",
-        "packageVersion": "unstable-2026-10-02",
+        "packageVersion": "51.1",
         "summary": "GNOME Shell codex-usage extension",
         "tags": [
           "gnome",
@@ -219865,263 +220094,75 @@
       "provider": {
         "kind": "build",
         "expression": {
-          "arguments": [
-            {
-              "recursive": false,
-              "statements": [
+          "type": "let",
+          "body": {
+            "arguments": [
+              {
+                "recursive": false,
+                "statements": [],
+                "type": "attr-set"
+              }
+            ],
+            "callee": {
+              "arguments": [
                 {
-                  "operator": "=",
-                  "target": [
-                    {
-                      "kind": "identifier",
-                      "value": "pname"
-                    }
-                  ],
-                  "type": "assignment",
+                  "type": "group",
                   "value": {
-                    "multiline": false,
-                    "parts": [
-                      {
-                        "type": "text",
-                        "value": "gnome-shell-extension-codex-usage"
-                      }
-                    ],
-                    "type": "string"
-                  }
-                },
-                {
-                  "operator": "=",
-                  "target": [
-                    {
-                      "kind": "identifier",
-                      "value": "version"
-                    }
-                  ],
-                  "type": "assignment",
-                  "value": {
-                    "multiline": false,
-                    "parts": [
-                      {
-                        "type": "text",
-                        "value": "unstable-2026-10-02"
-                      }
-                    ],
-                    "type": "string"
-                  }
-                },
-                {
-                  "operator": "=",
-                  "target": [
-                    {
-                      "kind": "identifier",
-                      "value": "src"
-                    }
-                  ],
-                  "type": "assignment",
-                  "value": {
-                    "arguments": [
-                      {
-                        "recursive": false,
-                        "statements": [
-                          {
-                            "operator": "=",
-                            "target": [
-                              {
-                                "kind": "identifier",
-                                "value": "owner"
-                              }
-                            ],
-                            "type": "assignment",
-                            "value": {
-                              "multiline": false,
-                              "parts": [
-                                {
-                                  "type": "text",
-                                  "value": "kevinpita"
-                                }
-                              ],
-                              "type": "string"
-                            }
-                          },
-                          {
-                            "operator": "=",
-                            "target": [
-                              {
-                                "kind": "identifier",
-                                "value": "repo"
-                              }
-                            ],
-                            "type": "assignment",
-                            "value": {
-                              "multiline": false,
-                              "parts": [
-                                {
-                                  "type": "text",
-                                  "value": "codex-usage-extension"
-                                }
-                              ],
-                              "type": "string"
-                            }
-                          },
-                          {
-                            "operator": "=",
-                            "target": [
-                              {
-                                "kind": "identifier",
-                                "value": "rev"
-                              }
-                            ],
-                            "type": "assignment",
-                            "value": {
-                              "multiline": false,
-                              "parts": [
-                                {
-                                  "type": "text",
-                                  "value": "7db16662f37f20c2215ff6526d2e3487c51e2824"
-                                }
-                              ],
-                              "type": "string"
-                            }
-                          },
-                          {
-                            "operator": "=",
-                            "target": [
-                              {
-                                "kind": "identifier",
-                                "value": "hash"
-                              }
-                            ],
-                            "type": "assignment",
-                            "value": {
-                              "multiline": false,
-                              "parts": [
-                                {
-                                  "type": "text",
-                                  "value": "sha256-GQcfn5+7fA9ASeDP50vVsiQFUw2GfcvhrkPrpliEztg="
-                                }
-                              ],
-                              "type": "string"
-                            }
-                          }
-                        ],
-                        "type": "attr-set"
-                      }
-                    ],
-                    "callee": {
-                      "name": "pkgs",
+                    "left": {
                       "path": [
                         {
                           "kind": "identifier",
-                          "value": "legacy"
-                        },
-                        {
-                          "kind": "identifier",
-                          "value": "fetchFromGitHub"
+                          "value": "source"
                         }
                       ],
-                      "type": "variable"
+                      "type": "reference"
                     },
-                    "type": "call"
-                  }
-                },
-                {
-                  "operator": "=",
-                  "target": [
-                    {
-                      "kind": "identifier",
-                      "value": "nativeBuildInputs"
-                    }
-                  ],
-                  "type": "assignment",
-                  "value": {
-                    "items": [
-                      {
-                        "name": "pkgs",
-                        "path": [
-                          {
-                            "kind": "identifier",
-                            "value": "legacy"
-                          },
-                          {
-                            "kind": "identifier",
-                            "value": "glib"
-                          }
-                        ],
-                        "type": "variable"
-                      }
-                    ],
-                    "type": "list"
-                  }
-                },
-                {
-                  "operator": "=",
-                  "target": [
-                    {
-                      "kind": "identifier",
-                      "value": "dontBuild"
-                    }
-                  ],
-                  "type": "assignment",
-                  "value": {
-                    "kind": "true",
-                    "type": "literal",
-                    "value": true
-                  }
-                },
-                {
-                  "operator": "=",
-                  "target": [
-                    {
-                      "kind": "identifier",
-                      "value": "installPhase"
-                    }
-                  ],
-                  "type": "assignment",
-                  "value": {
-                    "multiline": true,
-                    "parts": [
-                      {
-                        "type": "text",
-                        "value": "\n    runHook preInstall\n    destination=\"$out/share/gnome-shell/extensions/codex-usage@kevinpita.dev\"\n    mkdir -p \"$destination\"\n    cp -r . \"$destination/\"\n    rm -rf \"$destination/.git\" \"$destination/flake.nix\" \"$destination/flake.lock\" \"$destination/tests\"\n    if test -d \"$destination/schemas\"; then\n      glib-compile-schemas --strict \"$destination/schemas\"\n    fi\n    runHook postInstall\n  "
-                      }
-                    ],
-                    "type": "string"
-                  }
-                },
-                {
-                  "operator": "=",
-                  "target": [
-                    {
-                      "kind": "identifier",
-                      "value": "passthru"
+                    "operator": "+",
+                    "right": {
+                      "multiline": false,
+                      "parts": [
+                        {
+                          "type": "text",
+                          "value": "/package.nix"
+                        }
+                      ],
+                      "type": "string"
                     },
-                    {
-                      "kind": "identifier",
-                      "value": "extensionUuid"
-                    }
-                  ],
-                  "type": "assignment",
-                  "value": {
-                    "multiline": false,
-                    "parts": [
-                      {
-                        "type": "text",
-                        "value": "codex-usage@kevinpita.dev"
-                      }
-                    ],
-                    "type": "string"
+                    "type": "binary"
                   }
-                },
+                }
+              ],
+              "callee": {
+                "name": "pkgs",
+                "path": [
+                  {
+                    "kind": "identifier",
+                    "value": "legacy"
+                  },
+                  {
+                    "kind": "identifier",
+                    "value": "callPackage"
+                  }
+                ],
+                "type": "variable"
+              },
+              "type": "call"
+            },
+            "type": "call"
+          },
+          "statements": [
+            {
+              "operator": "=",
+              "target": [
                 {
-                  "operator": "=",
-                  "target": [
-                    {
-                      "kind": "identifier",
-                      "value": "meta"
-                    }
-                  ],
-                  "type": "assignment",
-                  "value": {
+                  "kind": "identifier",
+                  "value": "source"
+                }
+              ],
+              "type": "assignment",
+              "value": {
+                "arguments": [
+                  {
                     "recursive": false,
                     "statements": [
                       {
@@ -220129,7 +220170,7 @@
                         "target": [
                           {
                             "kind": "identifier",
-                            "value": "description"
+                            "value": "owner"
                           }
                         ],
                         "type": "assignment",
@@ -220138,7 +220179,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "GNOME Shell codex-usage extension"
+                              "value": "doromiert"
                             }
                           ],
                           "type": "string"
@@ -220149,23 +220190,19 @@
                         "target": [
                           {
                             "kind": "identifier",
-                            "value": "platforms"
+                            "value": "repo"
                           }
                         ],
                         "type": "assignment",
                         "value": {
-                          "name": "lib",
-                          "path": [
+                          "multiline": false,
+                          "parts": [
                             {
-                              "kind": "identifier",
-                              "value": "platforms"
-                            },
-                            {
-                              "kind": "identifier",
-                              "value": "linux"
+                              "type": "text",
+                              "value": "codex-usage-extension"
                             }
                           ],
-                          "type": "variable"
+                          "type": "string"
                         }
                       },
                       {
@@ -220173,52 +220210,63 @@
                         "target": [
                           {
                             "kind": "identifier",
-                            "value": "license"
+                            "value": "rev"
                           }
                         ],
                         "type": "assignment",
                         "value": {
-                          "name": "lib",
-                          "path": [
+                          "multiline": false,
+                          "parts": [
                             {
-                              "kind": "identifier",
-                              "value": "licenses"
-                            },
-                            {
-                              "kind": "identifier",
-                              "value": "mit"
+                              "type": "text",
+                              "value": "c817bcba3f93b794ba8a7edd95fdd645f69173ba"
                             }
                           ],
-                          "type": "variable"
+                          "type": "string"
+                        }
+                      },
+                      {
+                        "operator": "=",
+                        "target": [
+                          {
+                            "kind": "identifier",
+                            "value": "hash"
+                          }
+                        ],
+                        "type": "assignment",
+                        "value": {
+                          "multiline": false,
+                          "parts": [
+                            {
+                              "type": "text",
+                              "value": "sha256-Re361NqrQiI+pVeDRNfMQ+GVWPRirtdBFP1sfQVp3xY="
+                            }
+                          ],
+                          "type": "string"
                         }
                       }
                     ],
                     "type": "attr-set"
                   }
-                }
-              ],
-              "type": "attr-set"
-            }
-          ],
-          "callee": {
-            "name": "pkgs",
-            "path": [
-              {
-                "kind": "identifier",
-                "value": "legacy"
-              },
-              {
-                "kind": "identifier",
-                "value": "stdenvNoCC"
-              },
-              {
-                "kind": "identifier",
-                "value": "mkDerivation"
+                ],
+                "callee": {
+                  "name": "pkgs",
+                  "path": [
+                    {
+                      "kind": "identifier",
+                      "value": "legacy"
+                    },
+                    {
+                      "kind": "identifier",
+                      "value": "fetchFromGitHub"
+                    }
+                  ],
+                  "type": "variable"
+                },
+                "type": "call"
               }
-            ],
-            "type": "variable"
-          },
-          "type": "call"
+            }
+          ]
         }
       },
       "target": [
@@ -223893,7 +223941,7 @@
                                 "parts": [
                                   {
                                     "type": "text",
-                                    "value": "e9661f6f460d87fe9f43dba3c1f6a1a7cc3784e6"
+                                    "value": "890555e05a2ab339d0314472c1c34cdcbb0883d7"
                                   }
                                 ],
                                 "type": "string"
@@ -223913,7 +223961,7 @@
                                 "parts": [
                                   {
                                     "type": "text",
-                                    "value": "sha256-4+QcP3V1js+vv9EJ7fw4W7N24sefrUES5dSGVqLXCiY="
+                                    "value": "sha256-UhIseN0gPcsXIqP7y+zh16W8jzt8kkQrJT07o8mcdCI="
                                   }
                                 ],
                                 "type": "string"
@@ -226548,7 +226596,7 @@
         "license": "$l.napalm",
         "maintainers": [],
         "name": "dash-stacks",
-        "packageVersion": "0-unstable-2026-12-01",
+        "packageVersion": "0-unstable-2026-12-07",
         "summary": "macOS-style folder stacks for the GNOME dash",
         "tags": [
           "desktops",
@@ -226683,7 +226731,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "55ec0e7fd50941a8b46b41b0a26fe99d9c6de275"
+                              "value": "5b8406ba68d5e07ccfd1a36182b8455ec89b85ac"
                             }
                           ],
                           "type": "string"
@@ -226703,7 +226751,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "sha256-RSmcwKfcpb1xyDPF6PB71gGv9MKgZUaizX5MWZNKAy0="
+                              "value": "sha256-9QqUzTkzdYM0KhJgh/5352sOxs//Rp38UyyHN/ZxtWM="
                             }
                           ],
                           "type": "string"
@@ -227731,7 +227779,7 @@
           "doromiert"
         ],
         "name": "Keyslot Quick Settings",
-        "packageVersion": "0.4.0",
+        "packageVersion": "0.4.1",
         "summary": "Open and lock Keyslot from GNOME 50 Quick Settings",
         "tags": [
           "gnome",
@@ -229547,7 +229595,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "42cb9267029b6e7b81cdeae69920bf8af9e91d0f"
+                                "value": "c75a91d0501055a107e58e092095ed9a0316a8ff"
                               }
                             ],
                             "type": "string"
@@ -229567,7 +229615,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "sha256-Cxh+fkK6apyjaWkR4aDrcrR6gYA+Pi2WBtDnNF10f9U="
+                                "value": "sha256-kb+t++NbTBLmNQxLtZm+8TS/YzgVp0YIGqY/1fSy4W4="
                               }
                             ],
                             "type": "string"
@@ -229922,14 +229970,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.com.neg-zero.app-library",
       "meta": {
-        "description": "XDG categories, persistent icon animations, custom ordering and per-user recents. Supports GNOME Shell 50 and optional Blur My Shell integration.",
+        "description": "XDG categories, persistent icon animations, custom ordering and per-user recents. Supports GNOME Shell 50 and 51 and optional Blur My Shell integration.",
         "id": "com.neg-zero.app-library",
         "license": "$l.gpl3Plus",
         "maintainers": [
           "doromiert"
         ],
         "name": "App Library",
-        "packageVersion": "0.1.6",
+        "packageVersion": "0.1.7",
         "summary": "A paginated GNOME application library",
         "tags": [
           "desktops",
@@ -230013,7 +230061,7 @@
                                 "parts": [
                                   {
                                     "type": "text",
-                                    "value": "1a2838679c3107ba11307c95c21fe6679b08ede9"
+                                    "value": "b2d2eb4343f8c4dcce27af49cdb24df463ae4bab"
                                   }
                                 ],
                                 "type": "string"
@@ -230033,7 +230081,7 @@
                                 "parts": [
                                   {
                                     "type": "text",
-                                    "value": "sha256-gKnNN5qKmDcqzmLlIfR6nsnK/+4DnivEB8LwtMfIM0c="
+                                    "value": "sha256-qiRXE6ZifhYpWwUUBut/vpZ2Atb/6wvbLVbop7FuNZM="
                                   }
                                 ],
                                 "type": "string"
@@ -230111,14 +230159,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.com.neg-zero.zenos-aod",
       "meta": {
-        "description": "Live filtered windows preserve foreground colors, with optional grayscale, native lockscreen extension interoperability, temporary dark mode and randomized pixel shifting. Manual lock remains available.",
+        "description": "Live filtered windows preserve foreground colors, with optional grayscale and independent blue output dimming, native lockscreen extension interoperability, temporary dark mode and randomized pixel shifting. Manual lock remains available.",
         "id": "com.neg-zero.zenos-aod",
         "license": "$l.gpl3Plus",
         "maintainers": [
           "doromiert"
         ],
         "name": "ZenOS Always On Display",
-        "packageVersion": "0.1.9",
+        "packageVersion": "0.1.11",
         "summary": "Live windows or the native GNOME lockscreen on a dim black display",
         "tags": [
           "gnome",
@@ -230254,7 +230302,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "3fd9d74ca8ea780b4d68303648aa73365877fdb3"
+                              "value": "36b7962ac0942657a98c2e8ddbd9a7ad1c73d6f3"
                             }
                           ],
                           "type": "string"
@@ -230274,7 +230322,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "sha256-+BVr+kgioWesGmQm/BFWbLM27evOKzMGHcf6egtUn60="
+                              "value": "sha256-uHZqjSI+lOMZLKq3Dl6xm+BXkuvkf+mF9ozQZ/YvXxg="
                             }
                           ],
                           "type": "string"
@@ -230534,15 +230582,15 @@
       "dependenciesDeclared": false,
       "id": "pkgs.io.github.ztrahmet.rounded-window-corners-native",
       "meta": {
-        "description": "Alternate to Rounded Window Corners Reborn. GNOME50 port of Ahmet Öztürk's extension, with sharp rendering enabled by default. Disable other corner extensions before enabling this one.",
+        "description": "Alternate to Rounded Window Corners Reborn. GNOME51 port of Ahmet \u00d6zt\u00fcrk's extension, with sharp rendering enabled by default. Disable other corner extensions before enabling this one.",
         "id": "io.github.ztrahmet.rounded-window-corners-native",
         "license": "$l.gpl3Plus",
         "maintainers": [
           "doromiert"
         ],
         "name": "Rounded Window Corners Native",
-        "packageVersion": "51.1-gnome50.5",
-        "summary": "Sharp fractional-scale rounded corners for GNOME50",
+        "packageVersion": "51.1-gnome51.1",
+        "summary": "Sharp fractional-scale rounded corners for GNOME51",
         "tags": [
           "gnome",
           "extensions",
@@ -230677,7 +230725,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "947eafa5822ec65c748a9648aabe209e72cabf75"
+                              "value": "958103e5bca563e6a9d29f5bfd5975a70261b160"
                             }
                           ],
                           "type": "string"
@@ -230697,7 +230745,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "sha256-ohvGN6omJF+9zQ2lsSExnLERo+4noG9nuOaG1Nx+SjY="
+                              "value": "sha256-Uxsihu1TpASEAN2fqQsGGhrp0zOE8XhB8lmQR/N8BbU="
                             }
                           ],
                           "type": "string"
@@ -230995,6 +231043,547 @@
         "app",
         "steambrew",
         "millennium"
+      ]
+    },
+    {
+      "categoryTarget": [
+        "apps",
+        "graphics",
+        "color-mixer"
+      ],
+      "dependenciesDeclared": false,
+      "id": "pkgs.com.neg-zero.ColorMixer",
+      "meta": {
+        "description": "\n    Edit per-monitor brightness-slider curves, SDR gamma, contrast and six color ranges for\n    each HDR monitor. Includes shared SDR references and a window mirror.\n    Requires the optional grading backend in the running GNOME compositor.\n    Personal profiles remain user settings; native HDR bypasses the grade.\n  ",
+        "id": "com.neg-zero.ColorMixer",
+        "license": "$l.napl",
+        "maintainers": [
+          "doromiert"
+        ],
+        "name": "Color Mixer",
+        "packageVersion": "0.2.0",
+        "summary": "Per-monitor SDR appearance controls with native HDR bypass",
+        "tags": [
+          "graphics",
+          "color",
+          "hdr",
+          "gnome",
+          "gtk4"
+        ],
+        "zenosVersion": "1.0.0"
+      },
+      "provider": {
+        "expression": {
+          "body": {
+            "arguments": [
+              {
+                "recursive": false,
+                "statements": [
+                  {
+                    "operator": "=",
+                    "target": [
+                      {
+                        "kind": "identifier",
+                        "value": "pkgs"
+                      }
+                    ],
+                    "type": "assignment",
+                    "value": {
+                      "name": "pkgs",
+                      "path": [
+                        {
+                          "kind": "identifier",
+                          "value": "legacy"
+                        }
+                      ],
+                      "type": "variable"
+                    }
+                  }
+                ],
+                "type": "attr-set"
+              }
+            ],
+            "callee": {
+              "arguments": [
+                {
+                  "type": "group",
+                  "value": {
+                    "left": {
+                      "path": [
+                        {
+                          "kind": "identifier",
+                          "value": "source"
+                        }
+                      ],
+                      "type": "reference"
+                    },
+                    "operator": "+",
+                    "right": {
+                      "multiline": false,
+                      "parts": [
+                        {
+                          "type": "text",
+                          "value": "/default.nix"
+                        }
+                      ],
+                      "type": "string"
+                    },
+                    "type": "binary"
+                  }
+                }
+              ],
+              "callee": {
+                "name": "pkgs",
+                "path": [
+                  {
+                    "kind": "identifier",
+                    "value": "legacy"
+                  },
+                  {
+                    "kind": "identifier",
+                    "value": "callPackage"
+                  }
+                ],
+                "type": "variable"
+              },
+              "type": "call"
+            },
+            "type": "call"
+          },
+          "statements": [
+            {
+              "operator": "=",
+              "target": [
+                {
+                  "kind": "identifier",
+                  "value": "source"
+                }
+              ],
+              "type": "assignment",
+              "value": {
+                "segment": {
+                  "kind": "identifier",
+                  "value": "outPath"
+                },
+                "type": "selection",
+                "value": {
+                  "type": "group",
+                  "value": {
+                    "arguments": [
+                      {
+                        "recursive": false,
+                        "statements": [
+                          {
+                            "operator": "=",
+                            "target": [
+                              {
+                                "kind": "identifier",
+                                "value": "owner"
+                              }
+                            ],
+                            "type": "assignment",
+                            "value": {
+                              "multiline": false,
+                              "parts": [
+                                {
+                                  "type": "text",
+                                  "value": "zenos-n"
+                                }
+                              ],
+                              "type": "string"
+                            }
+                          },
+                          {
+                            "operator": "=",
+                            "target": [
+                              {
+                                "kind": "identifier",
+                                "value": "repo"
+                              }
+                            ],
+                            "type": "assignment",
+                            "value": {
+                              "multiline": false,
+                              "parts": [
+                                {
+                                  "type": "text",
+                                  "value": "color-mixer"
+                                }
+                              ],
+                              "type": "string"
+                            }
+                          },
+                          {
+                            "operator": "=",
+                            "target": [
+                              {
+                                "kind": "identifier",
+                                "value": "rev"
+                              }
+                            ],
+                            "type": "assignment",
+                            "value": {
+                              "multiline": false,
+                              "parts": [
+                                {
+                                  "type": "text",
+                                  "value": "81122726b7cdbbe6c6542bd3ba2a518398030e03"
+                                }
+                              ],
+                              "type": "string"
+                            }
+                          },
+                          {
+                            "operator": "=",
+                            "target": [
+                              {
+                                "kind": "identifier",
+                                "value": "hash"
+                              }
+                            ],
+                            "type": "assignment",
+                            "value": {
+                              "multiline": false,
+                              "parts": [
+                                {
+                                  "type": "text",
+                                  "value": "sha256-UQ+ULTExzCkf28o8RGfi6Sk5tkgMZIjhbcAHOyz1eI4="
+                                }
+                              ],
+                              "type": "string"
+                            }
+                          }
+                        ],
+                        "type": "attr-set"
+                      }
+                    ],
+                    "callee": {
+                      "name": "pkgs",
+                      "path": [
+                        {
+                          "kind": "identifier",
+                          "value": "legacy"
+                        },
+                        {
+                          "kind": "identifier",
+                          "value": "fetchFromGitHub"
+                        }
+                      ],
+                      "type": "variable"
+                    },
+                    "type": "call"
+                  }
+                }
+              }
+            }
+          ],
+          "type": "let"
+        },
+        "kind": "build"
+      },
+      "target": [
+        "com",
+        "neg-zero",
+        "ColorMixer"
+      ]
+    },
+    {
+      "categoryTarget": [
+        "desktops",
+        "gnome",
+        "extensions",
+        "customize-clock-on-lock-screen"
+      ],
+      "dependenciesDeclared": false,
+      "id": "pkgs.com.neg-zero.gnome-lockscreen-clock",
+      "meta": {
+        "description": "Custom lockscreen clock preserving the native clock when disabled.",
+        "id": "com.neg-zero.gnome-lockscreen-clock",
+        "license": "$l.gpl3Only",
+        "maintainers": [
+          "doromiert"
+        ],
+        "name": "Customize Clock on Lock Screen",
+        "packageVersion": "51.1",
+        "summary": "Custom lockscreen clock with GNOME51 lifecycle fixes",
+        "tags": [
+          "gnome",
+          "extensions"
+        ],
+        "zenosVersion": "1.0.0"
+      },
+      "provider": {
+        "expression": {
+          "body": {
+            "arguments": [
+              {
+                "recursive": false,
+                "statements": [],
+                "type": "attr-set"
+              }
+            ],
+            "callee": {
+              "arguments": [
+                {
+                  "type": "group",
+                  "value": {
+                    "left": {
+                      "path": [
+                        {
+                          "kind": "identifier",
+                          "value": "source"
+                        }
+                      ],
+                      "type": "reference"
+                    },
+                    "operator": "+",
+                    "right": {
+                      "multiline": false,
+                      "parts": [
+                        {
+                          "type": "text",
+                          "value": "/package.nix"
+                        }
+                      ],
+                      "type": "string"
+                    },
+                    "type": "binary"
+                  }
+                }
+              ],
+              "callee": {
+                "name": "pkgs",
+                "path": [
+                  {
+                    "kind": "identifier",
+                    "value": "legacy"
+                  },
+                  {
+                    "kind": "identifier",
+                    "value": "callPackage"
+                  }
+                ],
+                "type": "variable"
+              },
+              "type": "call"
+            },
+            "type": "call"
+          },
+          "statements": [
+            {
+              "operator": "=",
+              "target": [
+                {
+                  "kind": "identifier",
+                  "value": "source"
+                }
+              ],
+              "type": "assignment",
+              "value": {
+                "arguments": [
+                  {
+                    "recursive": false,
+                    "statements": [
+                      {
+                        "operator": "=",
+                        "target": [
+                          {
+                            "kind": "identifier",
+                            "value": "owner"
+                          }
+                        ],
+                        "type": "assignment",
+                        "value": {
+                          "multiline": false,
+                          "parts": [
+                            {
+                              "type": "text",
+                              "value": "doromiert"
+                            }
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      {
+                        "operator": "=",
+                        "target": [
+                          {
+                            "kind": "identifier",
+                            "value": "repo"
+                          }
+                        ],
+                        "type": "assignment",
+                        "value": {
+                          "multiline": false,
+                          "parts": [
+                            {
+                              "type": "text",
+                              "value": "gnome-lockscreen-clock"
+                            }
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      {
+                        "operator": "=",
+                        "target": [
+                          {
+                            "kind": "identifier",
+                            "value": "rev"
+                          }
+                        ],
+                        "type": "assignment",
+                        "value": {
+                          "multiline": false,
+                          "parts": [
+                            {
+                              "type": "text",
+                              "value": "5243642913beb0b93bea5491ba5cda888bf0192c"
+                            }
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      {
+                        "operator": "=",
+                        "target": [
+                          {
+                            "kind": "identifier",
+                            "value": "hash"
+                          }
+                        ],
+                        "type": "assignment",
+                        "value": {
+                          "multiline": false,
+                          "parts": [
+                            {
+                              "type": "text",
+                              "value": "sha256-UBe5rRCdUQ0sdiLZwpWITAiQkayKmSoeOxmmOtbwgLo="
+                            }
+                          ],
+                          "type": "string"
+                        }
+                      }
+                    ],
+                    "type": "attr-set"
+                  }
+                ],
+                "callee": {
+                  "name": "pkgs",
+                  "path": [
+                    {
+                      "kind": "identifier",
+                      "value": "legacy"
+                    },
+                    {
+                      "kind": "identifier",
+                      "value": "fetchFromGitHub"
+                    }
+                  ],
+                  "type": "variable"
+                },
+                "type": "call"
+              }
+            }
+          ],
+          "type": "let"
+        },
+        "kind": "build"
+      },
+      "target": [
+        "com",
+        "neg-zero",
+        "gnome-lockscreen-clock"
+      ]
+    },
+    {
+      "categoryTarget": [
+        "system",
+        "kernel",
+        "latest"
+      ],
+      "dependenciesDeclared": false,
+      "id": "pkgs.org.zenos.kernel.latest",
+      "meta": {
+        "description": "The binary-cache-backed latest kernel from the pinned NixOS 26.11 package set. Select explicitly with system.kernel.package to update the kernel independently of the desktop.",
+        "id": "org.zenos.kernel.latest",
+        "license": "$l.gpl2Only",
+        "maintainers": [
+          "doromiert"
+        ],
+        "name": "Linux latest",
+        "packageVersion": "7.3.7",
+        "summary": "Upstream Linux 7.3.7 kernel",
+        "tags": [
+          "kernel",
+          "desktop"
+        ],
+        "zenosVersion": "1.0.0"
+      },
+      "provider": {
+        "expression": {
+          "segment": {
+            "kind": "identifier",
+            "value": "kernel"
+          },
+          "type": "selection",
+          "value": {
+            "segment": {
+              "kind": "identifier",
+              "value": "linuxPackages_latest"
+            },
+            "type": "selection",
+            "value": {
+              "segment": {
+                "kind": "identifier",
+                "value": "x86_64-linux"
+              },
+              "type": "selection",
+              "value": {
+                "segment": {
+                  "kind": "identifier",
+                  "value": "legacyPackages"
+                },
+                "type": "selection",
+                "value": {
+                  "type": "group",
+                  "value": {
+                    "arguments": [
+                      {
+                        "multiline": false,
+                        "parts": [
+                          {
+                            "type": "text",
+                            "value": "github:NixOS/nixpkgs/dd3cfcafd3168dacca0c76edcb40f60247041ade"
+                          }
+                        ],
+                        "type": "string"
+                      }
+                    ],
+                    "callee": {
+                      "name": "lib",
+                      "path": [
+                        {
+                          "kind": "identifier",
+                          "value": "getFlake"
+                        }
+                      ],
+                      "type": "variable"
+                    },
+                    "type": "call"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "kind": "build"
+      },
+      "target": [
+        "org",
+        "zenos",
+        "kernel",
+        "latest"
       ]
     }
   ]

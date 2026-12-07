@@ -8,7 +8,6 @@ pkgs.testers.runNixOSTest {
     imports = [ zenosModule ];
     # Keep test instrumentation visible despite the installed desktop's quiet boot.
     boot.consoleLogLevel = lib.mkForce 7;
-    boot.initrd.verbose = lib.mkForce true;
     environment.systemPackages = [ zenDsl pkgs.python3 pkgs.nix ];
     zenos.system.installed-base.enable = true;
     zenos.system.packages.byCategories.apps = {

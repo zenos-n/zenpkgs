@@ -6,7 +6,6 @@ pkgs.testers.runNixOSTest {
   nodes.machine = { lib, ... }: {
     imports = [ zenosModule ];
     boot.consoleLogLevel = lib.mkForce 7;
-    boot.initrd.verbose = lib.mkForce true;
     zenos.system.packages.byCategories.apps.ai.codex = true;
     users.users.alice = {
       isNormalUser = true;

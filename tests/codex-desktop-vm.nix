@@ -13,7 +13,6 @@ pkgs.testers.runNixOSTest {
       (pkgs.path + "/nixos/tests/common/x11.nix")
     ];
     boot.consoleLogLevel = lib.mkForce 7;
-    boot.initrd.verbose = lib.mkForce true;
     zenos.system.installed-base.enable = true;
     zenos.system.packages.byCategories.apps.ai.codex-desktop = true;
     test-support.displayManager.auto.user = "alice";

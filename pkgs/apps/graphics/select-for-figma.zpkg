@@ -18,6 +18,6 @@ _meta = {
 build = $pkgs.legacy.callPackage (($pkgs.legacy.fetchFromGitHub {
   owner = "doromiert";
   repo = "select-for-figma";
-  rev = "e9661f6f460d87fe9f43dba3c1f6a1a7cc3784e6";
-  hash = "sha256-4+QcP3V1js+vv9EJ7fw4W7N24sefrUES5dSGVqLXCiY=";
+  rev = "890555e05a2ab339d0314472c1c34cdcbb0883d7";
+  hash = "sha256-UhIseN0gPcsXIqP7y+zh16W8jzt8kkQrJT07o8mcdCI=";
 }) + "/package.nix") { pkgs = $pkgs.legacy; };

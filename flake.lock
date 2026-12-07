@@ -671,17 +671,17 @@
     "source-blankbox": {
       "flake": false,
       "locked": {
-        "lastModified": 1795003213,
-        "narHash": "sha256-2b/qbj5kGxg8hdJkFaFAeEkml0Gca+ahkx9qNVj2/ig=",
+        "lastModified": 1796654876,
+        "narHash": "sha256-VaBJXdkzqAfw5f90EvssPhvc8yWBIbeIRtV4aHIrqQ8=",
         "owner": "zenos-n",
         "repo": "blankbox",
-        "rev": "de00b7a086f9cf9db7b23fcc65fb0b93057868b0",
+        "rev": "2334b666e760ac1d7edc7300cca678d06d93aa2c",
         "type": "github"
       },
       "original": {
         "owner": "zenos-n",
         "repo": "blankbox",
-        "rev": "de00b7a086f9cf9db7b23fcc65fb0b93057868b0",
+        "rev": "2334b666e760ac1d7edc7300cca678d06d93aa2c",
         "type": "github"
       }
     },
@@ -705,17 +705,17 @@
     "source-galeria": {
       "flake": false,
       "locked": {
-        "lastModified": 1795615284,
-        "narHash": "sha256-c/GNDBJlIzeiwX+85YBhnOEh9DXKPn1MEp+5htmjFDw=",
+        "lastModified": 1796654302,
+        "narHash": "sha256-ttx0Lhih84GXYxUDxS6OJcXwtuWCLIodd+BVCZf6pNs=",
         "owner": "zenos-n",
         "repo": "galeria",
-        "rev": "24244d9627fdfb5374f8f447e31e2de0cbd5355d",
+        "rev": "43c7352225f0a3a8c4cca3dd7a32e18962c62497",
         "type": "github"
       },
       "original": {
         "owner": "zenos-n",
         "repo": "galeria",
-        "rev": "24244d9627fdfb5374f8f447e31e2de0cbd5355d",
+        "rev": "43c7352225f0a3a8c4cca3dd7a32e18962c62497",
         "type": "github"
       }
     },
@@ -828,34 +828,34 @@
     "source-keyslot-extension": {
       "flake": false,
       "locked": {
-        "lastModified": 1793623916,
-        "narHash": "sha256-9e25ztcp4hqX122vlwjALsjJmAS1DLXMDHuXnkn7Yvs=",
+        "lastModified": 1796652173,
+        "narHash": "sha256-PPt1YV5kQD+y/zeOuBfnEXTbt9V8lmrcQi9xagjrjPc=",
         "owner": "doromiert",
         "repo": "keyslot-gnome-extension",
-        "rev": "79ab807e64a0f8b3d9748a78df300439b5a8e4f7",
+        "rev": "bf9e1091915885342f9ba65811ec233fa1cb5a63",
         "type": "github"
       },
       "original": {
         "owner": "doromiert",
         "repo": "keyslot-gnome-extension",
-        "rev": "79ab807e64a0f8b3d9748a78df300439b5a8e4f7",
+        "rev": "bf9e1091915885342f9ba65811ec233fa1cb5a63",
         "type": "github"
       }
     },
     "source-monogram": {
       "flake": false,
       "locked": {
-        "lastModified": 1796164226,
-        "narHash": "sha256-c4M+NgUAW+nIm7tdmA5TxKKRzerYG8KaPWH1T8+CsCg=",
+        "lastModified": 1796654045,
+        "narHash": "sha256-RWeK+vL0RIH/i+KJ8JR/NKAM/oGrVCebHnHeM/1D3TU=",
         "owner": "doromiert",
         "repo": "monogram-desktop",
-        "rev": "f4c8b3ca7ff1a9dbb8c0a3d6e808f7b1c4db69d8",
+        "rev": "4830a138cd4e059383dea95039b294a27991a650",
         "type": "github"
       },
       "original": {
         "owner": "doromiert",
         "repo": "monogram-desktop",
-        "rev": "f4c8b3ca7ff1a9dbb8c0a3d6e808f7b1c4db69d8",
+        "rev": "4830a138cd4e059383dea95039b294a27991a650",
         "type": "github"
       }
     },
@@ -1083,17 +1083,17 @@
     "source-zenlink": {
       "flake": false,
       "locked": {
-        "lastModified": 1796136483,
-        "narHash": "sha256-R49Kbg8xYMreEXjWiNZpDCHNwJpUpkx/d7Z+qEoQYlM=",
+        "lastModified": 1796652173,
+        "narHash": "sha256-tc5iaDyFhRoSZz8Oz8ts+Ga+7+2ssQw/ikhIlkUhSQQ=",
         "owner": "zenos-n",
         "repo": "zenlink-gnome",
-        "rev": "88fb33179f119bef48fe33d37764c59ff4d3b35f",
+        "rev": "65d396d0c0ed2e2c93f0e4d3ffc8ef92b6142e9d",
         "type": "github"
       },
       "original": {
         "owner": "zenos-n",
         "repo": "zenlink-gnome",
-        "rev": "88fb33179f119bef48fe33d37764c59ff4d3b35f",
+        "rev": "65d396d0c0ed2e2c93f0e4d3ffc8ef92b6142e9d",
         "type": "github"
       }
     },

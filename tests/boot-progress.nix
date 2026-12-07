@@ -18,7 +18,6 @@ pkgs.testers.runNixOSTest {
     imports = [ ../lib/boot-progress.nix ];
     services.bootvine = { enable = true; package = bootvinePackage; plymouth = true; };
     boot.plymouth = { enable = true; theme = "zenos"; themePackages = [ plymouthThemePackage ]; };
-    boot.initrd.systemd.enable = true;
     boot.initrd.luks.devices = lib.mkVMOverride { secret.device = "/dev/disk/by-uuid/${uuid}"; };
     virtualisation.qemu.drives = [{ name = "secret"; file = "${secretDisk}"; driveExtraOpts = { format = "raw"; snapshot = "on"; }; }];
     boot.kernelParams = [ "quiet" "splash" "console=tty0" "plymouth.ignore-serial-consoles" "plymouth.debug=stream:/run/plymouth-debug.log" ];

@@ -18,8 +18,8 @@ build = let
   sourceSteamGamescope = ($pkgs.legacy.fetchFromGitHub {
     owner = "zenos-n";
     repo = "steam-gamescope";
-    rev = "42cb9267029b6e7b81cdeae69920bf8af9e91d0f";
-    hash = "sha256-Cxh+fkK6apyjaWkR4aDrcrR6gYA+Pi2WBtDnNF10f9U=";
+    rev = "c75a91d0501055a107e58e092095ed9a0316a8ff";
+    hash = "sha256-kb+t++NbTBLmNQxLtZm+8TS/YzgVp0YIGqY/1fSy4W4=";
   });
 in $pkgs.legacy.callPackage (sourceSteamGamescope + "/package.nix") {
   steam = $pkgs.byCategories.apps.gaming.steam;

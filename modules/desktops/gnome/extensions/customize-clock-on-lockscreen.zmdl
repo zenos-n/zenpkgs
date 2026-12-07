@@ -34,11 +34,11 @@ _let toRgbaString: $type.function "color" = val:
 
 enable = enableOption {
   u! {
-    dconf.settings."org/gnome/shell".enabled-extensions = [ $pkgs.zenos.legacy.gnomeExtensions.customize-clock-on-lock-screen.extensionUuid ];
+    dconf.settings."org/gnome/shell".enabled-extensions = [ $pkgs.byCategories.desktops.gnome.extensions.customize-clock-on-lock-screen.extensionUuid ];
   };
   _meta.description = ''Whether to enable Customize Clock on Lockscreen GNOME extension configuration.'';
   s! {
-    environment.systemPackages = [ $pkgs.zenos.legacy.gnomeExtensions.customize-clock-on-lock-screen ];
+    environment.systemPackages = [ $pkgs.byCategories.desktops.gnome.extensions.customize-clock-on-lock-screen ];
       programs.dconf.profiles.user.databases = [ {
         settings."org/gnome/shell/extensions/customize-clock-on-lockscreen" = {
           remove-command-output = !$path.command.enable;

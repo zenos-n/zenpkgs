@@ -44,6 +44,8 @@ let
     };
   };
 in {
+  # ZenOS keeps its Plymouth-aware implementation when NixOS provides Bootvine too.
+  disabledModules = [ "services/system/bootvine.nix" ];
   options.services.bootvine = {
     enable = lib.mkEnableOption "Bootvine verbose boot progress";
     package = lib.mkOption { type = lib.types.package; default = pkgs.zenos.byCategories.system.bootvine; };
@@ -51,7 +53,6 @@ in {
   };
   config = lib.mkIf cfg.enable {
     environment.systemPackages = [ cfg.package ];
-    assertions = [{ assertion = config.boot.initrd.systemd.enable; message = "ZenOS Bootvine requires the systemd initrd for complete verbose boot progress."; }];
     boot.plymouth.package = lib.mkIf cfg.plymouth (lib.mkDefault (pkgs.plymouth.overrideAttrs (old: {
       patches = (old.patches or []) ++ [ "${cfg.package}/share/bootvine/plymouth-bootvine.patch" ];
     })));

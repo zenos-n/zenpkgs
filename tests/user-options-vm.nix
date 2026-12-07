@@ -34,7 +34,6 @@ in pkgs.testers.runNixOSTest {
   nodes.machine = { config, lib, ... }: {
     imports = [ zenosModule ];
     boot.consoleLogLevel = lib.mkForce 7;
-    boot.initrd.verbose = lib.mkForce true;
     environment.systemPackages = [ pkgs.dconf pkgs.glib python pkgs.git ];
     environment.variables.GI_TYPELIB_PATH = "${pkgs.glib.out}/lib/girepository-1.0";
     programs.dconf = {

@@ -21,7 +21,6 @@ in pkgs.testers.runNixOSTest {
   nodes.machine = { lib, pkgs, ... }: {
     imports = [ zenosModule ];
     boot.consoleLogLevel = lib.mkForce 7;
-    boot.initrd.verbose = lib.mkForce true;
     users.users.root.hashedPassword = lib.mkForce null;
     zenos.system = {
       virtualization = {

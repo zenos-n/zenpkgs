@@ -1,10 +1,10 @@
 # Preserve native HDR while optionally correcting SDR content per output.
 # Keep the implementation and its native rendering tests in the package source.
 { mutter, fetchFromGitHub }:
-if mutter.version != "50.4" || (mutter.zenosSdrHdrCorrection or false) then mutter else
+if !(builtins.elem mutter.version [ "50.4" "51.1" ]) || (mutter.zenosSdrHdrCorrection or false) then mutter else
 import (fetchFromGitHub {
   owner = "doromiert";
   repo = "zenos-mutter";
-  rev = "0b82ff46c1888036c0fd34b3693a504c58afcc9f";
-  hash = "sha256-dSe9kwQlaWVz6xhII6l3DyBPmOgKkND2ysbCzb4+iEQ=";
+  rev = "2162a6e388470344985e0ea72d21eca28aa9e444";
+  hash = "sha256-y+jTotjmsaBlXw0EjwCx10xjVBNWBEdFzdhyT+lrbXI=";
 }) { inherit mutter; }

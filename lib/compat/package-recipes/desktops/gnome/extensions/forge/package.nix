@@ -11,13 +11,13 @@
 
 stdenvNoCC.mkDerivation {
   pname = "forge";
-  version = "0-unstable-2026-11-13";
+  version = "0-unstable-2026-12-07";
 
   src = fetchFromGitHub {
     owner = "zenos-n";
     repo = "forge";
-    rev = "102a8ef05d05218ce5b82fc5a47b3616a762c0d4";
-    hash = "sha256-Y+zW5GXaGuUPytP/C9k9Y/d84OG8N/+60bM3hos7OWs=";
+    rev = "1dbe6f72b6fe21f76ea1fe5839a6ddfc4b1188c5";
+    hash = "sha256-46e7oQNhvtrgxxAYfKe6F6zpn4zAZkd0PkXBxgDtfqo=";
   };
 
   nativeBuildInputs = [
