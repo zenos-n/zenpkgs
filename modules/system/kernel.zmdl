@@ -20,7 +20,13 @@ _meta = {
   default = null;
 };
   s!! {
-    boot.kernelPackages = $lib.mkIf ($path.package != null) ($pkgs.legacy.linuxPackagesFor $path.package);
+    # Leave dependency index generation to NixOS after all modules are merged.
+    boot.kernelPackages = $lib.mkIf ($path.package != null)
+      (($pkgs.legacy.linuxPackagesFor $path.package).extend (final: prev: {
+        v4l2loopback = prev.v4l2loopback.overrideAttrs (old: {
+          installFlags = (old.installFlags or [ ]) ++ [ "DEPMOD=true" ];
+        });
+      }));
   };
 };
 
