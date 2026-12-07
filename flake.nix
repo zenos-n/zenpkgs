@@ -97,7 +97,7 @@
     source-zane-indicator = { url = "github:zenos-n/zenos-zane-indicator/1846242f7e6940119d2b19e57daf501274b020ad"; flake = false; };
     source-vision-indicator = { url = "github:zenos-n/zenos-vision-indicator/1421f18f791cc249d2bbe70d7e52fb2adc2c0947"; flake = false; };
     source-blankbox = {
-      url = "github:zenos-n/blankbox/2334b666e760ac1d7edc7300cca678d06d93aa2c";
+      url = "github:zenos-n/blankbox/f7dad76b68874b49e755dbe24e336b546320d9dd";
       flake = false;
     };
     source-blackbox.follows = "source-blankbox";

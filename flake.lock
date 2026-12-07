@@ -671,17 +671,17 @@
     "source-blankbox": {
       "flake": false,
       "locked": {
-        "lastModified": 1796654876,
-        "narHash": "sha256-VaBJXdkzqAfw5f90EvssPhvc8yWBIbeIRtV4aHIrqQ8=",
+        "lastModified": 1796655476,
+        "narHash": "sha256-DQ8Tac0/VLqmBpI4DXlPP0sqxQ1CN1sahPvG1DuoMi8=",
         "owner": "zenos-n",
         "repo": "blankbox",
-        "rev": "2334b666e760ac1d7edc7300cca678d06d93aa2c",
+        "rev": "f7dad76b68874b49e755dbe24e336b546320d9dd",
         "type": "github"
       },
       "original": {
         "owner": "zenos-n",
         "repo": "blankbox",
-        "rev": "2334b666e760ac1d7edc7300cca678d06d93aa2c",
+        "rev": "f7dad76b68874b49e755dbe24e336b546320d9dd",
         "type": "github"
       }
     },
