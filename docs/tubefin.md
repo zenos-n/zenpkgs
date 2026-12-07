@@ -12,7 +12,7 @@ users. `package` can select another compatible derivation. Direct package
 selection also works through `packages.com.neg-zero.Tubefin` or the existing
 `packages.byCategories.apps.video.tubefin` compatibility view.
 
-The package pins TubeFin 1.7.10 and yt-dlp 2026.11.23. It uses the upstream
+The package pins TubeFin 1.7.11 and yt-dlp 2026.11.23. It uses the upstream
 `default.nix`, including the app-local GTK HDR backport and WebKitGTK login.
 HDR applies to explicitly HDR video; windows, controls and menus remain SDR.
 Automatic quality uses the current monitor's physical height; higher resolutions
@@ -21,8 +21,7 @@ adaptive streams for public videos. Resume is offered by toast using local or
 YouTube account progress; it is applied only when Resume is pressed.
 
 Accounts, KeePassXC pairing, settings, media and history remain app-managed.
-The module writes no credentials or application configuration, changes no MIME
-associations, opens no firewall ports, and does not start a background service.
+The module writes no credentials or application configuration, leaves HTTP(S) browser associations unchanged, opens no firewall ports, and does not start a background service.
 KeePassXC autofill uses the installed `keepassxc-proxy` with Browser Integration
 enabled. Sessions and cookies stay under the user's XDG configuration directory.
 
@@ -42,3 +41,9 @@ around the video, or float above the page after
 scrolling past it, without reserving layout space. Fullscreen controls hide on
 pointer leave and use the idle timer while hovered. Buttons and menus stay usable.
 Sidebar resizing measures pointer movement in stable page coordinates.
+
+Incoming desktop links use `tubefin:https://youtu.be/VIDEO_ID` or
+`tubefin://youtu.be/VIDEO_ID`. The program module registers only the dedicated
+`tubefin:` scheme. The desktop entry also offers Open With for HTTP(S), without
+making TubeFin the default browser. `tubefin URL` forwards video/playlist links
+to the existing instance. Unsupported links show a toast.

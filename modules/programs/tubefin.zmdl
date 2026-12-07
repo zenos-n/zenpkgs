@@ -12,6 +12,10 @@ enable = enableOption {
   _meta.summary = "Install TubeFin for the selected user scope";
   u! {
     home.packages = [ $path.package ];
+    xdg.mimeApps = {
+      enable = true;
+      defaultApplications."x-scheme-handler/tubefin" = [ "com.neg-zero.Tubefin.desktop" ];
+    };
   };
 };
 

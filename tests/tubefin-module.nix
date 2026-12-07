@@ -52,7 +52,10 @@ in
 assert defaults.enable == false && defaults.package == package;
 assert (run { }).home-manager.users.tester == { };
 assert enabled.home-manager.users.tester.home.packages == [ package ];
-assert builtins.attrNames enabled.home-manager.users.tester == [ "home" ];
+assert builtins.attrNames enabled.home-manager.users.tester == [ "home" "xdg" ];
+assert enabled.home-manager.users.tester.xdg.mimeApps.defaultApplications == {
+  "x-scheme-handler/tubefin" = [ "com.neg-zero.Tubefin.desktop" ];
+};
 assert
   (run {
     enable = true;
