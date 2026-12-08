@@ -11,13 +11,13 @@
 
 stdenvNoCC.mkDerivation {
   pname = "forge";
-  version = "0-unstable-2026-12-07";
+  version = "0-unstable-2026-12-08";
 
   src = fetchFromGitHub {
     owner = "zenos-n";
     repo = "forge";
-    rev = "1dbe6f72b6fe21f76ea1fe5839a6ddfc4b1188c5";
-    hash = "sha256-46e7oQNhvtrgxxAYfKe6F6zpn4zAZkd0PkXBxgDtfqo=";
+    rev = "8865759c245360a1735a4c0bf0071928d5c0358f";
+    hash = "sha256-Sr9Yj7fL6OoOCesqSopNYj4GVWzeeigssKG56cYLd8w=";
   };
 
   nativeBuildInputs = [
@@ -38,6 +38,7 @@ stdenvNoCC.mkDerivation {
   checkPhase = ''
     runHook preCheck
     gjs -m tests/window-tracking.js
+    gjs -m tests/window-lifecycle.js
     runHook postCheck
   '';
 

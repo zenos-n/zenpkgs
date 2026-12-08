@@ -80,7 +80,7 @@
       flake = false;
     };
     source-zenfs = {
-      url = "github:zenos-n/zenfs/2a3660326e104242c13d09a5f18dbf3bca40dff6";
+      url = "github:zenos-n/zenfs/a6c0513c08e7c5b666620bd0b8fd291b9f460e65";
       flake = false;
     };
     # Extracted package sources are published separately from the package catalog.
@@ -114,7 +114,7 @@
       flake = false;
     };
     source-zenlink = {
-      url = "github:zenos-n/zenlink-gnome/65d396d0c0ed2e2c93f0e4d3ffc8ef92b6142e9d";
+      url = "github:zenos-n/zenlink-gnome/642f64e438c40d4be75f45f574525240bf8a199c";
       flake = false;
     };
   };

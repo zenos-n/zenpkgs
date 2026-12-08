@@ -1066,34 +1066,34 @@
     "source-zenfs": {
       "flake": false,
       "locked": {
-        "lastModified": 1796131200,
-        "narHash": "sha256-TYpW7w/MtU0O8farPnMHzZj5EyoUXLwa8NOqO9Fpw/I=",
+        "lastModified": 1796760665,
+        "narHash": "sha256-qB2/ceQIjiuEV7t7vNh+wACZduE+k+TUS6yTEbGOVQI=",
         "owner": "zenos-n",
         "repo": "zenfs",
-        "rev": "2a3660326e104242c13d09a5f18dbf3bca40dff6",
+        "rev": "a6c0513c08e7c5b666620bd0b8fd291b9f460e65",
         "type": "github"
       },
       "original": {
         "owner": "zenos-n",
         "repo": "zenfs",
-        "rev": "2a3660326e104242c13d09a5f18dbf3bca40dff6",
+        "rev": "a6c0513c08e7c5b666620bd0b8fd291b9f460e65",
         "type": "github"
       }
     },
     "source-zenlink": {
       "flake": false,
       "locked": {
-        "lastModified": 1796652173,
-        "narHash": "sha256-tc5iaDyFhRoSZz8Oz8ts+Ga+7+2ssQw/ikhIlkUhSQQ=",
+        "lastModified": 1796760911,
+        "narHash": "sha256-Fu04kXY8Zz06t7o/6yVMoiiS9ARkzZv7twnjU1FU6eI=",
         "owner": "zenos-n",
         "repo": "zenlink-gnome",
-        "rev": "65d396d0c0ed2e2c93f0e4d3ffc8ef92b6142e9d",
+        "rev": "642f64e438c40d4be75f45f574525240bf8a199c",
         "type": "github"
       },
       "original": {
         "owner": "zenos-n",
         "repo": "zenlink-gnome",
-        "rev": "65d396d0c0ed2e2c93f0e4d3ffc8ef92b6142e9d",
+        "rev": "642f64e438c40d4be75f45f574525240bf8a199c",
         "type": "github"
       }
     },

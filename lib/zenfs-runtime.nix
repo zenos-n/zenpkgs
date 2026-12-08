@@ -140,6 +140,9 @@ in
           patches = (old.patches or [ ]) ++ [ (builtins.toFile "flatpak-private-app-data.patch" (builtins.readFile zenfs.flatpakPrivateDataPatch)) ];
           passthru = (old.passthru or { }) // { zenfsPrivateAppData = true; };
         });
+        gvfs = previous.gvfs.overrideAttrs (old: {
+          patches = (old.patches or [ ]) ++ [ (builtins.toFile "gvfs-private-fallback.patch" (builtins.readFile zenfs.gvfsPrivateFallbackPatch)) ];
+        });
         seahorse = previous.callPackage ./private-home-package.nix {
           package = previous.seahorse;
           command = "seahorse";
