@@ -219663,7 +219663,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "a52f1207b9d75fc7d3eb36f2d3a45733944adc8c"
+                                "value": "e7132e868412dd6d973d5ffa5f2e2865449b1487"
                               }
                             ],
                             "type": "string"
@@ -219683,7 +219683,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "sha256-3u8BfXuJPvkqKuBSUlcI0OPiPlNW2AShgUH+0oRbF5U="
+                                "value": "sha256-pIgjPH2bWgBr5A1Xc0n1No54btRJnKOF0kP+Oi91Kuo="
                               }
                             ],
                             "type": "string"
@@ -226596,7 +226596,7 @@
         "license": "$l.napalm",
         "maintainers": [],
         "name": "dash-stacks",
-        "packageVersion": "0-unstable-2026-12-07",
+        "packageVersion": "0-unstable-2026-12-11",
         "summary": "macOS-style folder stacks for the GNOME dash",
         "tags": [
           "desktops",
@@ -226731,7 +226731,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "5b8406ba68d5e07ccfd1a36182b8455ec89b85ac"
+                              "value": "3bfcb2e1d1cb4e9dcd05697c90fdb42ee804a0f5"
                             }
                           ],
                           "type": "string"
@@ -226751,7 +226751,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "sha256-9QqUzTkzdYM0KhJgh/5352sOxs//Rp38UyyHN/ZxtWM="
+                              "value": "sha256-Yqbl7Du/QKjtRvz6ynXBRmSChEaDhXjFzpfxtRUjkMs="
                             }
                           ],
                           "type": "string"
