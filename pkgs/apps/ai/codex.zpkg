@@ -14,4 +14,16 @@ _meta = {
 
 # Use the source-built upstream package, including its complete daemon package
 # and manifest handling. Never replace bundled executables after checksumming.
-build = $lib.zenPrivateHomePackage $lib.zenPackageSources.codexPackages.codex "codex" "598bad210dd0a91396eeef100ae8dc3c85406bb67003a285b691562004dcb4f2";
+build = let
+  packageSet = $pkgs.legacy;
+  upstream = $lib.zenPackageSources.codexPackages.codex;
+  desktopOpener = packageSet.symlinkJoin {
+    name = "${upstream.name}-desktop-opener";
+    paths = [ upstream ];
+    nativeBuildInputs = [ packageSet.makeWrapper ];
+    postBuild = ''
+      wrapProgram "$out/bin/codex" --set-default BROWSER "${packageSet.xdg-utils}/bin/xdg-open"
+    '';
+    inherit (upstream) meta version;
+  };
+in $lib.zenPrivateHomePackage desktopOpener "codex" "598bad210dd0a91396eeef100ae8dc3c85406bb67003a285b691562004dcb4f2";

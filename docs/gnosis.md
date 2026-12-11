@@ -115,3 +115,10 @@ multi-tab/window quit protection remain enabled. A site without a beforeunload
 handler follows ordinary Chromium behavior and does not receive an extra warning.
 The old `warn-on-close-unsubmitted-data` setting is retained for profile
 compatibility and no longer enables a separate form heuristic.
+
+Approved GTK tab closure now commits Brave document teardown before the tab is
+removed. Pending snapshots or other GTK references can delay widget disposal;
+they no longer keep closed WebContents, audio or workers alive. The native
+regression retains the GTK embed and verifies that the actual Chromium target
+is destroyed within 400 ms while the neighboring tab survives. Keep Open and
+transactional multi-window quit protection remain intact.
