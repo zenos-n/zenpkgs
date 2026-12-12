@@ -227733,7 +227733,7 @@
           "doromiert"
         ],
         "name": "Blankbox (compatibility name)",
-        "packageVersion": "0.15.2.13",
+        "packageVersion": "0.15.2.14",
         "summary": "Compatibility name for Blankbox",
         "tags": [
           "terminal",
@@ -227789,7 +227789,7 @@
           "doromiert"
         ],
         "name": "Blankbox",
-        "packageVersion": "0.15.2.13",
+        "packageVersion": "0.15.2.14",
         "summary": "Black Box terminal fork for GNOME 50",
         "tags": [
           "terminal",
