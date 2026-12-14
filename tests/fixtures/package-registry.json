@@ -231807,6 +231807,101 @@
         "kernel",
         "latest"
       ]
+    },
+    {
+      "categoryTarget": [
+        "apps",
+        "browsers",
+        "zen-url-dispatcher"
+      ],
+      "dependenciesDeclared": false,
+      "id": "pkgs.com.neg-zero.URLDispatcher",
+      "meta": {
+        "description": "\n    Open selected sites and YouTube media in specific desktop applications.\n    Send unmatched web links to the configured browser. Matches are local and\n    the dispatcher keeps no browsing history.\n  ",
+        "id": "com.neg-zero.URLDispatcher",
+        "license": "$l.gpl3Plus",
+        "maintainers": [
+          "doromiert"
+        ],
+        "name": "Zen URL Dispatcher",
+        "packageVersion": "1.0.0",
+        "summary": "Route desktop web links to native applications",
+        "tags": [
+          "internet",
+          "links",
+          "browser",
+          "gnome"
+        ],
+        "zenosVersion": "1.0.0"
+      },
+      "provider": {
+        "expression": {
+          "arguments": [
+            {
+              "recursive": false,
+              "statements": [],
+              "type": "attr-set"
+            }
+          ],
+          "callee": {
+            "arguments": [
+              {
+                "type": "group",
+                "value": {
+                  "left": {
+                    "name": "lib",
+                    "path": [
+                      {
+                        "kind": "identifier",
+                        "value": "zenPackageSources"
+                      },
+                      {
+                        "kind": "identifier",
+                        "value": "urlDispatcher"
+                      }
+                    ],
+                    "type": "variable"
+                  },
+                  "operator": "+",
+                  "right": {
+                    "multiline": false,
+                    "parts": [
+                      {
+                        "type": "text",
+                        "value": "/package.nix"
+                      }
+                    ],
+                    "type": "string"
+                  },
+                  "type": "binary"
+                }
+              }
+            ],
+            "callee": {
+              "name": "pkgs",
+              "path": [
+                {
+                  "kind": "identifier",
+                  "value": "legacy"
+                },
+                {
+                  "kind": "identifier",
+                  "value": "callPackage"
+                }
+              ],
+              "type": "variable"
+            },
+            "type": "call"
+          },
+          "type": "call"
+        },
+        "kind": "build"
+      },
+      "target": [
+        "com",
+        "neg-zero",
+        "URLDispatcher"
+      ]
     }
   ]
 }

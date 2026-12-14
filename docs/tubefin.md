@@ -47,3 +47,7 @@ Incoming desktop links use `tubefin:https://youtu.be/VIDEO_ID` or
 `tubefin:` scheme. The desktop entry also offers Open With for HTTP(S), without
 making TubeFin the default browser. `tubefin URL` forwards video/playlist links
 to the existing instance. Unsupported links show a toast.
+
+For automatic desktop routing of standard YouTube video and playlist links,
+enable [Zen URL Dispatcher](url-dispatcher.md) and set its
+`youtubeApplication` to `com.neg-zero.Tubefin.desktop`.

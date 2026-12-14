@@ -1,0 +1,145 @@
+_meta = {
+  name = "Zen URL Dispatcher";
+  summary = "Route web links to native applications";
+  description = ''
+    Open selected sites or YouTube media in specific desktop applications.
+    Send all other HTTP and HTTPS links to a preferred web browser.
+  '';
+  zenosVersion = 1.0.0Nb;
+  tags = [ "programs" "internet" "links" ];
+  maintainers = [ $m.doromiert ];
+  license = $l.gpl3Plus;
+};
+
+_let validDesktop: $type.function "desktop" = id:
+  id != "com.neg-zero.URLDispatcher.desktop" &&
+  $lib.match "[A-Za-z0-9][A-Za-z0-9._-]*[.]desktop" id != null;
+
+_let validDomain: $type.function "domain" = domain:
+  $lib.stringLength domain <= 253 && domain != "" &&
+  $lib.all (label: $lib.stringLength label <= 63 &&
+    $lib.match "[A-Za-z0-9]([A-Za-z0-9-]*[A-Za-z0-9])?" label != null
+  ) ($lib.splitString "." domain);
+
+_let validPath: $type.function "path" = path:
+  path == "/" || ($lib.hasPrefix "/" path &&
+    $lib.all (part: part != "." && part != ".." &&
+      $lib.match "[A-Za-z0-9._~+-]+" part != null
+    ) ($lib.splitString "/" ($lib.removePrefix "/" path)));
+
+enable = enableOption {
+  _meta = {
+    name = "Dispatch incoming web links";
+    summary = "Install the HTTP and HTTPS dispatcher for this user";
+    description = ''Prioritize a desktop URL handler while preserving HTML files and other schemes.'';
+    tags = [ "programs" "internet" ]; maintainers = [ $m.doromiert ]; license = $l.gpl3Plus;
+  };
+
+  u! {
+    home.packages = [ $path.package ];
+    xdg.mimeApps = {
+      enable = true;
+      defaultApplications = {
+        "x-scheme-handler/http" = $lib.mkBefore [ "com.neg-zero.URLDispatcher.desktop" ];
+        "x-scheme-handler/https" = $lib.mkBefore [ "com.neg-zero.URLDispatcher.desktop" ];
+      };
+    };
+    xdg.configFile."zen-url-dispatcher/config.ini".text = $lib.generators.toINI {} ({
+      Dispatcher = { Browser = $path.fallbackBrowser; } // ($lib.optionalAttrs
+        ($path.youtubeApplication != null) { YouTube = $path.youtubeApplication; });
+    } // ($lib.mapAttrs' (key: rule: $lib.nameValuePair "Route ${key}" {
+      Application = rule.application;
+      Domains = $lib.concatStringsSep ";" rule.domains;
+      IncludeSubdomains = rule.includeSubdomains;
+      Paths = $lib.concatStringsSep ";" rule.paths;
+    }) $path.routes));
+
+    assertions = [
+      {
+        assertion = $v.validDesktop $path.fallbackBrowser;
+        message = "url-dispatcher.fallbackBrowser must name a different .desktop application.";
+      }
+      {
+        assertion = $path.youtubeApplication == null || $v.validDesktop $path.youtubeApplication;
+        message = "url-dispatcher.youtubeApplication must name a different .desktop application.";
+      }
+    ] ++ ($lib.mapAttrsToList (key: rule: {
+      assertion = $lib.match "[A-Za-z0-9_-]+" key != null &&
+        $v.validDesktop rule.application && rule.domains != [ ] &&
+        $lib.all $v.validDomain rule.domains && $lib.all $v.validPath rule.paths;
+      message = "url-dispatcher.routes.${key} requires a simple name, another desktop application, valid DNS names and absolute path prefixes.";
+    }) $path.routes);
+  };
+};
+
+package._meta = {
+  name = "Dispatcher package";
+  summary = "Install this package to handle web links";
+  description = ''Must provide the com.neg-zero.URLDispatcher.desktop entry and its executable.'';
+  type = $type.package;
+  default = $pkgs.com.neg-zero.URLDispatcher;
+  tags = [ "programs" "internet" ]; maintainers = [ $m.doromiert ]; license = $l.gpl3Plus;
+};
+
+fallbackBrowser._meta = {
+  name = "Fallback browser";
+  summary = "Open unmatched web links in this browser";
+  description = ''Desktop file ID of the installed browser to use for other links and unavailable target apps.'';
+  type = $type.string;
+  default = "com.neg-zero.Gnosis.desktop";
+  tags = [ "programs" "browsers" ]; maintainers = [ $m.doromiert ]; license = $l.gpl3Plus;
+};
+
+youtubeApplication._meta = {
+  name = "YouTube application";
+  summary = "Choose an app for YouTube videos and playlists";
+  description = ''Optional desktop file ID, such as com.neg-zero.Tubefin.desktop. Null leaves YouTube media in the browser unless a named route matches.'';
+  type = $type.either [ ($type.string) $type.null ];
+  default = null;
+  tags = [ "programs" "video" "youtube" ]; maintainers = [ $m.doromiert ]; license = $l.gpl3Plus;
+};
+
+routes = {
+  _meta = {
+    name = "Site routes";
+    summary = "Match web links by domain and path";
+    description = ''Try these rules in name order before the optional YouTube rule.'';
+    tags = [ "programs" "internet" ]; maintainers = [ $m.doromiert ]; license = $l.gpl3Plus;
+  };
+  (freeform route) = {
+    _meta = {
+      name = "Site route";
+      summary = "Select the app for matching URLs";
+      description = ''Keys may contain letters, digits, underscores and hyphens.'';
+      tags = [ "programs" "links" ]; maintainers = [ $m.doromiert ]; license = $l.gpl3Plus;
+    };
+    application._meta = {
+      name = "Target application";
+      summary = "Open matching links with this desktop application";
+      description = ''An installed .desktop file ID whose launcher accepts URLs.'';
+      type = $type.string;
+      tags = [ "programs" "links" ]; maintainers = [ $m.doromiert ]; license = $l.gpl3Plus;
+    };
+    domains._meta = {
+      name = "Domains";
+      summary = "Match one or more exact hostnames";
+      description = ''ASCII DNS names without schemes, ports or wildcards. Matching ignores case.'';
+      type = $type.list [ $type.string ];
+      tags = [ "programs" "links" ]; maintainers = [ $m.doromiert ]; license = $l.gpl3Plus;
+    };
+    includeSubdomains._meta = {
+      name = "Include subdomains";
+      summary = "Match subdomains of each listed domain";
+      description = ''A match must start at a DNS label boundary.'';
+      type = $type.boolean; default = false;
+      tags = [ "programs" "links" ]; maintainers = [ $m.doromiert ]; license = $l.gpl3Plus;
+    };
+    paths._meta = {
+      name = "Path prefixes";
+      summary = "Limit a rule to the selected paths";
+      description = ''Use absolute URL paths such as /docs. Children of each path match too. An empty list allows all paths.'';
+      type = $type.list [ $type.string ]; default = [ ];
+      tags = [ "programs" "links" ]; maintainers = [ $m.doromiert ]; license = $l.gpl3Plus;
+    };
+  };
+};

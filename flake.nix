@@ -96,6 +96,10 @@
     source-haptics = { url = "github:zenos-n/haptics-plus-plus/cb8df54b96676ec7dbd35f073385a3077189e168"; flake = false; };
     source-zane-indicator = { url = "github:zenos-n/zenos-zane-indicator/1846242f7e6940119d2b19e57daf501274b020ad"; flake = false; };
     source-vision-indicator = { url = "github:zenos-n/zenos-vision-indicator/1421f18f791cc249d2bbe70d7e52fb2adc2c0947"; flake = false; };
+    source-url-dispatcher = {
+      url = "github:zenos-n/zen-url-dispatcher/cc2302319ca13c22a6bdb1dc1f2871013336f92e";
+      flake = false;
+    };
     source-blankbox = {
       url = "github:zenos-n/blankbox/9c5b260dff71436274064d4336b439279840dd46";
       flake = false;
@@ -528,6 +532,7 @@
               haptics = inputs.source-haptics.outPath;
               zaneIndicator = inputs.source-zane-indicator.outPath;
               visionIndicator = inputs.source-vision-indicator.outPath;
+              urlDispatcher = inputs.source-url-dispatcher.outPath;
               blankbox = inputs.source-blankbox.outPath;
               gsrPackaging = inputs.source-gsr-packaging.outPath;
               gsrUi = inputs.source-gsr-ui.outPath;
@@ -858,6 +863,15 @@
           } ''
             export PYTHONDONTWRITEBYTECODE=1 NIX_REMOTE=dummy://
             python ${self}/tests/check-app-library.py --nixpkgs ${dsl.bootstrapPkgs.path}
+            touch "$out"
+          '';
+          url-dispatcher-module = dsl.bootstrapPkgs.runCommand "zenpkgs-url-dispatcher-module" {
+            nativeBuildInputs = [ dsl.bootstrapPkgs.python3 dsl.bootstrapPkgs.nix ];
+          } ''
+            export PYTHONDONTWRITEBYTECODE=1 NIX_REMOTE=dummy://
+            python ${self}/tests/check-url-dispatcher.py \
+              --nixpkgs ${dsl.bootstrapPkgs.path} --home-manager ${inputs.home-manager.outPath} \
+              --dispatcher ${pkgs.zenos.com.neg-zero.URLDispatcher}/bin/zen-url-dispatcher
             touch "$out"
           '';
           tubefin-module = dsl.bootstrapPkgs.runCommand "zenpkgs-tubefin-module" {
