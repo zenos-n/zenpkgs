@@ -82508,7 +82508,7 @@
           "doromiert"
         ],
         "name": "Codex CLI",
-        "packageVersion": "0.177.4",
+        "packageVersion": "0.179.0",
         "summary": "Lightweight coding agent that runs in your terminal",
         "tags": [
           "ai",
@@ -82552,7 +82552,7 @@
                     "path": [
                       {
                         "kind": "identifier",
-                        "value": "desktopOpener"
+                        "value": "cli"
                       }
                     ],
                     "type": "reference"
@@ -82600,27 +82600,19 @@
               "target": [
                 {
                   "kind": "identifier",
-                  "value": "upstream"
+                  "value": "version"
                 }
               ],
               "type": "assignment",
               "value": {
-                "name": "lib",
-                "path": [
+                "multiline": false,
+                "parts": [
                   {
-                    "kind": "identifier",
-                    "value": "zenPackageSources"
-                  },
-                  {
-                    "kind": "identifier",
-                    "value": "codexPackages"
-                  },
-                  {
-                    "kind": "identifier",
-                    "value": "codex"
+                    "type": "text",
+                    "value": "0.179.0"
                   }
                 ],
-                "type": "variable"
+                "type": "string"
               }
             },
             {
@@ -82628,7 +82620,7 @@
               "target": [
                 {
                   "kind": "identifier",
-                  "value": "desktopOpener"
+                  "value": "cli"
                 }
               ],
               "type": "assignment",
@@ -82642,7 +82634,7 @@
                         "target": [
                           {
                             "kind": "identifier",
-                            "value": "name"
+                            "value": "pname"
                           }
                         ],
                         "type": "assignment",
@@ -82650,51 +82642,108 @@
                           "multiline": false,
                           "parts": [
                             {
-                              "expression": {
-                                "path": [
-                                  {
-                                    "kind": "identifier",
-                                    "value": "upstream"
-                                  },
-                                  {
-                                    "kind": "identifier",
-                                    "value": "name"
-                                  }
-                                ],
-                                "type": "reference"
-                              },
-                              "type": "interpolation"
-                            },
-                            {
                               "type": "text",
-                              "value": "-desktop-opener"
+                              "value": "codex"
                             }
                           ],
                           "type": "string"
                         }
                       },
                       {
+                        "names": [
+                          "version"
+                        ],
+                        "source": null,
+                        "type": "inherit"
+                      },
+                      {
                         "operator": "=",
                         "target": [
                           {
                             "kind": "identifier",
-                            "value": "paths"
+                            "value": "src"
                           }
                         ],
                         "type": "assignment",
                         "value": {
-                          "items": [
+                          "arguments": [
                             {
-                              "path": [
+                              "recursive": false,
+                              "statements": [
                                 {
-                                  "kind": "identifier",
-                                  "value": "upstream"
+                                  "operator": "=",
+                                  "target": [
+                                    {
+                                      "kind": "identifier",
+                                      "value": "url"
+                                    }
+                                  ],
+                                  "type": "assignment",
+                                  "value": {
+                                    "multiline": false,
+                                    "parts": [
+                                      {
+                                        "type": "text",
+                                        "value": "https://github.com/openai/codex/releases/download/rust-v"
+                                      },
+                                      {
+                                        "expression": {
+                                          "path": [
+                                            {
+                                              "kind": "identifier",
+                                              "value": "version"
+                                            }
+                                          ],
+                                          "type": "reference"
+                                        },
+                                        "type": "interpolation"
+                                      },
+                                      {
+                                        "type": "text",
+                                        "value": "/codex-package-x86_64-unknown-linux-musl.tar.gz"
+                                      }
+                                    ],
+                                    "type": "string"
+                                  }
+                                },
+                                {
+                                  "operator": "=",
+                                  "target": [
+                                    {
+                                      "kind": "identifier",
+                                      "value": "hash"
+                                    }
+                                  ],
+                                  "type": "assignment",
+                                  "value": {
+                                    "multiline": false,
+                                    "parts": [
+                                      {
+                                        "type": "text",
+                                        "value": "sha256-QVvdEVKZm21Uw2mG+48Lb88O1t/R/eq28xNyc88es88="
+                                      }
+                                    ],
+                                    "type": "string"
+                                  }
                                 }
                               ],
-                              "type": "reference"
+                              "type": "attr-set"
                             }
                           ],
-                          "type": "list"
+                          "callee": {
+                            "path": [
+                              {
+                                "kind": "identifier",
+                                "value": "packageSet"
+                              },
+                              {
+                                "kind": "identifier",
+                                "value": "fetchurl"
+                              }
+                            ],
+                            "type": "reference"
+                          },
+                          "type": "call"
                         }
                       },
                       {
@@ -82730,7 +82779,37 @@
                         "target": [
                           {
                             "kind": "identifier",
-                            "value": "postBuild"
+                            "value": "dontUnpack"
+                          }
+                        ],
+                        "type": "assignment",
+                        "value": {
+                          "kind": "true",
+                          "type": "literal",
+                          "value": true
+                        }
+                      },
+                      {
+                        "operator": "=",
+                        "target": [
+                          {
+                            "kind": "identifier",
+                            "value": "dontFixup"
+                          }
+                        ],
+                        "type": "assignment",
+                        "value": {
+                          "kind": "true",
+                          "type": "literal",
+                          "value": true
+                        }
+                      },
+                      {
+                        "operator": "=",
+                        "target": [
+                          {
+                            "kind": "identifier",
+                            "value": "installPhase"
                           }
                         ],
                         "type": "assignment",
@@ -82739,7 +82818,7 @@
                           "parts": [
                             {
                               "type": "text",
-                              "value": "\n      wrapProgram \"$out/bin/codex\" --set-default BROWSER \""
+                              "value": "\n      mkdir -p \"$out/libexec/codex\" \"$out/bin\"\n      tar -xzf \"$src\" -C \"$out/libexec/codex\"\n      makeWrapper \"$out/libexec/codex/bin/codex\" \"$out/bin/codex\" \\\n        --set-default BROWSER \""
                             },
                             {
                               "expression": {
@@ -82766,20 +82845,89 @@
                         }
                       },
                       {
-                        "names": [
-                          "meta",
-                          "version"
+                        "operator": "=",
+                        "target": [
+                          {
+                            "kind": "identifier",
+                            "value": "meta"
+                          }
                         ],
-                        "source": {
-                          "path": [
+                        "type": "assignment",
+                        "value": {
+                          "recursive": false,
+                          "statements": [
                             {
-                              "kind": "identifier",
-                              "value": "upstream"
+                              "operator": "=",
+                              "target": [
+                                {
+                                  "kind": "identifier",
+                                  "value": "mainProgram"
+                                }
+                              ],
+                              "type": "assignment",
+                              "value": {
+                                "multiline": false,
+                                "parts": [
+                                  {
+                                    "type": "text",
+                                    "value": "codex"
+                                  }
+                                ],
+                                "type": "string"
+                              }
+                            },
+                            {
+                              "operator": "=",
+                              "target": [
+                                {
+                                  "kind": "identifier",
+                                  "value": "license"
+                                }
+                              ],
+                              "type": "assignment",
+                              "value": {
+                                "name": "lib",
+                                "path": [
+                                  {
+                                    "kind": "identifier",
+                                    "value": "licenses"
+                                  },
+                                  {
+                                    "kind": "identifier",
+                                    "value": "asl20"
+                                  }
+                                ],
+                                "type": "variable"
+                              }
+                            },
+                            {
+                              "operator": "=",
+                              "target": [
+                                {
+                                  "kind": "identifier",
+                                  "value": "platforms"
+                                }
+                              ],
+                              "type": "assignment",
+                              "value": {
+                                "items": [
+                                  {
+                                    "multiline": false,
+                                    "parts": [
+                                      {
+                                        "type": "text",
+                                        "value": "x86_64-linux"
+                                      }
+                                    ],
+                                    "type": "string"
+                                  }
+                                ],
+                                "type": "list"
+                              }
                             }
                           ],
-                          "type": "reference"
-                        },
-                        "type": "inherit"
+                          "type": "attr-set"
+                        }
                       }
                     ],
                     "type": "attr-set"
@@ -82793,7 +82941,11 @@
                     },
                     {
                       "kind": "identifier",
-                      "value": "symlinkJoin"
+                      "value": "stdenvNoCC"
+                    },
+                    {
+                      "kind": "identifier",
+                      "value": "mkDerivation"
                     }
                   ],
                   "type": "reference"

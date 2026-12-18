@@ -6,24 +6,37 @@ _meta = {
     Lightweight coding agent that runs in your terminal.
   '';
   zenosVersion = "1.0.0";
-  packageVersion = "0.177.4";
+  packageVersion = "0.179.0";
   tags = [ "ai" "development" "coding" "terminal" ];
   maintainers = [ $m.doromiert ];
   license = $l.asl20;
 };
 
-# Use the source-built upstream package, including its complete daemon package
-# and manifest handling. Never replace bundled executables after checksumming.
+# Keep the entire release together. The daemon validates its bundled helpers
+# against codex-package.json, so wrap the entry point outside that directory.
 build = let
   packageSet = $pkgs.legacy;
-  upstream = $lib.zenPackageSources.codexPackages.codex;
-  desktopOpener = packageSet.symlinkJoin {
-    name = "${upstream.name}-desktop-opener";
-    paths = [ upstream ];
+  version = "0.179.0";
+  cli = packageSet.stdenvNoCC.mkDerivation {
+    pname = "codex";
+    inherit version;
+    src = packageSet.fetchurl {
+      url = "https://github.com/openai/codex/releases/download/rust-v${version}/codex-package-x86_64-unknown-linux-musl.tar.gz";
+      hash = "sha256-QVvdEVKZm21Uw2mG+48Lb88O1t/R/eq28xNyc88es88=";
+    };
     nativeBuildInputs = [ packageSet.makeWrapper ];
-    postBuild = ''
-      wrapProgram "$out/bin/codex" --set-default BROWSER "${packageSet.xdg-utils}/bin/xdg-open"
+    dontUnpack = true;
+    dontFixup = true;
+    installPhase = ''
+      mkdir -p "$out/libexec/codex" "$out/bin"
+      tar -xzf "$src" -C "$out/libexec/codex"
+      makeWrapper "$out/libexec/codex/bin/codex" "$out/bin/codex" \
+        --set-default BROWSER "${packageSet.xdg-utils}/bin/xdg-open"
     '';
-    inherit (upstream) meta version;
+    meta = {
+      mainProgram = "codex";
+      license = $lib.licenses.asl20;
+      platforms = [ "x86_64-linux" ];
+    };
   };
-in $lib.zenPrivateHomePackage desktopOpener "codex" "598bad210dd0a91396eeef100ae8dc3c85406bb67003a285b691562004dcb4f2";
+in $lib.zenPrivateHomePackage cli "codex" "598bad210dd0a91396eeef100ae8dc3c85406bb67003a285b691562004dcb4f2";

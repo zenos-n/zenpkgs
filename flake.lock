@@ -376,22 +376,6 @@
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
       }
     },
-    "nixpkgs-codex": {
-      "locked": {
-        "lastModified": 1797610123,
-        "narHash": "sha256-dWP89jG/D/Kl1mdTECpZ9W7gmjNxEfIwktILNAxgwNg=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "d510c96839bc8b6c71501af03eb117003a057cc2",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "master",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixpkgs-emulators": {
       "locked": {
         "lastModified": 1720535198,
@@ -613,7 +597,6 @@
         "nixcord": "nixcord",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_6",
-        "nixpkgs-codex": "nixpkgs-codex",
         "nixpkgs-emulators": "nixpkgs-emulators",
         "nixpkgs-popcorn": "nixpkgs-popcorn",
         "nixpkgs-unstable": "nixpkgs-unstable",
