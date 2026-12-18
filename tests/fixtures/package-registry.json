@@ -82508,7 +82508,7 @@
           "doromiert"
         ],
         "name": "Codex CLI",
-        "packageVersion": "0.169.0",
+        "packageVersion": "0.177.4",
         "summary": "Lightweight coding agent that runs in your terminal",
         "tags": [
           "ai",

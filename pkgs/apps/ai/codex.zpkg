@@ -6,7 +6,7 @@ _meta = {
     Lightweight coding agent that runs in your terminal.
   '';
   zenosVersion = "1.0.0";
-  packageVersion = "0.169.0";
+  packageVersion = "0.177.4";
   tags = [ "ai" "development" "coding" "terminal" ];
   maintainers = [ $m.doromiert ];
   license = $l.asl20;
