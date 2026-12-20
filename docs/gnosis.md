@@ -45,7 +45,7 @@ part of the package declaration.
 
 Override `package` to select another Gnosis derivation for development validation.
 The published source remains owned by the Gnosis package declaration.
-The CEF/WebKit service migration is still in progress.
+Brave starts alongside GTK. The packaged browser no longer links CEF, WebKitGTK or JavaScriptCore.
 
 The module installs Gnosis without starting or restarting a running browser.
 `defaultBrowser` defaults to `false`. Enabling it declares the Gnosis desktop

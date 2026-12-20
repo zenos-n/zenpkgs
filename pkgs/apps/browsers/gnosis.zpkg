@@ -2,7 +2,7 @@ _meta = {
   id = "com.neg-zero.gnosis";
   name = "Gnosis";
   summary = "GNOME browser with a Chromium engine and uBlock Origin";
-  description = ''Native GTK/libadwaita browser with an embedded Brave backend, full uBlock Origin and KeePassXC integration. The CEF/WebKit service migration remains in progress.'';
+  description = ''Native GTK/libadwaita browser with an embedded Brave backend, full uBlock Origin and KeePassXC integration.'';
   zenosVersion = "1.0.0";
   packageVersion = "0.1.0";
   tags = [ "browser" "gnome" "web" ];
@@ -11,4 +11,4 @@ _meta = {
 };
 
 # Use Gnosis's own locked package set: its Brave binary adapter checks the exact version.
-build = $lib.zenPrivateHomePackage ($lib.getFlake "github:zenos-n/gnosis/f0325e945fb05132f9b2e97e293ea0d309dc957b").packages.x86_64-linux.default "gnosis" "8eff4256f06a2296f7c6f362cdf5b33dd61d795f3d65faa2902fef9ba0fef45a";
+build = $lib.zenPrivateHomePackage ($lib.getFlake "github:zenos-n/gnosis/35c5a71df77c83e127b7aa238c53820638d79d16").packages.x86_64-linux.default "gnosis" "8eff4256f06a2296f7c6f362cdf5b33dd61d795f3d65faa2902fef9ba0fef45a";
