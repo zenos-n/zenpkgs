@@ -1,0 +1,54 @@
+--- a/src/viewers/image.js
++++ b/src/viewers/image.js
+@@ -35,7 +35,7 @@
+             this.activate_action('win.fullscreen', null);
+     }
+
+-    constructor(file, _fileInfo, constructProperties = {}) {
++    constructor(file, fileInfo, constructProperties = {}) {
+         super({
+             ...constructProperties,
+             content_fit: Gtk.ContentFit.SCALE_DOWN,
+@@ -43,7 +43,7 @@
+             valign: Gtk.Align.CENTER,
+         });
+
+-        this._loadFile(file)
++        this._loadFile(file, fileInfo)
+             .catch(error => this.markFailed(error));
+
+         const click_handler = new Gtk.GestureClick();
+@@ -59,14 +59,25 @@
+
+     stop() {
+         this.#nextFrameTimeout.remove();
++        this._extractor?.force_exit();
+     }
+
+     cleanup() {
+         this.set_paintable(null);
+     }
+
+-    async _loadFile(file) {
+-        const loader = Gly.Loader.new(file);
++    async _loadFile(file, fileInfo) {
++        let loader;
++        if (fileInfo.get_content_type() === 'application/x-krita') {
++            const path = file.get_path();
++            if (!path)
++                throw new Error('Krita preview requires a local file');
++            this._extractor = Gio.Subprocess.new(
++                ['@python@', '-I', '@extract@', path], Gio.SubprocessFlags.STDOUT_PIPE);
++            loader = Gly.Loader.new_for_stream(this._extractor.get_stdout_pipe());
++        } else {
++            loader = Gly.Loader.new(file);
++        }
+         const image = await loader.load_async(this.cancellable);
+         this._image = image;
+         this._imageWidth = image.get_width();
+@@ -122,4 +133,4 @@
+     }
+ };
+
+-export const contentTypes = Gly.Loader.get_mime_types();
++export const contentTypes = [...Gly.Loader.get_mime_types(), 'application/x-krita'];

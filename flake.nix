@@ -575,6 +575,7 @@
           gnomeBaseModule = zenosTree.desktops.gnome.base."module.nix";
           transitionalSystemModules = [
             ./lib/gnome-cursor.nix
+            ./lib/gnome-krita.nix
             ./lib/compat/system-modules/installed-base.nix
             ./lib/compat/system-modules/disks.nix
             ./lib/compat/system-modules/oobe.nix
@@ -632,6 +633,7 @@
               ./lib/nix-monitor.nix
               ./lib/compat/gnome-desktop-defaults.nix
               ./lib/gnome-cursor.nix
+              ./lib/gnome-krita.nix
               ./lib/compat/system-modules/oobe-runtime.nix
               inputs.home-manager.nixosModules.home-manager
               inputs.nix-flatpak.nixosModules.nix-flatpak
@@ -832,6 +834,10 @@
           nixpwamaker = import (inputs.nixpwamaker.outPath + "/tests") {
             inherit pkgs;
             homeManager = inputs.home-manager;
+          };
+          gnome-krita-vm = import ./tests/gnome-krita-vm.nix {
+            inherit pkgs;
+            zenosModule = self.nixosModules.default;
           };
           gnome-workspace-indicator-vm = import ./tests/gnome-workspace-indicator-vm.nix {
             inherit pkgs;
