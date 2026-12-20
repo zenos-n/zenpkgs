@@ -14,8 +14,8 @@ build = let
   sourceTubeFin = ($pkgs.legacy.fetchFromGitHub {
     owner = "doromiert";
     repo = "tubefin";
-    rev = "564bfa4e1c4c0e1cc36df2cc089268a4270311ff";
-    hash = "sha256-kONFUdTrCJYTCIZ68ttECWIbygMMsHj8QllyjH2jJDM=";
+    rev = "17798f546dec1a9d6a579771bb3e0d3a432bf833";
+    hash = "sha256-P7nsvnHIBxNVzAhWvya1DzfhncHcGo6Z9nel5cFtVkc=";
   });
 in $pkgs.legacy.callPackage (sourceTubeFin + "/default.nix") {
   pkgs = $pkgs.legacy;
