@@ -321,7 +321,11 @@ in
     assert canonical.version == "0.1.0-beta.1.11";
     pkgs.runCommand "zenpkgs-ktb-package" { allowedReferences = [ ]; } ''
       test -x ${canonical}/bin/ktb
-      test -f ${canonical}/share/applications/ktb.desktop
+      desktop=${canonical}/share/applications/ktb.desktop
+      grep -Fxq 'Exec=${canonical}/bin/ktb' "$desktop"
+      grep -Fxq 'Icon=ktb' "$desktop"
+      test -s ${canonical}/share/icons/hicolor/512x512/apps/ktb.png
+      test -s ${canonical}/share/icons/hicolor/scalable/apps/ktb.svg
       cd ${canonical}/share/ktb/desktop
       test -s local/host/KtbHost.exe
       test -s local/host/KtbRemix.dll
@@ -397,6 +401,7 @@ in
         "apps.gaming.emulators.ryubing-canary"
         "apps.gaming.emulators.yuzu-mainline"
         "apps.gaming.fnuidesktop-vr"
+        "apps.gaming.ktb"
         "apps.gaming.lsfg-vk"
         "apps.gaming.millennium"
         "apps.gaming.nzportable"
