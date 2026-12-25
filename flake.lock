@@ -846,17 +846,17 @@
     "source-nzportable": {
       "flake": false,
       "locked": {
-        "lastModified": 1798222671,
-        "narHash": "sha256-IvSWjJSC79hgEyCmI4/z11uRPqI7K2wM9ALZCHdSkBI=",
+        "lastModified": 1798222751,
+        "narHash": "sha256-u6RiJRudHgpBBw/yvPx1rAAwc5FowiKkt8zK8TdzHKs=",
         "owner": "zenos-n",
         "repo": "nzportable",
-        "rev": "b097a80a2e3bbb7b1a1988d5bd7e8c95f4df26d7",
+        "rev": "72598f7079f2fc20c598372771901e9ba3edb5ce",
         "type": "github"
       },
       "original": {
         "owner": "zenos-n",
         "repo": "nzportable",
-        "rev": "b097a80a2e3bbb7b1a1988d5bd7e8c95f4df26d7",
+        "rev": "72598f7079f2fc20c598372771901e9ba3edb5ce",
         "type": "github"
       }
     },
