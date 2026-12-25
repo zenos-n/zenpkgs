@@ -48,7 +48,7 @@ pkgs.runCommand "nzportable-native-startup" {
     echo "NZPortable failed initialization or map loading" >&2
     exit 1
   fi
-  data="$HOME/.private/state/gay.nzp.nzportable/nzp"
+  data="$HOME/.private/State/gay.nzp.nzportable/nzp"
   test -w "$data/config.cfg"
   test -w "$data/progs.dat"
   test -w "$data/maps/lexi_facility.bsp"

@@ -45,7 +45,7 @@
     source-keyslot-extension = { url = "github:doromiert/keyslot-gnome-extension/bf9e1091915885342f9ba65811ec233fa1cb5a63"; flake = false; };
     source-galeria = { url = "github:zenos-n/galeria/43c7352225f0a3a8c4cca3dd7a32e18962c62497"; flake = false; };
     source-galeria-extension = { url = "github:zenos-n/galeria-gnome-extension/2c7112823e7074fcbc2fc22dff6b89ad6553a754"; flake = false; };
-    source-nzportable = { url = "github:zenos-n/nzportable/fda2d7b9237a1ae4eecdcc3fe5cc0e235fac5963"; flake = false; };
+    source-nzportable = { url = "github:zenos-n/nzportable/b097a80a2e3bbb7b1a1988d5bd7e8c95f4df26d7"; flake = false; };
     source-rebuild = {
       url = "github:zenos-n/zenos-rebuild/main";
       flake = false;
