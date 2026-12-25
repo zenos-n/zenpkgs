@@ -288,28 +288,48 @@ in
     pass "zenpkgs-no-retired-package-roots";
 
   registry-counts =
-    assert builtins.length expectedRegistry.packages == 4176;
-    assert builtins.length expectedActiveEntries == 4176;
-    assert builtins.length registry.packages == 4176;
-    assert builtins.length activeEntries == 4176;
+    assert builtins.length expectedRegistry.packages == 4177;
+    assert builtins.length expectedActiveEntries == 4177;
+    assert builtins.length registry.packages == 4177;
+    assert builtins.length activeEntries == 4177;
     assert builtins.length importEntries == 4093;
-    assert builtins.length buildEntries == 83;
+    assert builtins.length buildEntries == 84;
     assert lib.all (entry: !entry.dependenciesDeclared) importEntries;
     pass "zenpkgs-package-registry-counts";
 
   package-paths =
-    assert builtins.length (registryPaths expectedRegistry) == 4176;
-    assert builtins.length (packagePaths expectedRegistry) == 4176;
-    assert builtins.length activePaths == 4176;
+    assert builtins.length (registryPaths expectedRegistry) == 4177;
+    assert builtins.length (packagePaths expectedRegistry) == 4177;
+    assert builtins.length activePaths == 4177;
     assert registryPathKeys == lib.sort builtins.lessThan registryPathKeys;
     assert registryPaths registry == registryPaths expectedRegistry;
     assert packagePaths registry == packagePaths expectedSorted;
     pass "zenpkgs-package-registry-paths";
 
   public-package-outputs =
-    assert builtins.length outputIdentities == 4176;
+    assert builtins.length outputIdentities == 4177;
     assert lib.all (identity: identity) outputIdentities;
     pass "zenpkgs-public-package-outputs";
+
+  ktb-package =
+    let
+      canonical = publicPackages."com.neg-zero.ktb";
+      category = publicPackages."apps.gaming.ktb";
+    in
+    assert canonical.drvPath == category.drvPath;
+    assert canonical.meta.mainProgram == "ktb";
+    assert canonical.version == "0.1.0-beta.1.11";
+    pkgs.runCommand "zenpkgs-ktb-package" { allowedReferences = [ ]; } ''
+      test -x ${canonical}/bin/ktb
+      test -f ${canonical}/share/applications/ktb.desktop
+      cd ${canonical}/share/ktb/desktop
+      test -s local/host/KtbHost.exe
+      test -s local/host/KtbRemix.dll
+      test -s local/host/KtbRemix.NOTICES.txt
+      test -s chapter-install.cjs
+      test -s backend-requeue.cjs
+      touch "$out"
+    '';
 
   url-dispatcher-package =
     let
@@ -469,9 +489,9 @@ in
     pass "zenpkgs-registry-build-providers";
 
   registry-output-ownership =
-    assert builtins.length outputNames == 4176 * 2;
+    assert builtins.length outputNames == 4177 * 2;
     assert builtins.length (builtins.attrNames (builtins.listToAttrs
-      (map (name: { inherit name; value = true; }) outputNames))) == 4176 * 2;
+      (map (name: { inherit name; value = true; }) outputNames))) == 4177 * 2;
     assert
       builtins.attrNames publicPackages == lib.sort builtins.lessThan (
         outputNames

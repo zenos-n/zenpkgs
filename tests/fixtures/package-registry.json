@@ -220037,7 +220037,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "e7132e868412dd6d973d5ffa5f2e2865449b1487"
+                                "value": "0d25c3a9a1abdf228c89fda5a2a1b94cba72263e"
                               }
                             ],
                             "type": "string"
@@ -220057,7 +220057,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "sha256-pIgjPH2bWgBr5A1Xc0n1No54btRJnKOF0kP+Oi91Kuo="
+                                "value": "sha256-u3Mo3T+71xZbaZOAToik45tFS8nE5Zp8IJTQVzOJrlY="
                               }
                             ],
                             "type": "string"
@@ -224412,7 +224412,7 @@
       "dependenciesDeclared": false,
       "id": "pkgs.com.neg-zero.gnosis",
       "meta": {
-        "description": "Native GTK/libadwaita browser with an embedded Brave backend, full uBlock Origin and KeePassXC integration. The CEF/WebKit service migration remains in progress.",
+        "description": "Native GTK/libadwaita browser with an embedded Brave backend, full uBlock Origin and KeePassXC integration.",
         "id": "com.neg-zero.gnosis",
         "license": "$l.gpl3Plus",
         "maintainers": [
@@ -224484,7 +224484,7 @@
                               "parts": [
                                 {
                                   "type": "text",
-                                  "value": "github:zenos-n/gnosis/caee7aae9a463e39d71b0070d79161c94f86c8e1"
+                                  "value": "github:zenos-n/gnosis/a32a9d40c94ad9251073968894d2f6cc5463e5bc"
                                 }
                               ],
                               "type": "string"
@@ -230214,6 +230214,199 @@
         "codeberg",
         "wvhulle",
         "bootvine"
+      ]
+    },
+    {
+      "categoryTarget": [
+        "apps",
+        "gaming",
+        "ktb"
+      ],
+      "dependenciesDeclared": false,
+      "id": "pkgs.com.neg-zero.ktb",
+      "meta": {
+        "description": "\n    Install and manage builds, launch Season 3 Remix and host local matches.\n    Includes the session host and Remix client. Later chapters require a\n    compatible runtime. Playing on Linux requires Steam and Proton.\n    Game files, local accounts and backend data are supplied separately.\n  ",
+        "id": "com.neg-zero.ktb",
+        "license": "$l.unfree",
+        "maintainers": [
+          "doromiert"
+        ],
+        "name": "KTB — Kiedyś To Było",
+        "packageVersion": "0.1.0-beta.1.11",
+        "summary": "Manage Fortnite builds and host private matches",
+        "tags": [
+          "gaming",
+          "fortnite",
+          "proton",
+          "gamescope"
+        ],
+        "zenosVersion": "1.0.0"
+      },
+      "provider": {
+        "expression": {
+          "body": {
+            "arguments": [
+              {
+                "recursive": false,
+                "statements": [],
+                "type": "attr-set"
+              }
+            ],
+            "callee": {
+              "arguments": [
+                {
+                  "type": "group",
+                  "value": {
+                    "left": {
+                      "path": [
+                        {
+                          "kind": "identifier",
+                          "value": "sourceKtb"
+                        }
+                      ],
+                      "type": "reference"
+                    },
+                    "operator": "+",
+                    "right": {
+                      "multiline": false,
+                      "parts": [
+                        {
+                          "type": "text",
+                          "value": "/desktop/packaging/package.nix"
+                        }
+                      ],
+                      "type": "string"
+                    },
+                    "type": "binary"
+                  }
+                }
+              ],
+              "callee": {
+                "name": "pkgs",
+                "path": [
+                  {
+                    "kind": "identifier",
+                    "value": "legacy"
+                  },
+                  {
+                    "kind": "identifier",
+                    "value": "callPackage"
+                  }
+                ],
+                "type": "variable"
+              },
+              "type": "call"
+            },
+            "type": "call"
+          },
+          "statements": [
+            {
+              "operator": "=",
+              "target": [
+                {
+                  "kind": "identifier",
+                  "value": "sourceKtb"
+                }
+              ],
+              "type": "assignment",
+              "value": {
+                "type": "group",
+                "value": {
+                  "arguments": [
+                    {
+                      "recursive": false,
+                      "statements": [
+                        {
+                          "operator": "=",
+                          "target": [
+                            {
+                              "kind": "identifier",
+                              "value": "name"
+                            }
+                          ],
+                          "type": "assignment",
+                          "value": {
+                            "multiline": false,
+                            "parts": [
+                              {
+                                "type": "text",
+                                "value": "source"
+                              }
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        {
+                          "operator": "=",
+                          "target": [
+                            {
+                              "kind": "identifier",
+                              "value": "url"
+                            }
+                          ],
+                          "type": "assignment",
+                          "value": {
+                            "multiline": false,
+                            "parts": [
+                              {
+                                "type": "text",
+                                "value": "https://github.com/doromiert/ktb-fnbr/releases/download/beta-1.11/KTB-0.1.0-beta.1.11-nix.tar.gz"
+                              }
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        {
+                          "operator": "=",
+                          "target": [
+                            {
+                              "kind": "identifier",
+                              "value": "hash"
+                            }
+                          ],
+                          "type": "assignment",
+                          "value": {
+                            "multiline": false,
+                            "parts": [
+                              {
+                                "type": "text",
+                                "value": "sha256-DrOUL3aHlx52IBWujKOTDlYaRm7Rk9+3OmVTfb89x9g="
+                              }
+                            ],
+                            "type": "string"
+                          }
+                        }
+                      ],
+                      "type": "attr-set"
+                    }
+                  ],
+                  "callee": {
+                    "name": "pkgs",
+                    "path": [
+                      {
+                        "kind": "identifier",
+                        "value": "legacy"
+                      },
+                      {
+                        "kind": "identifier",
+                        "value": "fetchzip"
+                      }
+                    ],
+                    "type": "variable"
+                  },
+                  "type": "call"
+                }
+              }
+            }
+          ],
+          "type": "let"
+        },
+        "kind": "build"
+      },
+      "target": [
+        "com",
+        "neg-zero",
+        "ktb"
       ]
     },
     {
