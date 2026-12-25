@@ -29,8 +29,8 @@ pkgs.runCommand "nzportable-native-startup" {
   export SDL_AUDIODRIVER=dummy
   export SDL_VIDEODRIVER=x11
 
-  # Baseline: the pinned official archive asset 665884245 supplies wahnsinn.bsp
-  # (archive SHA256 6b07a8622e400d01d13e42ee0f9f28ceaded86860601759a0c6c89ed295bcfea).
+  # Baseline: the pinned official archive asset 935055912 supplies wahnsinn.bsp
+  # (archive SHA256 28e472726413f55e7d6bf4bb482a7930ae0eccd2d3123de598ed33a8c893bafb).
   # The successful native smoke reaches "player entered the game" and stays alive.
   test -s ${package}/share/nzportable/nzp/maps/wahnsinn.bsp
   status=0
@@ -48,7 +48,11 @@ pkgs.runCommand "nzportable-native-startup" {
     echo "NZPortable failed initialization or map loading" >&2
     exit 1
   fi
-  test -w "$XDG_DATA_HOME/nzportable/nzp/config.cfg"
-  test -L "$XDG_DATA_HOME/nzportable/nzp/progs.dat"
+  data="$HOME/.private/state/gay.nzp.nzportable/nzp"
+  test -w "$data/config.cfg"
+  test -w "$data/progs.dat"
+  test -w "$data/maps/lexi_facility.bsp"
+  test ! -L "$data/maps"
+  test -f ${package}/share/applications/nzportable.desktop
   printf 'NZPortableInitialized: wahnsinn; software GL; timeout 124\n' > "$out"
 ''

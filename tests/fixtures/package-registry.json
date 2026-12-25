@@ -227763,14 +227763,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.gay.nzp.nzportable",
       "meta": {
-        "description": "\n    Native Nazi Zombies: Portable, built from pinned upstream Vril engine,\n    QuakeC game code and assets. Maps come from the verified 2026-10-23\n    official Linux snapshot. Engine/game code use GPLv2; game assets and maps\n    use CC BY-SA 4.0. Writable configuration and saves stay in the user's data directory.\n  ",
+        "description": "\n    Native Nazi Zombies: Portable, built from pinned upstream Vril engine,\n    QuakeC game code and assets. Maps come from the verified 2026-12-24\n    official Linux snapshot. Engine/game code use GPLv2; game assets and maps\n    use CC BY-SA 4.0. Game files are writable under ~/.private/state/gay.nzp.nzportable.\n  ",
         "id": "gay.nzp.nzportable",
         "license": null,
         "maintainers": [
           "doromiert"
         ],
         "name": "NZPortable",
-        "packageVersion": "2.0.0-unstable-2026-10-23",
+        "packageVersion": "2.0.0-unstable-2026-12-24",
         "summary": "Cooperative zombie survival FPS built from the upstream sources",
         "tags": [
           "game",
