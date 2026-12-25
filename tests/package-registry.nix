@@ -318,12 +318,14 @@ in
     in
     assert canonical.drvPath == category.drvPath;
     assert canonical.meta.mainProgram == "ktb";
-    assert canonical.version == "0.1.0-beta.1.11";
+    assert canonical.version == "0.1.0-beta.1.12";
     pkgs.runCommand "zenpkgs-ktb-package" { allowedReferences = [ ]; } ''
       test -x ${canonical}/bin/ktb
       desktop=${canonical}/share/applications/ktb.desktop
       grep -Fxq 'Exec=${canonical}/bin/ktb' "$desktop"
       grep -Fxq 'Icon=ktb' "$desktop"
+      grep -Fxq 'StartupWMClass=ktb' "$desktop"
+      grep -Fq -- '-clamav-' ${canonical}/bin/ktb
       test -s ${canonical}/share/icons/hicolor/512x512/apps/ktb.png
       test -s ${canonical}/share/icons/hicolor/scalable/apps/ktb.svg
       cd ${canonical}/share/ktb/desktop
@@ -331,6 +333,10 @@ in
       test -s local/host/KtbRemix.dll
       test -s local/host/KtbRemix.NOTICES.txt
       test -s chapter-install.cjs
+      test -s ../download-sources.json
+      test -s download-sources.cjs
+      test -s buildpatch-install.cjs
+      test -s malware.cjs
       test -s backend-requeue.cjs
       touch "$out"
     '';

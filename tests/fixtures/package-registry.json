@@ -230233,14 +230233,14 @@
       "dependenciesDeclared": false,
       "id": "pkgs.com.neg-zero.ktb",
       "meta": {
-        "description": "\n    Install and manage builds, launch Season 3 Remix and host local matches.\n    Includes the session host and Remix client. Later chapters require a\n    compatible runtime. Playing on Linux requires Steam and Proton.\n    Game files, local accounts and backend data are supplied separately.\n  ",
+        "description": "\n    Choose a download source, compare speeds and scan builds before installation.\n    Includes a desktop launcher, ClamAV, the session host and Season 3 Remix.\n    Later chapters require a compatible runtime. Linux play requires Steam and Proton.\n    Game files, local accounts and backend data are supplied separately.\n  ",
         "id": "com.neg-zero.ktb",
         "license": "$l.unfree",
         "maintainers": [
           "doromiert"
         ],
         "name": "KTB — Kiedyś To Było",
-        "packageVersion": "0.1.0-beta.1.11",
+        "packageVersion": "0.1.0-beta.1.12",
         "summary": "Manage Fortnite builds and host private matches",
         "tags": [
           "gaming",
@@ -230256,7 +230256,41 @@
             "arguments": [
               {
                 "recursive": false,
-                "statements": [],
+                "statements": [
+                  {
+                    "operator": "=",
+                    "target": [
+                      {
+                        "kind": "identifier",
+                        "value": "ktbHost"
+                      }
+                    ],
+                    "type": "assignment",
+                    "value": {
+                      "left": {
+                        "path": [
+                          {
+                            "kind": "identifier",
+                            "value": "hostRelease"
+                          }
+                        ],
+                        "type": "reference"
+                      },
+                      "operator": "+",
+                      "right": {
+                        "multiline": false,
+                        "parts": [
+                          {
+                            "type": "text",
+                            "value": "/session-host"
+                          }
+                        ],
+                        "type": "string"
+                      },
+                      "type": "binary"
+                    }
+                  }
+                ],
                 "type": "attr-set"
               }
             ],
@@ -230314,6 +230348,124 @@
                 {
                   "kind": "identifier",
                   "value": "sourceKtb"
+                }
+              ],
+              "type": "assignment",
+              "value": {
+                "type": "group",
+                "value": {
+                  "arguments": [
+                    {
+                      "recursive": false,
+                      "statements": [
+                        {
+                          "operator": "=",
+                          "target": [
+                            {
+                              "kind": "identifier",
+                              "value": "owner"
+                            }
+                          ],
+                          "type": "assignment",
+                          "value": {
+                            "multiline": false,
+                            "parts": [
+                              {
+                                "type": "text",
+                                "value": "doromiert"
+                              }
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        {
+                          "operator": "=",
+                          "target": [
+                            {
+                              "kind": "identifier",
+                              "value": "repo"
+                            }
+                          ],
+                          "type": "assignment",
+                          "value": {
+                            "multiline": false,
+                            "parts": [
+                              {
+                                "type": "text",
+                                "value": "ktb-fnbr"
+                              }
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        {
+                          "operator": "=",
+                          "target": [
+                            {
+                              "kind": "identifier",
+                              "value": "rev"
+                            }
+                          ],
+                          "type": "assignment",
+                          "value": {
+                            "multiline": false,
+                            "parts": [
+                              {
+                                "type": "text",
+                                "value": "abd325ada7f087ca23dcad221c081f8a8aa19942"
+                              }
+                            ],
+                            "type": "string"
+                          }
+                        },
+                        {
+                          "operator": "=",
+                          "target": [
+                            {
+                              "kind": "identifier",
+                              "value": "hash"
+                            }
+                          ],
+                          "type": "assignment",
+                          "value": {
+                            "multiline": false,
+                            "parts": [
+                              {
+                                "type": "text",
+                                "value": "sha256-DJ4qfCNaEYDL7/hcisw1WPdyqPQI8HmSm+buyQoiPD8="
+                              }
+                            ],
+                            "type": "string"
+                          }
+                        }
+                      ],
+                      "type": "attr-set"
+                    }
+                  ],
+                  "callee": {
+                    "name": "pkgs",
+                    "path": [
+                      {
+                        "kind": "identifier",
+                        "value": "legacy"
+                      },
+                      {
+                        "kind": "identifier",
+                        "value": "fetchFromGitHub"
+                      }
+                    ],
+                    "type": "variable"
+                  },
+                  "type": "call"
+                }
+              }
+            },
+            {
+              "operator": "=",
+              "target": [
+                {
+                  "kind": "identifier",
+                  "value": "hostRelease"
                 }
               ],
               "type": "assignment",

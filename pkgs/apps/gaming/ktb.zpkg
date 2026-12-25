@@ -3,22 +3,30 @@ _meta = {
   name = "KTB — Kiedyś To Było";
   summary = "Manage Fortnite builds and host private matches";
   description = ''
-    Install and manage builds, launch Season 3 Remix and host local matches.
-    Includes the session host and Remix client. Later chapters require a
-    compatible runtime. Playing on Linux requires Steam and Proton.
+    Choose a download source, compare speeds and scan builds before installation.
+    Includes a desktop launcher, ClamAV, the session host and Season 3 Remix.
+    Later chapters require a compatible runtime. Linux play requires Steam and Proton.
     Game files, local accounts and backend data are supplied separately.
   '';
   zenosVersion = "1.0.0";
-  packageVersion = "0.1.0-beta.1.11";
+  packageVersion = "0.1.0-beta.1.12";
   tags = [ "gaming" "fortnite" "proton" "gamescope" ];
   maintainers = [ $m.doromiert ];
   license = $l.unfree;
 };
 
 build = let
-  sourceKtb = ($pkgs.legacy.fetchzip {
+  sourceKtb = ($pkgs.legacy.fetchFromGitHub {
+    owner = "doromiert";
+    repo = "ktb-fnbr";
+    rev = "abd325ada7f087ca23dcad221c081f8a8aa19942";
+    hash = "sha256-DJ4qfCNaEYDL7/hcisw1WPdyqPQI8HmSm+buyQoiPD8=";
+  });
+  hostRelease = ($pkgs.legacy.fetchzip {
     name = "source";
     url = "https://github.com/doromiert/ktb-fnbr/releases/download/beta-1.11/KTB-0.1.0-beta.1.11-nix.tar.gz";
     hash = "sha256-DrOUL3aHlx52IBWujKOTDlYaRm7Rk9+3OmVTfb89x9g=";
   });
-in $pkgs.legacy.callPackage (sourceKtb + "/desktop/packaging/package.nix") {};
+in $pkgs.legacy.callPackage (sourceKtb + "/desktop/packaging/package.nix") {
+  ktbHost = hostRelease + "/session-host";
+};
