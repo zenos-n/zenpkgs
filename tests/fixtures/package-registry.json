@@ -7060,11 +7060,19 @@
                         "type": "assignment",
                         "value": {
                           "left": {
-                            "name": "lib",
+                            "name": "pkgs",
                             "path": [
                               {
                                 "kind": "identifier",
-                                "value": "zenPackageSources"
+                                "value": "byCategories"
+                              },
+                              {
+                                "kind": "identifier",
+                                "value": "apps"
+                              },
+                              {
+                                "kind": "identifier",
+                                "value": "browsers"
                               },
                               {
                                 "kind": "identifier",
@@ -7072,7 +7080,7 @@
                               },
                               {
                                 "kind": "identifier",
-                                "value": "outPath"
+                                "value": "src"
                               }
                             ],
                             "type": "variable"

@@ -11,7 +11,7 @@ _meta = {
 
 build = $pkgs.legacy.callPackage ($lib.zenPackageSources.setup + "/package.nix") {
   applicationIcons = {
-    "com.neg-zero.Gnosis" = $lib.zenPackageSources.gnosis.outPath + "/data/icons/hicolor/scalable/apps/com.neg-zero.Gnosis.svg";
+    "com.neg-zero.Gnosis" = $pkgs.byCategories.apps.browsers.gnosis.src + "/data/icons/hicolor/scalable/apps/com.neg-zero.Gnosis.svg";
     "io.github.doromiert.SelectForFigma" = $pkgs.byCategories.apps.graphics.select-for-figma.src + "/data/io.github.doromiert.SelectForFigma.svg";
   };
 };
