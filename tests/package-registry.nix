@@ -318,7 +318,7 @@ in
     in
     assert canonical.drvPath == category.drvPath;
     assert canonical.meta.mainProgram == "ktb";
-    assert canonical.version == "0.1.0-beta.1.15";
+    assert canonical.version == "0.1.0-beta.1.16";
     pkgs.runCommand "zenpkgs-ktb-package" { allowedReferences = [ ]; } ''
       test -x ${canonical}/bin/ktb
       desktop=${canonical}/share/applications/ktb.desktop
@@ -344,6 +344,7 @@ in
       test -s backend-duel.cjs
       test -s poi-duel.cjs
       grep -Fq ktbPoiDuelBotServers backend-duel.cjs
+      grep -Fq ktbPoiDuelQueue backend-duel.cjs
       test -s build-archive.cjs
       test -s changelogs.cjs
       test -s assets/mesh.svg
