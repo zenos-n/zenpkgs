@@ -230240,7 +230240,7 @@
           "doromiert"
         ],
         "name": "KTB — Kiedyś To Było",
-        "packageVersion": "0.1.0-beta.1.16",
+        "packageVersion": "0.1.0-beta.1.17",
         "summary": "Manage Fortnite builds and host private matches",
         "tags": [
           "gaming",
@@ -230358,7 +230358,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "https://github.com/doromiert/ktb-fnbr/releases/download/beta-1.16/KTB-0.1.0-beta.1.16-nix.tar.gz"
+                                "value": "https://github.com/doromiert/ktb-fnbr/releases/download/beta-1.17/KTB-0.1.0-beta.1.17-nix.tar.gz"
                               }
                             ],
                             "type": "string"
@@ -230378,7 +230378,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "sha256-JpTBOWyeIMk7TwlGFEavPRdQvtWT2kz/nT/auoSPuns="
+                                "value": "sha256-GM5FDZE+e+U4x0gWQZLB21w8skjabfIjUGq1ZuTtihM="
                               }
                             ],
                             "type": "string"
