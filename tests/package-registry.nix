@@ -318,7 +318,7 @@ in
     in
     assert canonical.drvPath == category.drvPath;
     assert canonical.meta.mainProgram == "ktb";
-    assert canonical.version == "0.1.0-beta.1.12";
+    assert canonical.version == "0.1.0-beta.1.13";
     pkgs.runCommand "zenpkgs-ktb-package" { allowedReferences = [ ]; } ''
       test -x ${canonical}/bin/ktb
       desktop=${canonical}/share/applications/ktb.desktop
@@ -335,6 +335,9 @@ in
       test -s chapter-install.cjs
       test -s ../download-sources.json
       test -s download-sources.cjs
+      test -s download-queue.cjs
+      test -s downloads.js
+      test -s downloads.css
       test -s buildpatch-install.cjs
       test -s malware.cjs
       test -s backend-requeue.cjs
