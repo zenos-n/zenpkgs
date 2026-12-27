@@ -16,7 +16,12 @@ in
     programs.zsh.shellInit = ''eval "$(${bridge} --environment --shell)"'';
     programs.bash.interactiveShellInit = ''eval "$(${bridge} --environment --shell)"'';
     environment.etc."systemd/user-environment-generators/25-zenos-cursor".source =
-      pkgs.writeShellScript "zenos-cursor-environment" ''exec ${bridge} --environment'';
+      pkgs.writeShellScript "zenos-cursor-environment" ''
+        # The user manager can't start GVFS while it waits for generators.
+        # Reading the local cursor settings needs no remote filesystem access.
+        export GIO_USE_VFS=local
+        exec ${bridge} --environment
+      '';
     systemd.user.services.zenos-gnome-cursor = {
       description = "Synchronize GNOME cursors for Xwayland and sandboxed applications";
       wantedBy = [ "gnome-session.target" ];

@@ -787,12 +787,7 @@
           mutter-touch = import ./tests/mutter-touch.nix { inherit pkgs; };
           mutter-hdr = import ./tests/mutter-hdr.nix { inherit pkgs; };
           mutter-sdr-hdr = import ./tests/mutter-sdr-hdr.nix { inherit pkgs; };
-          gnome-cursor = pkgs.runCommand "zenos-gnome-cursor-check" {
-            nativeBuildInputs = [ pkgs.python3 ];
-          } ''
-            ZENOS_CURSOR_HELPER=${./lib/gnome-cursor.py} PYTHONDONTWRITEBYTECODE=1 python3 ${./tests/test-gnome-cursor.py}
-            touch "$out"
-          '';
+          gnome-cursor = import ./tests/gnome-cursor.nix { inherit pkgs nixpkgs; };
           nzportable = import ./tests/nzportable.nix { inherit pkgs; };
           steam-gamescope = import ./tests/steam-gamescope.nix { inherit pkgs; };
           millennium = import ./tests/millennium.nix { inherit nixpkgs; zenosModule = self.nixosModules.default; };
