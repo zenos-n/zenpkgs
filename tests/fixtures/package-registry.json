@@ -230358,7 +230358,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "https://github.com/doromiert/ktb-fnbr/releases/download/beta-1.13/KTB-0.1.0-beta.1.13-nix.tar.gz"
+                                "value": "https://github.com/doromiert/ktb-fnbr/releases/download/beta-1.13/KTB-0.1.0-beta.1.13-r1-nix.tar.gz"
                               }
                             ],
                             "type": "string"
@@ -230378,7 +230378,7 @@
                             "parts": [
                               {
                                 "type": "text",
-                                "value": "sha256-qioPmEb6+9xfqdPcyoXS9y3WI2mq2IfAwGSuf3Uk3LY="
+                                "value": "sha256-enoFWvYT3u8cdaSLJT6k1CAlYz4XxQhcEamMBocS+hU="
                               }
                             ],
                             "type": "string"
