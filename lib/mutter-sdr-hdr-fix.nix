@@ -5,6 +5,6 @@ if !(builtins.elem mutter.version [ "50.4" "51.1" ]) || (mutter.zenosSdrHdrCorre
 import (fetchFromGitHub {
   owner = "doromiert";
   repo = "zenos-mutter";
-  rev = "2162a6e388470344985e0ea72d21eca28aa9e444";
-  hash = "sha256-y+jTotjmsaBlXw0EjwCx10xjVBNWBEdFzdhyT+lrbXI=";
+  rev = "09d90f2d7c6206a458ec9089837bfb794544eff5";
+  hash = "sha256-+Ab+DC3g9mvWULYfvupVFuJHYVG8m7729M3dynwSwA8=";
 }) { inherit mutter; }
